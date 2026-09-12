@@ -10,19 +10,27 @@ export const components: BannerData[] = [
     repeatAfterVisits: -1 // Never repeat
   },
   {
-    id: "black-cat",
-    title: "🐱 Black Cat added to Roulette!",
-    message: "The world's premier thief is now available! Check out Black Cat's swift precision and deadly omens in the Character Gallery or try your luck in the roulette!",
+    id: "cyclops",
+    title: "🥽 Cyclops added to Roulette!",
+    message: "The leader of the X-Men is now available! Check out Cyclops's ricocheting Concussive Beam and visor-off Ruby Rage ultimate in the Character Gallery or try your luck in the roulette!",
     type: "info",
     order: 2,
     repeatAfterVisits: 3
   },
   {
-    id: "devil-dinosaur",
-    title: "🦕 Devil Dinosaur added to Roulette!",
-    message: "The prehistoric powerhouse is now available! Check out Devil Dinosaur's razor-sharp fangs, mighty tail, and Moon Girl's force-field shield in the Character Gallery or try your luck in the roulette!",
+    id: "jubilee",
+    title: "🎆 Jubilee added to Roulette!",
+    message: "The firework-slinging Strategist is now available! Check out Jubilee's healing Energy Plasmoids, Blooming Ball, and explosive Firework Finale in the Character Gallery or try your luck in the roulette!",
     type: "info",
     order: 3,
+    repeatAfterVisits: 3
+  },
+  {
+    id: "the-hood",
+    title: "😈 The Hood added to Roulette!",
+    message: "The cursed crime lord is now available! Check out The Hood's Mantle of Oblivion barrier, Void Walk, and the demonic Demon of the End ultimate in the Character Gallery or try your luck in the roulette!",
+    type: "info",
+    order: 4,
     repeatAfterVisits: 3
   },
   {
@@ -30,7 +38,7 @@ export const components: BannerData[] = [
     title: "💬 We'd Love Your Feedback",
     message: "Help us improve by sharing your experience or suggesting new features.",
     type: "info",
-    order: 4,
+    order: 5,
     repeatAfterVisits: 5 // Repeat after 5 visits
   },
   {
@@ -38,7 +46,7 @@ export const components: BannerData[] = [
     title: "🆕 Regular Updates",
     message: "We regularly add new characters and features. Check back often for the latest content!",
     type: "warning",
-    order: 5,
+    order: 6,
     repeatAfterVisits: 2 // Repeat every visit
   },
   {
@@ -46,7 +54,7 @@ export const components: BannerData[] = [
     title: "Welcome to Rival Roulette!",
     message: "",
     type: "dialog",
-    order: 6,
+    order: 7,
     repeatAfterVisits: -1,
     dialogConfig: {
       showBuyMeACoffee: false,
@@ -60,7 +68,7 @@ export const components: BannerData[] = [
     title: "💝 Support Rival Roulette",
     message: "Help us keep the site running!",
     type: "dialog",
-    order: 7,
+    order: 8,
     repeatAfterVisits: 4, // Show every 4 days
     dialogConfig: {
       showBuyMeACoffee: true,
@@ -74,7 +82,7 @@ export const components: BannerData[] = [
     title: "🎯 New: Custom Character Filter!",
     message: "Take control of your character selection!",
     type: "dialog",
-    order: 8,
+    order: 9,
     repeatAfterVisits: -1, // Show only once
     dialogConfig: {
       showBuyMeACoffee: false,

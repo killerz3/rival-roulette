@@ -1,4 +1,4 @@
-export const heroData =[
+export const heroData = [
     {
         "id": "1011",
         "name": "Bruce Banner",
@@ -45,18 +45,34 @@ export const heroData =[
         "skins": [
             "1011001",
             "1011100",
-            "1011300",
             "1011500",
             "1011501",
             "1011502",
-            "1011800"
+            "1011300",
+            "1011800",
+            "1011801"
         ],
         "abilities": [
             {
+                "id": 101131,
+                "icon": "abilities\/1011\/101131.webp",
+                "name": "Puny Banner",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Transform from Bruce Banner into Hero Hulk.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Casting": "Transformation",
+                    "Energy Cost": "600",
+                    "Special Effect": "The caster is immobilized during the transformation process and gains Invincibility"
+                },
+                "transformation_id": 0
+            },
+            {
                 "id": 101111,
                 "icon": "abilities\/1011\/101111.webp",
                 "name": "Gamma Ray Gun",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Fire with a Gamma Ray Gun.",
                 "additional_fields": {
@@ -67,37 +83,6 @@ export const heroData =[
                     "Fire Rate": "5 rounds per second",
                     "Critical Hit": "Yes",
                     "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101113,
-                "icon": "abilities\/1011\/101113.webp",
-                "name": "Heavy Blow",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swing fists forward to punch enemies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "4.5m",
-                    "Damage": "40",
-                    "Casting": "Single-cast Spell Field",
-                    "Attack Interval": "0.467s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101114,
-                "name": "Heavy Blow",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swing fists forward to punch and <Debuff>launch up<\/> enemies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "4.5m",
-                    "Damage": "40",
-                    "Casting": "Single-cast Spell Field",
-                    "Attack Interval": "0.467s"
                 },
                 "transformation_id": 0
             },
@@ -119,54 +104,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 101122,
-                "icon": "abilities\/1011\/101122.webp",
-                "name": "Gamma Burst",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma-ray bursts to inflict damage. Reduce <Orange>Indestructible Guard<\/> cooldown upon hit.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "65",
-                    "Casting": "Single-cast projectile that can pierce through enemies",
-                    "Cooldown": "Basic Cooldown 2s, with a charge of 6s per use.",
-                    "Special Effect": "Each direct hit reduces Indestructible Guard cooldown by 1s",
-                    "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101123,
-                "name": "Gamma Burst",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma-ray bursts to inflict damage. Reduce <Orange>Indestructible Guard<\/> cooldown upon hit.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "65",
-                    "Casting": "Single-cast projectile that can pierce through enemies",
-                    "Cooldown": "Basic Cooldown 2s, with a charge of 6s per use.",
-                    "Special Effect": "Each direct hit reduces Indestructible Guard cooldown by 1s",
-                    "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101131,
-                "icon": "abilities\/1011\/101131.webp",
-                "name": "Puny Banner",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Transform from Bruce Banner into Hero Hulk.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Transformation",
-                    "Energy Cost": "600",
-                    "Special Effect": "The caster is immobilized during the transformation process and gains Invincibility"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 101132,
                 "icon": "abilities\/1011\/101132.webp",
                 "name": "Hulk Smash!",
@@ -177,99 +114,26 @@ export const heroData =[
                     "Key": "Q",
                     "Casting": "Transformation",
                     "Duration": "12s",
-                    "Energy Cost": "3400",
+                    "Energy Cost": "3700",
                     "Special Effect": "The caster is immobilized during the transformation process and gains Invincibility"
                 },
-                "transformation_id": 0
+                "transformation_id": 1
             },
             {
-                "id": 101141,
-                "icon": "abilities\/1011\/101141.webp",
-                "name": "Indestructible Guard",
-                "type": "Normal",
+                "id": 101113,
+                "icon": "abilities\/1011\/101113.webp",
+                "name": "Heavy Blow",
+                "type": "Weapon",
                 "isCollab": false,
-                "description": "Generate gamma shields for Hero Hulk and nearby allies, absorbing and converting damage into energy for <Orange>HULK SMASH!<\/>",
+                "description": "Swing fists forward to punch enemies.",
                 "additional_fields": {
-                    "Key": "SHIFT",
-                    "Range": "5m spherical radius",
-                    "Casting": "Single-cast spell field that surrounds the caster",
-                    "Cooldown": "10s",
-                    "Special Effect": "When the caster's shield takes damage, 130% of the damage is converted into gamma energy. When an ally's shield takes damage, 10% of the damage is converted into gamma energy",
-                    "Ally's Shield Value": "100",
-                    "Max Shield Duration": "2.5s",
-                    "Caster's Shield Value": "200"
+                    "Key": "Left Click",
+                    "Range": "4.5m",
+                    "Damage": "45",
+                    "Casting": "Single-cast Spell Field",
+                    "Attack Interval": "0.467s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 101151,
-                "icon": "abilities\/1011\/101151.webp",
-                "name": "Radioactive Lockdown",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma energy to render enemies immobilized and immune to all ability effects. Using <Orange>Heavy Blow<\/> or <Orange>Gamma Burst<\/> will prematurely remove this status.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Damage": "5",
-                    "Casting": "Single-cast projectile.",
-                    "Cooldown": "15s",
-                    "Max Duration": "2s",
-                    "Special Effect": "Heavy Blow and Gamma Burst can detect and damage irradiated enemies, and prematurely remove the status",
-                    "Projectile Speed": "100m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101152,
-                "name": "Radioactive Lockdown",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma energy to render enemies immobilized and immune to all ability effects. Using <Orange>Heavy Blow<\/> or <Orange>Gamma Burst<\/> will prematurely remove this status.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Damage": "5",
-                    "Casting": "Single-cast projectile.",
-                    "Cooldown": "15s",
-                    "Max Duration": "2s",
-                    "Special Effect": "Heavy Blow and Gamma Burst can detect and damage irradiated enemies, and prematurely remove the status",
-                    "Projectile Speed": "100m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101171,
-                "icon": "abilities\/1011\/101171.webp",
-                "name": "World Breaker",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": " Grab and smash the enemy in front.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Range": "5m",
-                    "Damage": "Delivers 5 hits, each dealing 40 damage",
-                    "Casting": "Targeted",
-                    "Duration": "5s",
-                    "Special Effect": "While performing the smash, Hulk gains a 30% Damage Reduction"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101181,
-                "icon": "abilities\/1011\/101181.webp",
-                "name": "Savage Toss",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Press {Interactive} to grab a large broken object; press {PrimaryAttack} to fling it forward.",
-                "transformation_id": 0
-            },
-            {
-                "id": 101183,
-                "icon": "abilities\/1011\/101183.webp",
-                "name": "Brute Strength",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Press {Interactive} to pick up a shield-like broken object and deploy a frontal shield; press {PrimaryAttack} to fling it forward.",
-                "transformation_id": 0
+                "transformation_id": 1
             },
             {
                 "id": 101191,
@@ -287,115 +151,6 @@ export const heroData =[
                     "Speed at Maximum Charge Time": "25m\/s",
                     "Speed at Minimum Charge Time": "19m\/s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 101193,
-                "name": "Incredible Leap",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Hold {Jump} to perform a charged leap that allows Monster Hulk to <Debuff>Knock Down<\/> flying enemies.",
-                "additional_fields": {
-                    "Key": "Space",
-                    "Casting": "Charged Dash",
-                    "Special Effect": "Press Space during the Incredible Leap to cling to the wall you encounter",
-                    "Maximum Charge Time": "1.7s",
-                    "Minimum Charge Time": "0.4s",
-                    "Speed at Maximum Charge Time": "25m\/s",
-                    "Speed at Minimum Charge Time": "19m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101195,
-                "name": "Gamma Boost",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "Hero Hulk and Monster Hulk gain 100 Max Health"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101198,
-                "name": "Gamma Fastball",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "C",
-                    "Casting": "Targeted",
-                    "Cooldown": "3s when not thrown, 15s when thrown",
-                    "Maximum Distance": "20m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101111,
-                "icon": "abilities\/1011\/101111.webp",
-                "name": "Gamma Ray Gun",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Fire with a Gamma Ray Gun.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "25",
-                    "Damage": "16",
-                    "Casting": "Single-cast projectile with delayed impact",
-                    "Fire Rate": "5 rounds per second",
-                    "Critical Hit": "Yes",
-                    "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101113,
-                "icon": "abilities\/1011\/101113.webp",
-                "name": "Heavy Blow",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swing fists forward to punch enemies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "4.5m",
-                    "Damage": "40",
-                    "Casting": "Single-cast Spell Field",
-                    "Attack Interval": "0.467s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101114,
-                "name": "Heavy Blow",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swing fists forward to punch and <Debuff>launch up<\/> enemies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "4.5m",
-                    "Damage": "40",
-                    "Casting": "Single-cast Spell Field",
-                    "Attack Interval": "0.467s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101121,
-                "icon": "abilities\/1011\/101121.webp",
-                "name": "Gamma Grenade",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Launch a Gamma Grenade to inflict damage and <Debuff>Launch Up<\/> enemies.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Range": "3m spherical radius",
-                    "Damage": "40",
-                    "Casting": "Single-cast projectile with a downward delay that creates a spell field upon impact",
-                    "Cooldown": "8s",
-                    "Special Effect": "When the caster enters the spell field, it restores 50 gamma energy"
-                },
                 "transformation_id": 1
             },
             {
@@ -412,53 +167,6 @@ export const heroData =[
                     "Cooldown": "Basic Cooldown 2s, with a charge of 6s per use.",
                     "Special Effect": "Each direct hit reduces Indestructible Guard cooldown by 1s",
                     "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101123,
-                "name": "Gamma Burst",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma-ray bursts to inflict damage. Reduce <Orange>Indestructible Guard<\/> cooldown upon hit.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "65",
-                    "Casting": "Single-cast projectile that can pierce through enemies",
-                    "Cooldown": "Basic Cooldown 2s, with a charge of 6s per use.",
-                    "Special Effect": "Each direct hit reduces Indestructible Guard cooldown by 1s",
-                    "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101131,
-                "icon": "abilities\/1011\/101131.webp",
-                "name": "Puny Banner",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Transform from Bruce Banner into Hero Hulk.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Transformation",
-                    "Energy Cost": "600",
-                    "Special Effect": "The caster is immobilized during the transformation process and gains Invincibility"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101132,
-                "icon": "abilities\/1011\/101132.webp",
-                "name": "Hulk Smash!",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Unleash stored gamma energy, transforming from Hero Hulk into Monster Hulk for a limited time period. Gain immunity to <Debuff>Launch<\/> and <Debuff>Knockback<\/> effects.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Transformation",
-                    "Duration": "12s",
-                    "Energy Cost": "3400",
-                    "Special Effect": "The caster is immobilized during the transformation process and gains Invincibility"
                 },
                 "transformation_id": 1
             },
@@ -500,23 +208,6 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
-                "id": 101152,
-                "name": "Radioactive Lockdown",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma energy to render enemies immobilized and immune to all ability effects. Using <Orange>Heavy Blow<\/> or <Orange>Gamma Burst<\/> will prematurely remove this status.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Damage": "5",
-                    "Casting": "Single-cast projectile.",
-                    "Cooldown": "15s",
-                    "Max Duration": "2s",
-                    "Special Effect": "Heavy Blow and Gamma Burst can detect and damage irradiated enemies, and prematurely remove the status",
-                    "Projectile Speed": "100m\/s"
-                },
-                "transformation_id": 1
-            },
-            {
                 "id": 101171,
                 "icon": "abilities\/1011\/101171.webp",
                 "name": "World Breaker",
@@ -531,43 +222,22 @@ export const heroData =[
                     "Duration": "5s",
                     "Special Effect": "While performing the smash, Hulk gains a 30% Damage Reduction"
                 },
-                "transformation_id": 1
+                "transformation_id": 2
             },
             {
-                "id": 101181,
-                "icon": "abilities\/1011\/101181.webp",
-                "name": "Savage Toss",
+                "id": 101114,
+                "name": "Heavy Blow",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Press {Interactive} to grab a large broken object; press {PrimaryAttack} to fling it forward.",
-                "transformation_id": 1
-            },
-            {
-                "id": 101183,
-                "icon": "abilities\/1011\/101183.webp",
-                "name": "Brute Strength",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Press {Interactive} to pick up a shield-like broken object and deploy a frontal shield; press {PrimaryAttack} to fling it forward.",
-                "transformation_id": 1
-            },
-            {
-                "id": 101191,
-                "icon": "abilities\/1011\/101191.webp",
-                "name": "Incredible Leap",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Hold {Jump} to perform a charged leap that allows Hero Hulk to <Debuff>Knock Down<\/> flying enemies.",
+                "description": "Swing fists forward to punch and <Debuff>launch up<\/> enemies.",
                 "additional_fields": {
-                    "Key": "Space",
-                    "Casting": "Charged Dash",
-                    "Special Effect": "Press Space during the Incredible Leap to cling to the wall you encounter",
-                    "Maximum Charge Time": "1.7s",
-                    "Minimum Charge Time": "0.4s",
-                    "Speed at Maximum Charge Time": "25m\/s",
-                    "Speed at Minimum Charge Time": "19m\/s"
+                    "Key": "Left Click",
+                    "Range": "4.5m",
+                    "Damage": "45",
+                    "Casting": "Single-cast Spell Field",
+                    "Attack Interval": "0.467s"
                 },
-                "transformation_id": 1
+                "transformation_id": 2
             },
             {
                 "id": 101193,
@@ -583,115 +253,6 @@ export const heroData =[
                     "Minimum Charge Time": "0.4s",
                     "Speed at Maximum Charge Time": "25m\/s",
                     "Speed at Minimum Charge Time": "19m\/s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101195,
-                "name": "Gamma Boost",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "Hero Hulk and Monster Hulk gain 100 Max Health"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101198,
-                "name": "Gamma Fastball",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "C",
-                    "Casting": "Targeted",
-                    "Cooldown": "3s when not thrown, 15s when thrown",
-                    "Maximum Distance": "20m"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101111,
-                "icon": "abilities\/1011\/101111.webp",
-                "name": "Gamma Ray Gun",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Fire with a Gamma Ray Gun.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "25",
-                    "Damage": "16",
-                    "Casting": "Single-cast projectile with delayed impact",
-                    "Fire Rate": "5 rounds per second",
-                    "Critical Hit": "Yes",
-                    "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101113,
-                "icon": "abilities\/1011\/101113.webp",
-                "name": "Heavy Blow",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swing fists forward to punch enemies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "4.5m",
-                    "Damage": "40",
-                    "Casting": "Single-cast Spell Field",
-                    "Attack Interval": "0.467s"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101114,
-                "name": "Heavy Blow",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swing fists forward to punch and <Debuff>launch up<\/> enemies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "4.5m",
-                    "Damage": "40",
-                    "Casting": "Single-cast Spell Field",
-                    "Attack Interval": "0.467s"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101121,
-                "icon": "abilities\/1011\/101121.webp",
-                "name": "Gamma Grenade",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Launch a Gamma Grenade to inflict damage and <Debuff>Launch Up<\/> enemies.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Range": "3m spherical radius",
-                    "Damage": "40",
-                    "Casting": "Single-cast projectile with a downward delay that creates a spell field upon impact",
-                    "Cooldown": "8s",
-                    "Special Effect": "When the caster enters the spell field, it restores 50 gamma energy"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101122,
-                "icon": "abilities\/1011\/101122.webp",
-                "name": "Gamma Burst",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma-ray bursts to inflict damage. Reduce <Orange>Indestructible Guard<\/> cooldown upon hit.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "65",
-                    "Casting": "Single-cast projectile that can pierce through enemies",
-                    "Cooldown": "Basic Cooldown 2s, with a charge of 6s per use.",
-                    "Special Effect": "Each direct hit reduces Indestructible Guard cooldown by 1s",
-                    "Projectile Speed": "80m\/s"
                 },
                 "transformation_id": 2
             },
@@ -712,74 +273,6 @@ export const heroData =[
                 "transformation_id": 2
             },
             {
-                "id": 101131,
-                "icon": "abilities\/1011\/101131.webp",
-                "name": "Puny Banner",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Transform from Bruce Banner into Hero Hulk.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Transformation",
-                    "Energy Cost": "600",
-                    "Special Effect": "The caster is immobilized during the transformation process and gains Invincibility"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101132,
-                "icon": "abilities\/1011\/101132.webp",
-                "name": "Hulk Smash!",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Unleash stored gamma energy, transforming from Hero Hulk into Monster Hulk for a limited time period. Gain immunity to <Debuff>Launch<\/> and <Debuff>Knockback<\/> effects.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Transformation",
-                    "Duration": "12s",
-                    "Energy Cost": "3400",
-                    "Special Effect": "The caster is immobilized during the transformation process and gains Invincibility"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101141,
-                "icon": "abilities\/1011\/101141.webp",
-                "name": "Indestructible Guard",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Generate gamma shields for Hero Hulk and nearby allies, absorbing and converting damage into energy for <Orange>HULK SMASH!<\/>",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Range": "5m spherical radius",
-                    "Casting": "Single-cast spell field that surrounds the caster",
-                    "Cooldown": "10s",
-                    "Special Effect": "When the caster's shield takes damage, 130% of the damage is converted into gamma energy. When an ally's shield takes damage, 10% of the damage is converted into gamma energy",
-                    "Ally's Shield Value": "100",
-                    "Max Shield Duration": "2.5s",
-                    "Caster's Shield Value": "200"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101151,
-                "icon": "abilities\/1011\/101151.webp",
-                "name": "Radioactive Lockdown",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma energy to render enemies immobilized and immune to all ability effects. Using <Orange>Heavy Blow<\/> or <Orange>Gamma Burst<\/> will prematurely remove this status.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Damage": "5",
-                    "Casting": "Single-cast projectile.",
-                    "Cooldown": "15s",
-                    "Max Duration": "2s",
-                    "Special Effect": "Heavy Blow and Gamma Burst can detect and damage irradiated enemies, and prematurely remove the status",
-                    "Projectile Speed": "100m\/s"
-                },
-                "transformation_id": 2
-            },
-            {
                 "id": 101152,
                 "name": "Radioactive Lockdown",
                 "type": "Normal",
@@ -795,382 +288,6 @@ export const heroData =[
                     "Projectile Speed": "100m\/s"
                 },
                 "transformation_id": 2
-            },
-            {
-                "id": 101171,
-                "icon": "abilities\/1011\/101171.webp",
-                "name": "World Breaker",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": " Grab and smash the enemy in front.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Range": "5m",
-                    "Damage": "Delivers 5 hits, each dealing 40 damage",
-                    "Casting": "Targeted",
-                    "Duration": "5s",
-                    "Special Effect": "While performing the smash, Hulk gains a 30% Damage Reduction"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101181,
-                "icon": "abilities\/1011\/101181.webp",
-                "name": "Savage Toss",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Press {Interactive} to grab a large broken object; press {PrimaryAttack} to fling it forward.",
-                "transformation_id": 2
-            },
-            {
-                "id": 101183,
-                "icon": "abilities\/1011\/101183.webp",
-                "name": "Brute Strength",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Press {Interactive} to pick up a shield-like broken object and deploy a frontal shield; press {PrimaryAttack} to fling it forward.",
-                "transformation_id": 2
-            },
-            {
-                "id": 101191,
-                "icon": "abilities\/1011\/101191.webp",
-                "name": "Incredible Leap",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Hold {Jump} to perform a charged leap that allows Hero Hulk to <Debuff>Knock Down<\/> flying enemies.",
-                "additional_fields": {
-                    "Key": "Space",
-                    "Casting": "Charged Dash",
-                    "Special Effect": "Press Space during the Incredible Leap to cling to the wall you encounter",
-                    "Maximum Charge Time": "1.7s",
-                    "Minimum Charge Time": "0.4s",
-                    "Speed at Maximum Charge Time": "25m\/s",
-                    "Speed at Minimum Charge Time": "19m\/s"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101193,
-                "name": "Incredible Leap",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Hold {Jump} to perform a charged leap that allows Monster Hulk to <Debuff>Knock Down<\/> flying enemies.",
-                "additional_fields": {
-                    "Key": "Space",
-                    "Casting": "Charged Dash",
-                    "Special Effect": "Press Space during the Incredible Leap to cling to the wall you encounter",
-                    "Maximum Charge Time": "1.7s",
-                    "Minimum Charge Time": "0.4s",
-                    "Speed at Maximum Charge Time": "25m\/s",
-                    "Speed at Minimum Charge Time": "19m\/s"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101195,
-                "name": "Gamma Boost",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "Hero Hulk and Monster Hulk gain 100 Max Health"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101198,
-                "name": "Gamma Fastball",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "C",
-                    "Casting": "Targeted",
-                    "Cooldown": "3s when not thrown, 15s when thrown",
-                    "Maximum Distance": "20m"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 101111,
-                "icon": "abilities\/1011\/101111.webp",
-                "name": "Gamma Ray Gun",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Fire with a Gamma Ray Gun.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "25",
-                    "Damage": "16",
-                    "Casting": "Single-cast projectile with delayed impact",
-                    "Fire Rate": "5 rounds per second",
-                    "Critical Hit": "Yes",
-                    "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101113,
-                "icon": "abilities\/1011\/101113.webp",
-                "name": "Heavy Blow",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swing fists forward to punch enemies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "4.5m",
-                    "Damage": "40",
-                    "Casting": "Single-cast Spell Field",
-                    "Attack Interval": "0.467s"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101114,
-                "name": "Heavy Blow",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swing fists forward to punch and <Debuff>launch up<\/> enemies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "4.5m",
-                    "Damage": "40",
-                    "Casting": "Single-cast Spell Field",
-                    "Attack Interval": "0.467s"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101121,
-                "icon": "abilities\/1011\/101121.webp",
-                "name": "Gamma Grenade",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Launch a Gamma Grenade to inflict damage and <Debuff>Launch Up<\/> enemies.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Range": "3m spherical radius",
-                    "Damage": "40",
-                    "Casting": "Single-cast projectile with a downward delay that creates a spell field upon impact",
-                    "Cooldown": "8s",
-                    "Special Effect": "When the caster enters the spell field, it restores 50 gamma energy"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101122,
-                "icon": "abilities\/1011\/101122.webp",
-                "name": "Gamma Burst",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma-ray bursts to inflict damage. Reduce <Orange>Indestructible Guard<\/> cooldown upon hit.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "65",
-                    "Casting": "Single-cast projectile that can pierce through enemies",
-                    "Cooldown": "Basic Cooldown 2s, with a charge of 6s per use.",
-                    "Special Effect": "Each direct hit reduces Indestructible Guard cooldown by 1s",
-                    "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101123,
-                "name": "Gamma Burst",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma-ray bursts to inflict damage. Reduce <Orange>Indestructible Guard<\/> cooldown upon hit.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "65",
-                    "Casting": "Single-cast projectile that can pierce through enemies",
-                    "Cooldown": "Basic Cooldown 2s, with a charge of 6s per use.",
-                    "Special Effect": "Each direct hit reduces Indestructible Guard cooldown by 1s",
-                    "Projectile Speed": "80m\/s"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101131,
-                "icon": "abilities\/1011\/101131.webp",
-                "name": "Puny Banner",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Transform from Bruce Banner into Hero Hulk.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Transformation",
-                    "Energy Cost": "600",
-                    "Special Effect": "The caster is immobilized during the transformation process and gains Invincibility"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101132,
-                "icon": "abilities\/1011\/101132.webp",
-                "name": "Hulk Smash!",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Unleash stored gamma energy, transforming from Hero Hulk into Monster Hulk for a limited time period. Gain immunity to <Debuff>Launch<\/> and <Debuff>Knockback<\/> effects.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Transformation",
-                    "Duration": "12s",
-                    "Energy Cost": "3400",
-                    "Special Effect": "The caster is immobilized during the transformation process and gains Invincibility"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101141,
-                "icon": "abilities\/1011\/101141.webp",
-                "name": "Indestructible Guard",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Generate gamma shields for Hero Hulk and nearby allies, absorbing and converting damage into energy for <Orange>HULK SMASH!<\/>",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Range": "5m spherical radius",
-                    "Casting": "Single-cast spell field that surrounds the caster",
-                    "Cooldown": "10s",
-                    "Special Effect": "When the caster's shield takes damage, 130% of the damage is converted into gamma energy. When an ally's shield takes damage, 10% of the damage is converted into gamma energy",
-                    "Ally's Shield Value": "100",
-                    "Max Shield Duration": "2.5s",
-                    "Caster's Shield Value": "200"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101151,
-                "icon": "abilities\/1011\/101151.webp",
-                "name": "Radioactive Lockdown",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma energy to render enemies immobilized and immune to all ability effects. Using <Orange>Heavy Blow<\/> or <Orange>Gamma Burst<\/> will prematurely remove this status.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Damage": "5",
-                    "Casting": "Single-cast projectile.",
-                    "Cooldown": "15s",
-                    "Max Duration": "2s",
-                    "Special Effect": "Heavy Blow and Gamma Burst can detect and damage irradiated enemies, and prematurely remove the status",
-                    "Projectile Speed": "100m\/s"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101152,
-                "name": "Radioactive Lockdown",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Emit gamma energy to render enemies immobilized and immune to all ability effects. Using <Orange>Heavy Blow<\/> or <Orange>Gamma Burst<\/> will prematurely remove this status.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Damage": "5",
-                    "Casting": "Single-cast projectile.",
-                    "Cooldown": "15s",
-                    "Max Duration": "2s",
-                    "Special Effect": "Heavy Blow and Gamma Burst can detect and damage irradiated enemies, and prematurely remove the status",
-                    "Projectile Speed": "100m\/s"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101171,
-                "icon": "abilities\/1011\/101171.webp",
-                "name": "World Breaker",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": " Grab and smash the enemy in front.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Range": "5m",
-                    "Damage": "Delivers 5 hits, each dealing 40 damage",
-                    "Casting": "Targeted",
-                    "Duration": "5s",
-                    "Special Effect": "While performing the smash, Hulk gains a 30% Damage Reduction"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101181,
-                "icon": "abilities\/1011\/101181.webp",
-                "name": "Savage Toss",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Press {Interactive} to grab a large broken object; press {PrimaryAttack} to fling it forward.",
-                "transformation_id": 3
-            },
-            {
-                "id": 101183,
-                "icon": "abilities\/1011\/101183.webp",
-                "name": "Brute Strength",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Press {Interactive} to pick up a shield-like broken object and deploy a frontal shield; press {PrimaryAttack} to fling it forward.",
-                "transformation_id": 3
-            },
-            {
-                "id": 101191,
-                "icon": "abilities\/1011\/101191.webp",
-                "name": "Incredible Leap",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Hold {Jump} to perform a charged leap that allows Hero Hulk to <Debuff>Knock Down<\/> flying enemies.",
-                "additional_fields": {
-                    "Key": "Space",
-                    "Casting": "Charged Dash",
-                    "Special Effect": "Press Space during the Incredible Leap to cling to the wall you encounter",
-                    "Maximum Charge Time": "1.7s",
-                    "Minimum Charge Time": "0.4s",
-                    "Speed at Maximum Charge Time": "25m\/s",
-                    "Speed at Minimum Charge Time": "19m\/s"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101193,
-                "name": "Incredible Leap",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Hold {Jump} to perform a charged leap that allows Monster Hulk to <Debuff>Knock Down<\/> flying enemies.",
-                "additional_fields": {
-                    "Key": "Space",
-                    "Casting": "Charged Dash",
-                    "Special Effect": "Press Space during the Incredible Leap to cling to the wall you encounter",
-                    "Maximum Charge Time": "1.7s",
-                    "Minimum Charge Time": "0.4s",
-                    "Speed at Maximum Charge Time": "25m\/s",
-                    "Speed at Minimum Charge Time": "19m\/s"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101195,
-                "name": "Gamma Boost",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "Hero Hulk and Monster Hulk gain 100 Max Health"
-                },
-                "transformation_id": 3
-            },
-            {
-                "id": 101198,
-                "name": "Gamma Fastball",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "C",
-                    "Casting": "Targeted",
-                    "Cooldown": "3s when not thrown, 15s when thrown",
-                    "Maximum Distance": "20m"
-                },
-                "transformation_id": 3
             }
         ],
         "meta": [
@@ -1232,7 +349,7 @@ export const heroData =[
             "Marvelknights"
         ],
         "difficulty": "1",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Hitscan Heroes",
         "role": "DUELIST",
         "image_square": "characters\/the-punisher-square.webp",
         "image_transverse": "characters\/the-punisher-transverse.webp",
@@ -1243,182 +360,18 @@ export const heroData =[
         "skins": [
             "1014001",
             "1014100",
-            "1014300",
-            "1014301",
             "1014500",
             "1014501",
+            "1014300",
+            "1014800",
             "1014502",
+            "ps1014504",
+            "ps1014505",
             "1014503",
-            "1014504",
-            "1014505",
-            "1014800"
+            "1014301",
+            "1014302"
         ],
         "abilities": [
-            {
-                "id": 101401,
-                "name": "The Punisher Switches Main Weapon",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 101402,
-                "name": "Cutting-edge Tech",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "The Punisher upgrades Black Widow's arsenal, adding a Pulse Mode to her Red Room Rifle. While the ability is active, using <Orange>Straight Shooter<\/> fires a pulse beam that deals piercing damage.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "+25 Max Health, +5% Damage Boost"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101403,
-                "name": "The Punisher Reloads",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 101411,
-                "icon": "abilities\/1014\/101411.webp",
-                "name": "Warrior's Gaze",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Retain vision of enemies that disappear from view for a short duration.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Range": "30m spherical radius",
-                    "Duration": "3s",
-                    "Special Effect": "Retain vision of enemies that disappear from view for a short duration"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101421,
-                "icon": "abilities\/1014\/101421.webp",
-                "name": "Unyielding Resolve",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Attack nearby enemies to restore health.",
-                "transformation_id": 0
-            },
-            {
-                "id": 101431,
-                "icon": "abilities\/1014\/101431.webp",
-                "name": "Adjudication",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Fire at enemies with Adjudication, his Automatic Rifle.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "40",
-                    "Damage": "20 damage per round",
-                    "Casting": "Rapid-fire projectile",
-                    "Fire Rate": "10 rounds per second",
-                    "Critical Hit": "Yes",
-                    "Damage Falloff": "Falloff begins at 20m, decreasing to 85% at 40m",
-                    "Crosshair Spread Radius (at 10m)": "Up to a 0.075m radius."
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101433,
-                "icon": "abilities\/1014\/101433.webp",
-                "name": "Scourge Grenade",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Throw a smoke grenade forward to <Debuff>Block Enemies' Vision<\/> and leap backward.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Range": "5m spherical radius",
-                    "Damage": "45",
-                    "Casting": "Projectile with an arced trajectory",
-                    "Cooldown": "8s",
-                    "Special Effect": "Create a temporary smokescreen that obstructs vision",
-                    "Projectile Speed": "40 m\/s",
-                    "Backward Jump Distance": "9m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101441,
-                "icon": "abilities\/1014\/101441.webp",
-                "name": "Deliverance",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Fire at enemies with Deliverance, his Shotgun.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "8",
-                    "Damage": "10 damage per round",
-                    "Casting": "Shotgun projectiles that hit instantly",
-                    "Fire Rate": "1.43 rounds per second",
-                    "Critical Hit": "Yes",
-                    "Damage Falloff": "Falloff begins at 8m, decreasing to 40% at 15m",
-                    "Bullets Fired Each Cast": "16",
-                    "Crosshair Spread Radius (at 10m)": "0.6m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101451,
-                "icon": "abilities\/1014\/101451.webp",
-                "name": "Vantage Connection",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Launch a hook to generate a cable that enables Punisher to move rapidly by pressing {Interactive}.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Casting": "Dash",
-                    "Cooldown": "20s",
-                    "Dash Speed": "25 m\/s",
-                    "Cable Length": "5m - 35m",
-                    "Cable Attachment Angle": "20° - 160°"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101452,
-                "name": "Connection Glide",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "(Press F key for swift movement.)",
-                "transformation_id": 0
-            },
-            {
-                "id": 101461,
-                "icon": "abilities\/1014\/101461.webp",
-                "name": "Culling Turret",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Deploy a Culling Turret that grounds Punisher and blocks damage from the front while dealing massive damage.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Ammo": "200",
-                    "Damage": "10 damage per round",
-                    "Casting": "Rapid-fire projectiles that create a spell field upon impact",
-                    "Cooldown": "20s",
-                    "Fire Rate": "12.5 rounds per second",
-                    "Turret Health": "600",
-                    "Explosion Range": "3m spherical radius",
-                    "Explosion Damage": "10 damage per round",
-                    "Crosshair Spread Radius (at 10m)": "Start with a spread radius of 0.2m, which reduces to 0.1m after 10 shots, and further decreases to 0.05m after 20 shots"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101462,
-                "icon": "abilities\/1014\/101462.webp",
-                "name": "Culling Turret Fire",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
             {
                 "id": 101481,
                 "icon": "abilities\/1014\/101481.webp",
@@ -1451,52 +404,114 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 101482,
-                "name": "Final Judgement Fire",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 101483,
-                "name": "The Punisher Back-mounted Missiles",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 101491,
-                "name": "The Punisher Rifle - Melee Basic Attack",
+                "id": 101431,
+                "icon": "abilities\/1014\/101431.webp",
+                "name": "Adjudication",
                 "type": "Weapon",
                 "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 101492,
-                "name": "Justice Sense",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
+                "description": "Fire at enemies with Adjudication, his Automatic Rifle.",
                 "additional_fields": {
-                    "Key": "C",
-                    "Range": "5m spherical radius",
-                    "Damage": "45",
-                    "Casting": "Projectile with an arced trajectory",
-                    "Cooldown": "15s",
-                    "Projectile Speed": "40 m\/s",
-                    "Blind Effect Duration": "1.5s"
+                    "Key": "Left Click",
+                    "Ammo": "40",
+                    "Damage": "19 damage per round",
+                    "Casting": "Rapid-fire projectile",
+                    "Fire Rate": "10 rounds per second",
+                    "Critical Hit": "Yes",
+                    "Damage Falloff": "Falloff begins at 20m, decreasing to 85% at 40m",
+                    "Crosshair Spread Radius (at 10m)": "Up to a 0.075m radius."
                 },
                 "transformation_id": 0
             },
             {
-                "id": 101493,
-                "name": "Ancient Judgement",
+                "id": 101441,
+                "icon": "abilities\/1014\/101441.webp",
+                "name": "Deliverance",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Fire at enemies with Deliverance, his Shotgun.",
+                "additional_fields": {
+                    "Key": "Left Click",
+                    "Ammo": "8",
+                    "Damage": "9.5 damage per round",
+                    "Casting": "Shotgun projectiles that hit instantly",
+                    "Fire Rate": "1.43 rounds per second",
+                    "Critical Hit": "Yes",
+                    "Damage Falloff": "Falloff begins at 8m, decreasing to 40% at 15m",
+                    "Bullets Fired Each Cast": "16",
+                    "Crosshair Spread Radius (at 10m)": "0.6m"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 101433,
+                "icon": "abilities\/1014\/101433.webp",
+                "name": "Scourge Grenade",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
+                "description": "Throw a smoke grenade forward to <Debuff>Block Enemies' Vision<\/> and leap backward.",
+                "additional_fields": {
+                    "Key": "Right Click",
+                    "Range": "5m spherical radius",
+                    "Damage": "45",
+                    "Casting": "Projectile with an arced trajectory",
+                    "Cooldown": "8s",
+                    "Special Effect": "Create a temporary smokescreen that obstructs vision",
+                    "Projectile Speed": "40 m\/s",
+                    "Backward Jump Distance": "9m"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 101411,
+                "icon": "abilities\/1014\/101411.webp",
+                "name": "Warrior's Gaze",
+                "type": "Passive",
+                "isCollab": false,
+                "description": "Retain vision of enemies that disappear from view for a short duration.",
+                "additional_fields": {
+                    "Key": "Passive",
+                    "Range": "30m spherical radius",
+                    "Duration": "3s",
+                    "Special Effect": "Retain vision of enemies that disappear from view for a short duration"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 101451,
+                "icon": "abilities\/1014\/101451.webp",
+                "name": "Vantage Connection",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Launch a hook to generate a cable that enables Punisher to move rapidly by pressing {Interactive}.",
+                "additional_fields": {
+                    "Key": "SHIFT",
+                    "Casting": "Dash",
+                    "Cooldown": "20s",
+                    "Dash Speed": "25 m\/s",
+                    "Cable Length": "5m - 35m",
+                    "Cable Attachment Angle": "20° - 160°"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 101461,
+                "icon": "abilities\/1014\/101461.webp",
+                "name": "Culling Turret",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Deploy a Culling Turret that grounds Punisher and blocks damage from the front while dealing massive damage.",
+                "additional_fields": {
+                    "Key": "E",
+                    "Ammo": "200",
+                    "Damage": "10 damage per round",
+                    "Casting": "Rapid-fire projectiles that create a spell field upon impact",
+                    "Cooldown": "20s",
+                    "Fire Rate": "12.5 rounds per second",
+                    "Turret Health": "600",
+                    "Explosion Range": "3m spherical radius",
+                    "Explosion Damage": "10 damage per round",
+                    "Crosshair Spread Radius (at 10m)": "Start with a spread radius of 0.2m, which reduces to 0.1m after 10 shots, and further decreases to 0.05m after 20 shots"
+                },
                 "transformation_id": 0
             }
         ],
@@ -1571,43 +586,47 @@ export const heroData =[
         "skins": [
             "1015001",
             "1015100",
-            "1015300",
             "1015500",
             "1015501",
             "1015502",
             "1015503",
-            "1015504"
+            "1015300",
+            "1015504",
+            "1015101"
         ],
         "abilities": [
             {
-                "id": 101501,
-                "icon": "abilities\/1015\/101501.webp",
-                "name": "Windrider",
-                "type": "Passive",
+                "id": 101561,
+                "icon": "abilities\/1015\/101561.webp",
+                "name": "Omega Hurricane",
+                "type": "Ultimate",
                 "isCollab": false,
-                "description": "Hold {Jump} or {Crouch} to fly vertically. Use direction keys to fly freely.",
-                "transformation_id": 0
-            },
-            {
-                "id": 101511,
-                "icon": "abilities\/1015\/101511.webp",
-                "name": "Lightning Claw",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Melee attacks with lightning energy.",
+                "description": "Transform into a hurricane to draw in nearby enemies and deal damage.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Range": "8m spherical radius",
+                    "Damage": "80",
+                    "Casting": "Spherical Spell Field",
+                    "Energy Cost": "3400",
+                    "Special Effect": "Weather effects will be disabled during the Ultimate",
+                    "Attack Interval": "2 hits per second",
+                    "Tornado Duration": "5s",
+                    "Bonus Health (Self)": "450",
+                    "Maximum Selection Duration": "5s"
+                },
                 "transformation_id": 0
             },
             {
                 "id": 101521,
                 "icon": "abilities\/1015\/101521.webp",
                 "name": "Wind Blade",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Launch forward-piercing Wind Blades.",
                 "additional_fields": {
                     "Key": "Left Click",
                     "Ammo": "12",
-                    "Damage": "55 damage per round",
+                    "Damage": "60 damage per round",
                     "Casting": "Projectile that fires in a straight trajectory",
                     "Fire Rate": "2 rounds per second",
                     "Critical Hit": "No",
@@ -1676,48 +695,6 @@ export const heroData =[
                     "Damage Boost (Self)": "25%",
                     "Movement Boost (Ally)": "20%",
                     "Movement Boost (Self)": "40%"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101561,
-                "icon": "abilities\/1015\/101561.webp",
-                "name": "Omega Hurricane",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Transform into a hurricane to draw in nearby enemies and deal damage.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Range": "8m spherical radius",
-                    "Damage": "80",
-                    "Casting": "Spherical Spell Field",
-                    "Energy Cost": "3400",
-                    "Special Effect": "Weather effects will be disabled during the Ultimate",
-                    "Attack Interval": "2 hits per second",
-                    "Tornado Duration": "5s",
-                    "Bonus Health (Self)": "450",
-                    "Maximum Selection Duration": "5s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101571,
-                "icon": "abilities\/1015\/101571.webp",
-                "name": "Eye Of The Storm",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Draw in and launch forward <Orange>Chronoviums<\/>.",
-                "transformation_id": 0
-            },
-            {
-                "id": 101583,
-                "name": "Eternal Weather Witch",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Storm channels her elemental power into Adam Warlock. When Adam uses <Orange>Soaring Surge<\/>, his <Buff>movement speed<\/> is increased. While flying, Adam leaves behind a storm-charged trail that heals and <Buff>speeds up<\/> allies within it.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "5% Damage Boost"
                 },
                 "transformation_id": 0
             }
@@ -1797,36 +774,24 @@ export const heroData =[
         "skins": [
             "1016001",
             "1016100",
-            "1016101",
-            "1016300",
-            "1016301",
-            "1016302",
-            "1016303",
             "1016500",
             "1016501",
+            "1016800",
+            "1016300",
+            "1016301",
+            "ps1016303",
+            "1016302",
+            "1016101",
             "1016502",
             "1016503",
-            "1016800",
             "1016801",
-            "1016802"
+            "ps1016802",
+            "1016504",
+            "ps1016505",
+            "ps1016506"
         ],
         "abilities": [
             {
-                "id": 101611,
-                "icon": "abilities\/1016\/101611.webp",
-                "name": "Backstab",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Pull out a dagger to stab enemies, dealing extra damage when attacking an enemy from behind.",
-                "additional_fields": {
-                    "Key": "V",
-                    "Range": "3m",
-                    "Damage": "Damage: 30; Backstab Damage: +15 (total of 45)",
-                    "Casting": "Single-cast Spell Field"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 101621,
                 "icon": "abilities\/1016\/101621.webp",
                 "name": "Mystical Missile",
@@ -1843,7 +808,7 @@ export const heroData =[
                     "Critical Hit": "No",
                     "Damage Falloff": "Falloff begins at 0.5m, decreasing to 80% at 2.5m",
                     "Healing Per Hit": "10 per hit",
-                    "Projectile Speed": "100 m\/s",
+                    "Projectile Speed": "120 m\/s",
                     "Area Of Effect Healing": "40 per hit"
                 },
                 "transformation_id": 0
@@ -1865,25 +830,6 @@ export const heroData =[
                     "Special Effect": "The spell field is sustained by Rune Stones. It will disappear if the Rune Stone is destroyed or if its maximum duration is reached. Allies within the field will receive healing over time, and any damage taken will be converted into healing based on the amount of damage taken",
                     "Conversion Rate": "30%",
                     "Rune Stone Health": "100"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101632,
-                "icon": "abilities\/1016\/101632.webp",
-                "name": "Deific Blessing",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Mantis enhances Groot's wooden walls and Loki's Rune Stones with life energy. Groot can additionally unleash a Wild Wall, which, when in <Orange>Flora Colossus<\/> state, restores health to random nearby allies. Loki's Rune Stones grant allies within <Orange>Regeneration Domain<\/> a <Buff>Damage Boost<\/>.",
-                "additional_fields": {
-                    "Key": "Shift",
-                    "Range": "A cylindrical spell field with a radius of 6.5m and a height of 2m.",
-                    "Cooldown": "30s",
-                    "Damage Boost": "15%",
-                    "Healing Amount": "100\/s",
-                    "Conversion Rate": "30%",
-                    "Rune Stone Health": "100",
-                    "Maximum Duration for Summons": "5s"
                 },
                 "transformation_id": 0
             },
@@ -1945,7 +891,7 @@ export const heroData =[
                     "Key": "Q",
                     "Casting": "Targeted",
                     "Duration": "12s",
-                    "Energy Cost": "4300",
+                    "Energy Cost": "4500",
                     "Special Effect": "After transforming, Loki's Ultimate ability will be fully charged. Casting a transformation-type Ultimate ability will extend the duration of God of Mischief until the transformation ability ends"
                 },
                 "transformation_id": 0
@@ -1954,7 +900,7 @@ export const heroData =[
                 "id": 101611,
                 "icon": "abilities\/1016\/101611.webp",
                 "name": "Backstab",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Pull out a dagger to stab enemies, dealing extra damage when attacking an enemy from behind.",
                 "additional_fields": {
@@ -1963,131 +909,7 @@ export const heroData =[
                     "Damage": "Damage: 30; Backstab Damage: +15 (total of 45)",
                     "Casting": "Single-cast Spell Field"
                 },
-                "transformation_id": 1
-            },
-            {
-                "id": 101621,
-                "icon": "abilities\/1016\/101621.webp",
-                "name": "Mystical Missile",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Fire Mystical Missiles to heal allies or deal damage to enemies. Direct hits on allies provide extra healing.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "10",
-                    "Range": "3m spherical radius",
-                    "Damage": "The projectile deals no damage, while the spell field inflicts 25 damage per cast",
-                    "Casting": "Single-cast projectile with delayed impact that also generates a spell field",
-                    "Fire Rate": "1.75 rounds per second",
-                    "Critical Hit": "No",
-                    "Damage Falloff": "Falloff begins at 0.5m, decreasing to 80% at 2.5m",
-                    "Healing Per Hit": "10 per hit",
-                    "Projectile Speed": "100 m\/s",
-                    "Area Of Effect Healing": "40 per hit"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101631,
-                "icon": "abilities\/1016\/101631.webp",
-                "name": "Regeneration Domain",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Use Rune Stones to create a magical field that provides allies <Buff>Healing Over Time<\/> and converts incoming damage into further healing.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Range": "A cylindrical spell field with a radius of 5m and a height of 2m",
-                    "Casting": "Release a spell field at the location of Loki and the Illusion",
-                    "Cooldown": "30s",
-                    "Duration": "5s",
-                    "Healing Amount": "100\/s",
-                    "Special Effect": "The spell field is sustained by Rune Stones. It will disappear if the Rune Stone is destroyed or if its maximum duration is reached. Allies within the field will receive healing over time, and any damage taken will be converted into healing based on the amount of damage taken",
-                    "Conversion Rate": "30%",
-                    "Rune Stone Health": "100"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101632,
-                "icon": "abilities\/1016\/101632.webp",
-                "name": "Deific Blessing",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Mantis enhances Groot's wooden walls and Loki's Rune Stones with life energy. Groot can additionally unleash a Wild Wall, which, when in <Orange>Flora Colossus<\/> state, restores health to random nearby allies. Loki's Rune Stones grant allies within <Orange>Regeneration Domain<\/> a <Buff>Damage Boost<\/>.",
-                "additional_fields": {
-                    "Key": "Shift",
-                    "Range": "A cylindrical spell field with a radius of 6.5m and a height of 2m.",
-                    "Cooldown": "30s",
-                    "Damage Boost": "15%",
-                    "Healing Amount": "100\/s",
-                    "Conversion Rate": "30%",
-                    "Rune Stone Health": "100",
-                    "Maximum Duration for Summons": "5s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101641,
-                "icon": "abilities\/1016\/101641.webp",
-                "name": "Deception",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Become <Buff>Invisible<\/> and conjure an <Orange>Illusion<\/> to deceive enemies.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Casting": "Instant Cast",
-                    "Cooldown": "15s",
-                    "Healing Amount": "Health regenerates at a rate of 20 Health per second while invisible",
-                    "Special Effect": "Loki leaves an illusion in his place and becomes invisible while continuously healing himself. This invisibility has no time limit, but any actions other than casting Devious Exchange, reloading, or casting Doppelganger will render him visible"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101651,
-                "icon": "abilities\/1016\/101651.webp",
-                "name": "Doppelganger",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Project an <Orange>Illusion<\/> that can cast some of Loki's abilities.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Casting": "Targeted",
-                    "Cooldown": "2 charges, with each charge taking 12s to recharge",
-                    "Special Effect": "Project an Illusion at a selected location",
-                    "Maximum Distance": "30m"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101652,
-                "icon": "abilities\/1016\/101652.webp",
-                "name": "Devious Exchange",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Swap with the selected <Orange>Illusion<\/>.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Casting": "Targeted",
-                    "Cooldown": "15s",
-                    "Maximum Distance": "30m"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 101661,
-                "icon": "abilities\/1016\/101661.webp",
-                "name": "God Of Mischief",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Shapeshift into a targeted ally or enemy hero and use all their abilities except any of their Team-Up Abilities.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Targeted",
-                    "Duration": "12s",
-                    "Energy Cost": "4300",
-                    "Special Effect": "After transforming, Loki's Ultimate ability will be fully charged. Casting a transformation-type Ultimate ability will extend the duration of God of Mischief until the transformation ability ends"
-                },
-                "transformation_id": 1
+                "transformation_id": 0
             }
         ],
         "meta": [
@@ -2159,25 +981,17 @@ export const heroData =[
         "logo": "characters\/human-torch-logo-small.webp",
         "skins": [
             "1017001",
+            "1017500",
             "1017100",
             "1017101",
-            "1017102",
-            "1017300",
-            "1017500",
             "1017501",
             "1017502",
-            "1017504",
-            "1017800"
+            "1017800",
+            "ps1017504",
+            "1017300",
+            "1017102"
         ],
         "abilities": [
-            {
-                "id": 101701,
-                "name": "Human Torch Basic Flight Ability",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "The Human Torch can switch to plasma state at any time, enhancing his mobility but continuously draining his stamina.",
-                "transformation_id": 0
-            },
             {
                 "id": 101711,
                 "icon": "abilities\/1017\/101711.webp",
@@ -2208,7 +1022,7 @@ export const heroData =[
                 "description": "Dash forward, then enter a state of <Buff>accelerated ascent<\/>. This ability has 2 charges.",
                 "additional_fields": {
                     "Key": "SHIFT",
-                    "Cooldown": "2 charges, with each charge taking 10s to recharge",
+                    "Cooldown": "2 charges, with each charge taking 8s to recharge",
                     "Duration": "4s",
                     "Movement Boost": "2.5m\/s",
                     "Maximum Distance": "10m"
@@ -2246,7 +1060,7 @@ export const heroData =[
                     "Key": "F",
                     "Range": "5m spherical radius",
                     "Damage": "40",
-                    "Cooldown": "20s",
+                    "Cooldown": "15s",
                     "Bonus Health": "50",
                     "Max Dash Speed": "80m\/s",
                     "Flame Field Detonation Range": "3m spherical radius",
@@ -2278,7 +1092,7 @@ export const heroData =[
                 "name": "Supernova",
                 "type": "Ultimate",
                 "isCollab": false,
-                "description": "Explode with cosmic fire to deal damage to enemies within range and enter <Orange>Supernova<\/> state. While in Supernova state, <Orange>Blazing Blast<\/> will transform into <Orange>Flame Tornado<\/>, and <Orange>Plasma Body<\/> can be activated without any cost.",
+                "description": "Explode with cosmic fire to deal damage to enemies within range and enter <Orange>Supernova<\/> state. While in Supernova state, <Orange>Blazing Blast<\/> will transform into <Orange>Flame Tornado<\/>, and <Orange>Plasma Body's<\/> charges are replenished.",
                 "additional_fields": {
                     "Key": "Q",
                     "Duration": "8s",
@@ -2289,51 +1103,6 @@ export const heroData =[
                     "Activation Shock Wave Range": "20m spherical radius",
                     "Flame Tornado Unleash Speed": "0.7s per use",
                     "Flame Tornado Continuous Damage": "110\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101771,
-                "icon": "abilities\/1017\/101771.webp",
-                "name": "Flame Fist",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "The Human Torch alternates punching forward with both hands, with the power of the flames in his hands dispersing ahead.",
-                "transformation_id": 0
-            },
-            {
-                "id": 101781,
-                "icon": "abilities\/1017\/101781.webp",
-                "name": "Burning Soar",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Soar rapidly upwards.",
-                "transformation_id": 0
-            },
-            {
-                "id": 101792,
-                "name": "United Siblings",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "The Invisible Woman taps into her powers, channeling Psionic Might to fortify the entire Fantastic Four team. This formidable force bolsters Human Torch, The Thing, and Mister Fantastic, granting damage resistance. Once activated, they can continually generate <Buff>Bonus Health<\/>, making up for lost Health.",
-                "transformation_id": 0
-            },
-            {
-                "id": 101794,
-                "name": "Two In One",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "X",
-                    "Damage": "Launch-up spell field causes 30 damage; mobility abilities disabling spell field causes 15 damage per second",
-                    "Cooldown": "Successfully interacted: 30s; fail to interact: 3s",
-                    "Flight Speed": "15m\/s",
-                    "Launch Up Range": "A cylindrical spell field with a radius of 8m and a height of 1m",
-                    "Maximum Distance": "20m",
-                    "Maximum Flight Duration": "8s",
-                    "Mobility Abilities Disabling Range": "A cylindrical spell field with a radius of 8m and a height of 8m",
-                    "Slam Down Initial Horizontal Velocity": "15m\/s"
                 },
                 "transformation_id": 0
             }
@@ -2386,7 +1155,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/doctor-strange-headbig-0.webp",
                 "name": "Doctor Strange",
-                "health": "575",
+                "health": "650",
                 "movement_speed": "6 m\/s"
             }
         ],
@@ -2409,17 +1178,37 @@ export const heroData =[
         "skins": [
             "1018001",
             "1018100",
-            "1018101",
+            "1018800",
             "1018300",
+            "1018500",
+            "1018501",
             "1018301",
+            "1018101",
             "1018302",
             "1018303",
             "1018304",
-            "1018500",
-            "1018501",
-            "1018800"
+            "1018305",
+            "ps1018307",
+            "ps1018308"
         ],
         "abilities": [
+            {
+                "id": 101871,
+                "icon": "abilities\/1018\/101871.webp",
+                "name": "Eye Of Agamotto",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Separate nearby enemies' <Orange>Souls<\/> from their bodies. Damage dealt to these <Orange>Souls<\/> is transferred to their physical bodies.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Range": "10m spherical radius",
+                    "Damage": "60",
+                    "Casting": "Single-cast spell field that surrounds the caster",
+                    "Energy Cost": "3100",
+                    "Soul Separation Duration": "3s"
+                },
+                "transformation_id": 0
+            },
             {
                 "id": 101811,
                 "icon": "abilities\/1018\/101811.webp",
@@ -2429,13 +1218,27 @@ export const heroData =[
                 "description": "Cast Daggers of Denak forward.",
                 "additional_fields": {
                     "Key": "Left Click",
-                    "Ammo": "10 (1 dagger per release)",
-                    "Damage": "16",
+                    "Ammo": "12 (1 dagger per release)",
+                    "Damage": "18",
                     "Casting": "Five-round delayed hit projectiles",
                     "Fire Rate": "5.56 rounds per second, with a 0.03-second interval between every two rounds",
                     "Critical Hit": "No",
                     "Damage Falloff": "Falloff begins at 10m, decreasing to 80% at 20m",
                     "Projectile Speed": "60 m\/s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 101861,
+                "name": "Pentagram Of Farallah",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Open portals between two locations, enabling all units to travel through them.",
+                "additional_fields": {
+                    "Key": "F",
+                    "Casting": "Multi-segment release",
+                    "Cooldown": "180s",
+                    "Duration": "20s"
                 },
                 "transformation_id": 0
             },
@@ -2450,7 +1253,7 @@ export const heroData =[
                     "Key": "Right Click",
                     "Casting": "Channeled",
                     "Recovery Speed": "60\/s",
-                    "Maximum Shield Value": "700",
+                    "Maximum Shield Value": "850",
                     "Cooldown After Destroyed": "3s",
                     "Delayed Recovery After Release": "1s"
                 },
@@ -2473,51 +1276,17 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 101853,
-                "name": "Psionic Vortex",
-                "type": "Normal",
+                "id": 101881,
+                "icon": "abilities\/1018\/101881.webp",
+                "name": "Price Of Magic",
+                "type": "Passive",
                 "isCollab": false,
-                "description": "Invisible Woman enhances Doctor Strange's <Orange>Maelstrom of Madness<\/> with a psionic explosion. The explosion damages and pulls enemies toward Doctor Strange. Based on the explosion's damage, Doctor Strange and nearby allies gain <Buff>Bonus Health<\/>.",
+                "description": "<Orange>Dark Magic<\/> accumulates with every hit on an enemy. If <Orange>Dark Magic<\/> peaks for too long, Doctor Strange will be cursed with <Debuff>Anti-Heal<\/>.",
                 "additional_fields": {
-                    "Key": "E",
-                    "Range": "8m spherical radius spell field",
-                    "Damage": "Each point of energy deals 1.3 damage.",
-                    "Cooldown": "6s",
-                    "Special Effect": "The spell field pulls enemies in range toward Doctor Strange",
-                    "Bonus Max Health": "75",
-                    "Ally Bonus Health Conversion": "0.2",
-                    "Self Bonus Health Conversion": "0.3"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101861,
-                "name": "Pentagram Of Farallah",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Open portals between two locations, enabling all units to travel through them.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Casting": "Multi-segment release",
-                    "Cooldown": "180s",
-                    "Duration": "20s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 101871,
-                "icon": "abilities\/1018\/101871.webp",
-                "name": "Eye Of Agamotto",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Separate nearby enemies' <Orange>Souls<\/> from their bodies. Damage dealt to these <Orange>Souls<\/> is transferred to their physical bodies.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Range": "10m spherical radius",
-                    "Damage": "60",
-                    "Casting": "Single-cast spell field that surrounds the caster",
-                    "Energy Cost": "3100",
-                    "Soul Separation Duration": "3s"
+                    "Key": "Passive",
+                    "Anti-Heal Duration": "2s",
+                    "Generate Dark Magic": "Daggers of Denak: Each hit generates 3.5 Dark Magic. When using the V key, every enemy hit generates 10 Dark Magic",
+                    "Anti-Heal Activation Delay at Peak Dark Magic": "3s"
                 },
                 "transformation_id": 0
             },
@@ -2535,15 +1304,6 @@ export const heroData =[
                     "Dash Distance": "8m",
                     "Free-Flight Duration": "6s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 101892,
-                "icon": "abilities\/1018\/101892.webp",
-                "name": "Levitate",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "While aloft, hold SPACE to levitate for a short duration; release to descend.",
                 "transformation_id": 0
             }
         ],
@@ -2617,24 +1377,47 @@ export const heroData =[
         "skins": [
             "1020001",
             "1020100",
-            "1020101",
-            "1020102",
             "1020300",
+            "1020800",
             "1020301",
-            "1020302",
-            "1020303",
-            "1020304",
-            "1020305",
             "1020500",
+            "1020102",
+            "1020101",
+            "1020302",
+            "ps1020303",
+            "ps1020304",
+            "1020305",
             "1020501",
-            "1020800"
+            "1020306",
+            "1020307"
         ],
         "abilities": [
+            {
+                "id": 102071,
+                "icon": "abilities\/1020\/102071.webp",
+                "name": "Soul Resurgence",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Release energy around her while moving, providing <Buff>Healing Over Time<\/> and <Buff>Movement Boosts<\/> for surrounding allies. Excess healing converts to <Buff>Bonus Health<\/>.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Range": "15m spherical radius",
+                    "Casting": "Persistent spell field that surrounds the caster",
+                    "Duration": "8s",
+                    "Energy Cost": "4300",
+                    "Healing Amount": "150",
+                    "Movement Boost": "3m\/s",
+                    "Excess Healing\/Max Health Conversion": "150",
+                    "Caster & Ally One-time Healing Amount": "200",
+                    "Excess Healing\/Bonus Health Conversion": "100%"
+                },
+                "transformation_id": 0
+            },
             {
                 "id": 102011,
                 "icon": "abilities\/1020\/102011.webp",
                 "name": "Life Energy Blast",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Fire an energy thorn and regain one <Orange>Life Orb<\/> after a critical hit.",
                 "additional_fields": {
@@ -2651,35 +1434,20 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102031,
-                "icon": "abilities\/1020\/102031.webp",
-                "name": "Nature's Favor",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Receive a <Buff>Movement Boost<\/> when not injured and <Orange>Healing Over Time<\/> when consuming <Buff>Life Orbs<\/>.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Duration": "8s",
-                    "Healing Amount": "12.5 per second",
-                    "Special Effect": "Consume Life Orbs to receive Healing Over Time",
-                    "Out-of-Combat Movement Speed": "7.5m\/s",
-                    "Time Required to Leave Combat": "3s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102041,
-                "icon": "abilities\/1020\/102041.webp",
-                "name": "Allied Inspiration",
+                "id": 102061,
+                "icon": "abilities\/1020\/102061.webp",
+                "name": "Healing Flower",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Consume <Orange>Life Orbs<\/> to grant allies a <Buff>Damage<\/> and <Buff>Speed<\/> Boost.",
+                "description": "Consume <Orange>Life Orbs<\/> to grant allies <Buff>Healing Over Time<\/>.",
                 "additional_fields": {
-                    "Key": "E",
+                    "Key": "Right Click",
                     "Casting": "Targeted",
                     "Cooldown": "Consume 1 Life Orb",
                     "Duration": "8s (16s maximum duration)",
-                    "Damage Boost": "12%"
+                    "Special Effect": "Healing Flower provides two types of healing effects: One-time Healing and Healing Over Time",
+                    "One-time Healing Amount": "60",
+                    "Healing Over Time Amount": "\n\t\t\t\t\t\t10 + 2.5% of the target's maximum Health per second\n\t\t\t\t\t\t"
                 },
                 "transformation_id": 0
             },
@@ -2703,41 +1471,36 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102061,
-                "icon": "abilities\/1020\/102061.webp",
-                "name": "Healing Flower",
+                "id": 102041,
+                "icon": "abilities\/1020\/102041.webp",
+                "name": "Allied Inspiration",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Consume <Orange>Life Orbs<\/> to grant allies <Buff>Healing Over Time<\/>.",
+                "description": "Consume <Orange>Life Orbs<\/> to grant allies a <Buff>Damage<\/> and <Buff>Speed<\/> Boost.",
                 "additional_fields": {
-                    "Key": "Right Click",
+                    "Key": "E",
                     "Casting": "Targeted",
                     "Cooldown": "Consume 1 Life Orb",
                     "Duration": "8s (16s maximum duration)",
-                    "Special Effect": "Healing Flower provides two types of healing effects: One-time Healing and Healing Over Time",
-                    "One-time Healing Amount": "55",
-                    "Healing Over Time Amount": "\n\t\t\t\t\t\t10 + 2.5% of the target's maximum Health per second\n\t\t\t\t\t\t"
+                    "Damage Boost": "8%",
+                    "Movement Boost": "1m\/s"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 102071,
-                "icon": "abilities\/1020\/102071.webp",
-                "name": "Soul Resurgence",
-                "type": "Ultimate",
+                "id": 102031,
+                "icon": "abilities\/1020\/102031.webp",
+                "name": "Nature's Favor",
+                "type": "Passive",
                 "isCollab": false,
-                "description": "Release energy around her while moving, providing <Buff>Healing Over Time<\/> and <Buff>Movement Boosts<\/> for surrounding allies. Excess healing converts to <Buff>Bonus Health<\/>.",
+                "description": "Receive a <Buff>Movement Boost<\/> when not injured and <Orange>Healing Over Time<\/> when consuming <Buff>Life Orbs<\/>.",
                 "additional_fields": {
-                    "Key": "Q",
-                    "Range": "15m spherical radius",
-                    "Casting": "Persistent spell field that surrounds the caster",
+                    "Key": "Passive",
                     "Duration": "8s",
-                    "Energy Cost": "4300",
-                    "Healing Amount": "150",
-                    "Movement Boost": "3m\/s",
-                    "Excess Healing\/Max Health Conversion": "150",
-                    "Caster & Ally One-time Healing Amount": "200",
-                    "Excess Healing\/Bonus Health Conversion": "100%"
+                    "Healing Amount": "12.5 per second",
+                    "Special Effect": "Consume Life Orbs to receive Healing Over Time",
+                    "Out-of-Combat Movement Speed": "7.5m\/s",
+                    "Time Required to Leave Combat": "3s"
                 },
                 "transformation_id": 0
             },
@@ -2817,7 +1580,7 @@ export const heroData =[
             "Avengers"
         ],
         "difficulty": "4",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Projectile Heroes",
         "role": "DUELIST",
         "image_square": "characters\/hawkeye-square.webp",
         "image_transverse": "characters\/hawkeye-transverse.webp",
@@ -2828,13 +1591,16 @@ export const heroData =[
         "skins": [
             "1021001",
             "1021100",
-            "1021101",
-            "1021102",
             "1021300",
-            "1021301",
             "1021500",
             "1021501",
-            "1021502"
+            "1021502",
+            "1021101",
+            "1021301",
+            "1021102",
+            "1021302",
+            "ps1021303",
+            "ps1021304"
         ],
         "abilities": [
             {
@@ -2867,14 +1633,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102121,
-                "name": "Switch Arrows",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 102131,
                 "icon": "abilities\/1021\/102131.webp",
                 "name": "Piercing Arrow",
@@ -2887,9 +1645,24 @@ export const heroData =[
                     "Damage": "28 - 70 (Maximum damage is achieved after 0.9s of charging)",
                     "Casting": "Charged projectile with an arced trajectory",
                     "Critical Hit": "Yes",
-                    "Projectile Speed": "120 - 180 m\/s (Maximum speed is achieved after 0.9s of charging)",
+                    "Projectile Speed": "130 - 195 m\/s (Maximum speed is achieved after 0.9s of charging)",
                     "Minimum Charge Time": "0.7s",
                     "Slow Rate While Charging": "-20%"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 102191,
+                "icon": "abilities\/1021\/102191.webp",
+                "name": "Ronin Slash",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Swing the wakizashi to strike frontal enemies, deflecting all incoming <Orange>projectiles<\/>.",
+                "additional_fields": {
+                    "Key": "V",
+                    "Casting": "Melee",
+                    "Special Effect": "This ability cannot block explosions or effects created by projectiles on hit",
+                    "Maximum Distance": "3m"
                 },
                 "transformation_id": 0
             },
@@ -2969,49 +1742,6 @@ export const heroData =[
                     "\n\t\t\t\t\t\tDraw Speed Boost Multiplier\n\t\t\t\t\t\t": "1.5"
                 },
                 "transformation_id": 0
-            },
-            {
-                "id": 102191,
-                "icon": "abilities\/1021\/102191.webp",
-                "name": "Ronin Slash",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swing a wakizashi to strike frontal enemies, deflecting all incoming <Orange>Projectiles<\/>.",
-                "additional_fields": {
-                    "Key": "V",
-                    "Casting": "Melee",
-                    "Special Effect": "This ability cannot block explosions or effects created by projectiles on hit",
-                    "Maximum Distance": "3m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102193,
-                "name": "Ice Arrow",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Luna Snow grants Winter's Chill to Hawkeye and Iron Fist. Hawkeye can shoot an <Orange>Ice Arrow<\/> that <Debuff>Stuns<\/> enemies if it travels a certain distance; otherwise, it <Debuff>Slows<\/> the target. The farther the arrow flies, the more damage it deals. When Iron Fist activates <Orange>Harmony Recovery<\/>, he can heal nearby allies with <Orange>Lunar Chi<\/>.",
-                "transformation_id": 0
-            },
-            {
-                "id": 102194,
-                "name": "Moonlit Slash",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Cloak & Dagger share light and dark energy with Hawkeye and Psylocke. When Hawkeye uses <Orange>Crescent Slash<\/>, he also releases a blade wave that heals and <Buff>boosts healing<\/> for teammates, while inflicting damage and <Debuff>Vulnerability<\/> on enemies. Psylocke can launch a Light Boomerang Dart that heals allies, harms enemies, and provides her with temporary healing upon return. She can also unleash a ring of Dark Darts that slow enemies while she briefly enters a <Buff>Phased<\/> state.",
-                "additional_fields": {
-                    "Key": "Shift",
-                    "Cooldown": "12s",
-                    "Healing Boost": "0.15",
-                    "Blade Wave Range": "Length: 2m, Width: 6m, Height: 2m",
-                    "Blade Wave Speed": "60 m\/s",
-                    "Blade Wave Damage": "60",
-                    "Blade Wave Healing": "60",
-                    "Vulnerability Ratio": "0.15",
-                    "Healing Boost Duration": "4s",
-                    "Vulnerability Duration": "4s"
-                },
-                "transformation_id": 0
             }
         ],
         "meta": [
@@ -3062,7 +1792,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/captain-america-headbig-0.webp",
                 "name": "Captain America",
-                "health": "575",
+                "health": "300+300 Regenerative Shield",
                 "movement_speed": "6 m\/s"
             }
         ],
@@ -3073,7 +1803,7 @@ export const heroData =[
             "Avengers"
         ],
         "difficulty": "3",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Melee Heroes",
         "role": "VANGUARD",
         "image_square": "characters\/captain-america-square.webp",
         "image_transverse": "characters\/captain-america-transverse.webp",
@@ -3083,17 +1813,19 @@ export const heroData =[
         "logo": "characters\/captain-america-logo-small.webp",
         "skins": [
             "1022001",
-            "1022100",
             "1022300",
-            "1022301",
-            "1022302",
-            "1022500",
+            "1022100",
+            "1022801",
             "1022501",
+            "1022500",
             "1022502",
             "1022503",
             "1022504",
+            "1022301",
+            "1022302",
             "1022505",
-            "1022801"
+            "1022303",
+            "1022102"
         ],
         "abilities": [
             {
@@ -3114,22 +1846,6 @@ export const heroData =[
                     "Attack Interval": "Melee 1st Hit: 0.4s, Melee 2nd Hit: 0.5s, Flying Shield 1st Hit: 0.5s, Flying Shield 2nd Hit: 0.57s",
                     "Max Flying Distance": "25m",
                     "Shield Flying Speed": "60m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102236,
-                "icon": "abilities\/1022\/102236.webp",
-                "name": "Liberty Rush",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Raise the shield and charge forward.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Damage": "30",
-                    "Casting": "Single-cast forward dash",
-                    "Cooldown": "10s",
-                    "Dash Distance": "12m"
                 },
                 "transformation_id": 0
             },
@@ -3165,14 +1881,6 @@ export const heroData =[
                     "Movement Boost": "33.40%",
                     "Fearless Leap Height": "5m"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 102252,
-                "name": "Fearless Leap",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Leap high into the air ahead, enabling <Orange>Super-Soldier Slam<\/>.",
                 "transformation_id": 0
             },
             {
@@ -3230,27 +1938,18 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102291,
-                "name": "Captain's Spirit",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "Captain America gain 100 Max Health"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102292,
-                "icon": "abilities\/1022\/102292.webp",
-                "name": "Captain's Spirit",
+                "id": 102236,
+                "icon": "abilities\/1022\/102236.webp",
+                "name": "Liberty Rush",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Inspired by Captain America's resolve, Winter Soldier can leap to the aid of a designated ally, slamming the ground with his mechanical arm to damage nearby foes and grant <Buff>Bonus Health<\/> to allies within range. Captain America and Winter Soldier can interact with each other once both parties confirm. The duo then collides and unleashes a shockwave that damages and <Debuff>slows<\/> enemies.",
+                "description": "Raise the shield and charge forward.",
                 "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "Captain America gain 100 Max Health"
+                    "Key": "F",
+                    "Damage": "30",
+                    "Casting": "Single-cast forward dash",
+                    "Cooldown": "10s",
+                    "Dash Distance": "12m"
                 },
                 "transformation_id": 0
             }
@@ -3314,7 +2013,7 @@ export const heroData =[
             "Guardiansofthegalaxy"
         ],
         "difficulty": "1",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Projectile Heroes",
         "role": "STRATEGIST",
         "image_square": "characters\/rocket-raccoon-square.webp",
         "image_transverse": "characters\/rocket-raccoon-transverse.webp",
@@ -3325,24 +2024,25 @@ export const heroData =[
         "skins": [
             "1023001",
             "1023100",
-            "1023101",
             "1023300",
+            "1023801",
             "1023301",
             "1023302",
-            "1023303",
-            "1023304",
+            "ps1023303",
+            "ps1023304",
+            "1023500",
+            "1023101",
             "1023305",
             "1023306",
             "1023307",
-            "1023500",
-            "1023801"
+            "1023308"
         ],
         "abilities": [
             {
                 "id": 102301,
                 "icon": "abilities\/1023\/102301.webp",
                 "name": "Wild Crawl",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
                 "description": "Hold {Jump} to run on a wall.",
                 "additional_fields": {
@@ -3371,37 +2071,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102322,
-                "icon": "abilities\/1023\/102322.webp",
-                "name": "Repair Mode",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Shoot bouncing spheres to heal allies. Directly hitting an ally provides extra healing.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Ammo": "8",
-                    "Range": "5m spherical radius",
-                    "Casting": "Single-cast projectile with delayed impact that also generates a spell field",
-                    "Duration": "5s",
-                    "Fire Rate": "2 rounds per second",
-                    "Special Effect": "One-time healing for allies when projectile hits them，Bouncing Spheres will bounce off surfaces upon contact, with a maximum of 10 bounces. When they approach injured allies, their speed will reduce",
-                    "Projectile Speed": "80 m\/s",
-                    "Healing Amount (Ally)": "50\/s",
-                    "Healing Amount (Self)": "30\/s",
-                    "One-time Healing Amount": "55",
-                    "Projectile Speed Reduction": "7 m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102323,
-                "name": "Energy Gun Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Reload the Energy Gun",
-                "transformation_id": 0
-            },
-            {
                 "id": 102331,
                 "icon": "abilities\/1023\/102331.webp",
                 "name": "Jetpack Dash",
@@ -3414,19 +2083,6 @@ export const heroData =[
                     "Cooldown": "2 charges, with each charge taking 10s to recharge",
                     "Dash Distance": "8m",
                     "Dash Direction": "Crosshair Direction"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102332,
-                "icon": "abilities\/1023\/102332.webp",
-                "name": "Flying Ace",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Hold {Jump} to fall slowly.",
-                "additional_fields": {
-                    "Key": "Space",
-                    "Descending Speed": "3.5m\/s"
                 },
                 "transformation_id": 0
             },
@@ -3446,14 +2102,6 @@ export const heroData =[
                     "Maximum Revive Distance": "50m",
                     "Bonus Health From Armor Pack": "25"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 102344,
-                "name": "Web Server",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -3478,11 +2126,39 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102371,
-                "name": "Gravity Modification",
-                "type": "Normal",
+                "id": 102322,
+                "icon": "abilities\/1023\/102322.webp",
+                "name": "Repair Mode",
+                "type": "Weapon",
                 "isCollab": false,
-                "description": "Draw in and fling forward <Orange>Chronoviums<\/> to launch the hit enemy upward.",
+                "description": "Shoot bouncing spheres to heal allies. Directly hitting an ally provides extra healing.",
+                "additional_fields": {
+                    "Key": "Right Click",
+                    "Ammo": "8",
+                    "Range": "5m spherical radius",
+                    "Casting": "Single-cast projectile with delayed impact that also generates a spell field",
+                    "Duration": "5s",
+                    "Fire Rate": "2 rounds per second",
+                    "Special Effect": "One-time healing for allies when projectile hits them，Bouncing Spheres will bounce off surfaces upon contact, with a maximum of 10 bounces. When they approach injured allies, their speed will reduce",
+                    "Projectile Speed": "80 m\/s",
+                    "Healing Amount (Ally)": "50\/s",
+                    "Healing Amount (Self)": "30\/s",
+                    "One-time Healing Amount": "55",
+                    "Projectile Speed Reduction": "7 m\/s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 102332,
+                "icon": "abilities\/1023\/102332.webp",
+                "name": "Flying Ace",
+                "type": "Passive",
+                "isCollab": false,
+                "description": "Hold {Jump} to fall slowly.",
+                "additional_fields": {
+                    "Key": "Space",
+                    "Descending Speed": "3.5m\/s"
+                },
                 "transformation_id": 0
             }
         ],
@@ -3546,7 +2222,7 @@ export const heroData =[
             "Villains"
         ],
         "difficulty": "3",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Hitscan Heroes",
         "role": "DUELIST",
         "image_square": "characters\/hela-square.webp",
         "image_transverse": "characters\/hela-transverse.webp",
@@ -3557,19 +2233,41 @@ export const heroData =[
         "skins": [
             "1024001",
             "1024100",
-            "1024101",
             "1024301",
+            "1024500",
+            "1024101",
             "1024302",
             "1024303",
             "1024304",
+            "1024800",
             "1024305",
             "1024306",
-            "1024309",
-            "1024310",
-            "1024500",
-            "1024800"
+            "ps1024309",
+            "ps1024310",
+            "1024307",
+            "1024308",
+            "ps1024501",
+            "ps1024502"
         ],
         "abilities": [
+            {
+                "id": 102431,
+                "icon": "abilities\/1024\/102431.webp",
+                "name": "Nightsword Thorn",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Throw Nightsword Thorns.",
+                "additional_fields": {
+                    "Key": "Left Click",
+                    "Ammo": "10",
+                    "Damage": "80",
+                    "Casting": "Single-cast direct hit",
+                    "Fire Rate": "2 rounds per second",
+                    "Critical Hit": "Yes",
+                    "Damage Falloff": "Falloff begins at 18m, decreasing to 75% at 35m"
+                },
+                "transformation_id": 0
+            },
             {
                 "id": 102411,
                 "icon": "abilities\/1024\/102411.webp",
@@ -3586,28 +2284,10 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102431,
-                "icon": "abilities\/1024\/102431.webp",
-                "name": "Nightsword Thorn",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Throw Nightsword Thorns.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "10",
-                    "Damage": "70",
-                    "Casting": "Single-cast direct hit",
-                    "Fire Rate": "2 rounds per second",
-                    "Critical Hit": "Yes",
-                    "Damage Falloff": "Falloff begins at 18m, decreasing to 70% at 30m"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 102441,
                 "icon": "abilities\/1024\/102441.webp",
                 "name": "Piercing Night",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Fire multiple Nightsword Thorns that detonate after a delay.",
                 "additional_fields": {
@@ -3630,7 +2310,7 @@ export const heroData =[
                 "name": "Astral Flock",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Transform into a Nastrond Crow to glide forth, press again to undo the transformation. Gain <Buff>Bonus Health<\/> when the transformation ends.",
+                "description": "Transform into a Nastrond Crow to enter free flight, press again to undo the transformation. Gain <Buff>Bonus Health<\/> when the transformation ends.",
                 "additional_fields": {
                     "Key": "Shift",
                     "Casting": "Dash",
@@ -3683,87 +2363,16 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102472,
-                "name": "Goddess Of Death",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Straight-line projectile that generates a spell field upon impact",
-                    "Duration": "10s",
-                    "Fire Rate": "1 rounds per second",
-                    "Energy Cost": "4000",
-                    "Explosion Range": "6m spherical radius",
-                    "Explosion Damage": "125",
-                    "Projectile Speed": "80 m\/s",
-                    "Nastrond Crow Health": "1000",
-                    "Explosion Damage Falloff": "32% falloff at 4m."
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 102481,
                 "icon": "abilities\/1024\/102481.webp",
                 "name": "Hel's Descent",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
                 "description": "HOLD {Jump} to fall slowly.",
                 "additional_fields": {
                     "Key": "Space",
                     "Descending Speed": "3.5 m\/s",
                     "Horizontal Movement Speed": "6 m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102491,
-                "name": "Deathly Grasp",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Press F to pick up a large broken object. LEFT CLICK to throw it in the direction of crosshair.",
-                "transformation_id": 0
-            },
-            {
-                "id": 102493,
-                "icon": "abilities\/1024\/102493.webp",
-                "name": "Queen's Guard",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Absorb nearby <Orange>Chronovium<\/> and convert them into <Orange>bonus Health<\/>.",
-                "transformation_id": 0
-            },
-            {
-                "id": 102494,
-                "name": "Hel Tendrils",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Venom shares his symbiotes with Jeff and Hela. Jeff's <Orange>Guardian of the Deep<\/> provides nearby allies with continuous healing, releasing a large healing burst that converts any excess into <Buff>Bonus Health<\/> when it ends. Hela's <Orange>Hel Tendrils<\/> pulls in nearby enemies, <Debuff>slowing<\/> those that try to escape.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Range": "3m spherical radius spell field",
-                    "Cooldown": "10s",
-                    "Slow Effect": "Slow the enemies by 20% at the center, increasing to 40% at 2.5m from the center.",
-                    "Stun Duration": "0.3s",
-                    "Projectile Speed": "40 m\/s",
-                    "Spell Field Damage": "40",
-                    "Maximum Linking Distance": "5m",
-                    "Maximum Linking Duration": "2s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102495,
-                "name": "Death Knell",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Hela channels energy of the undead to empower Namor. When Namor strikes with his trident, a <Orange>spectral water column<\/> erupts at the target area. Enemies hit are <Debuff>Slowed<\/> and suffer <Debuff>Reduced Healing<\/>. Whenever Hela or Namor assist in a KO, an invulnerable <Orange>Undead Monstro<\/> spawns at the fallen enemy's position, automatically attacking the nearest foe for a short time before vanishing.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Damage Falloff": "Falloff begins at 20m, decreasing to 50% at 40m",
-                    "Undead Monstro Damage": "10",
-                    "Undead Monstro Duration": "3s",
-                    "Undead Monstro Fire Rate": "0.5s per hit"
                 },
                 "transformation_id": 0
             }
@@ -3847,13 +2456,17 @@ export const heroData =[
             "1025001",
             "1025100",
             "1025300",
+            "1025500",
             "1025301",
             "1025302",
             "1025303",
             "1025304",
-            "1025306",
-            "1025307",
-            "1025500"
+            "ps1025306",
+            "ps1025307",
+            "1025501",
+            "1025305",
+            "ps1025308",
+            "ps1025309"
         ],
         "abilities": [
             {
@@ -3872,8 +2485,8 @@ export const heroData =[
                     "Fire Rate": "2.27 hits per second",
                     "Critical Hit": "No",
                     "Special Effect": "The projectile features an attraction effect, pulling in the closest target to the crosshair and creating a spell field upon impact. This spell field provides healing effects",
-                    "Healing Per Hit": "16 per hit",
-                    "Area of Effect Healing": "16 per hit"
+                    "Healing Per Hit": "15 per hit",
+                    "Area of Effect Healing": "25 per hit"
                 },
                 "transformation_id": 0
             },
@@ -3888,9 +2501,9 @@ export const heroData =[
                     "Key": "Right Click",
                     "Range": "5m spherical radius",
                     "Casting": "Single-cast projectile with delayed impact that also generates a spell field",
-                    "Cooldown": "Veil of Lightforce & Terror Cape share charges, capped out at 2 with each taking 10s to recharge. After using either, both abilities enter a 2s cooldown",
+                    "Cooldown": "12s",
                     "Duration": "6s",
-                    "Healing Amount": "45\/s",
+                    "Healing Amount": "50\/s",
                     "Special Effect": "When a Spell Field is created, allies in range get a One-Time Healing of 60"
                 },
                 "transformation_id": 0
@@ -3909,65 +2522,12 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102552,
-                "icon": "abilities\/1025\/102552.webp",
-                "name": "Light's Embrace",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Switch to Dagger.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Casting": "Instant Cast"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 102561,
                 "icon": "abilities\/1025\/102561.webp",
                 "name": "Light Explosion",
                 "type": "Normal",
                 "isCollab": false,
                 "description": "Deploy a Veil of Lightforce to heal allies upon touch and grant them a <Buff>Healing Boost<\/>.",
-                "transformation_id": 0
-            },
-            {
-                "id": 102562,
-                "icon": "abilities\/1025\/102562.webp",
-                "name": "Terror Cape",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Deploy a Veil of Darkforce to damage enemies upon touch, applying <Debuff>Blind<\/> to narrow their sight and <Debuff>Vulnerability<\/> to amplify damage received.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Range": "Width: 6m, Height: 4.5m",
-                    "Damage": "55",
-                    "Casting": "Spell Field",
-                    "Cooldown": "12s",
-                    "Vulnerability": "28%",
-                    "Movement Speed": "20m\/s",
-                    "Special Effect": "The spell field advances along the casting path",
-                    "Maximum Distance": "25m",
-                    "Blinding Duration": "1.5s",
-                    "Vulnerability Duration": "3s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102571,
-                "icon": "abilities\/1025\/102571.webp",
-                "name": "Eternal Bond",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Perform four rapid dashes, healing allies and damaging enemies along the path.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Range": "A cylindrical spell field with a 4m radius and 15m in length",
-                    "Damage": "30\/s",
-                    "Casting": "Persistent Spell Field",
-                    "Duration": "11s",
-                    "Energy Cost": "4500",
-                    "Healing Amount": "250\/s"
-                },
                 "transformation_id": 0
             },
             {
@@ -3999,29 +2559,49 @@ export const heroData =[
                     "Key": "Right Click",
                     "Range": "10m spherical radius",
                     "Casting": "Persistent Spell Field",
-                    "Cooldown": "Veil of Lightforce & Terror Cape share charges, capped out at 2 with each taking 10s to recharge. After using either, both abilities enter a 2s cooldown",
+                    "Cooldown": "12s",
                     "Duration": "2s",
                     "Special Effect": "Allies within the area gain Invisibility and Movement Boost"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 102594,
-                "name": "Share Light & Dark Energy",
+                "id": 102562,
+                "icon": "abilities\/1025\/102562.webp",
+                "name": "Terror Cape",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
+                "description": "Deploy a Veil of Darkforce to damage enemies upon touch, applying <Debuff>Blind<\/> to narrow their sight and <Debuff>Vulnerability<\/> to amplify damage received.",
+                "additional_fields": {
+                    "Key": "E",
+                    "Range": "Width: 6m, Height: 4.5m",
+                    "Damage": "55",
+                    "Casting": "Spell Field",
+                    "Cooldown": "Veil of Lightforce & Terror Cape share charges, capped out at 2 with each taking 10s to recharge. After using either, both abilities enter a 2s cooldown",
+                    "Vulnerability": "28%",
+                    "Movement Speed": "20m\/s",
+                    "Special Effect": "The spell field advances along the casting path",
+                    "Maximum Distance": "25m",
+                    "Blinding Duration": "1.5s",
+                    "Vulnerability Duration": "3s"
+                },
                 "transformation_id": 0
             },
             {
-                "id": 102597,
-                "name": "From Shadow To Light",
-                "type": "Normal",
+                "id": 102571,
+                "icon": "abilities\/1025\/102571.webp",
+                "name": "Eternal Bond",
+                "type": "Ultimate",
                 "isCollab": false,
-                "description": "Cloak & Dagger inject light and dark energy into Hawkeye's katana. When Hawkeye uses <Orange>Crescent Slash<\/>, enemies hit are <Debuff>launched<\/> back, and a blade wave filled with light and energy sweeps forward. This wave passes through both allies and enemies: it heals and <Buff>boosts healing<\/> for allies, while damaging enemies and applying a <Debuff>healing reduction<\/>.",
+                "description": "Perform four rapid dashes, healing allies and damaging enemies along the path.",
                 "additional_fields": {
-                    "Key": "Passive",
-                    "Team-up Bonus": "15% Healing Boost"
+                    "Key": "Q",
+                    "Range": "A cylindrical spell field with a 4m radius and 15m in length",
+                    "Damage": "30\/s",
+                    "Casting": "Persistent Spell Field",
+                    "Duration": "11s",
+                    "Energy Cost": "4500",
+                    "Healing Amount": "250\/s"
                 },
                 "transformation_id": 0
             },
@@ -4041,8 +2621,8 @@ export const heroData =[
                     "Fire Rate": "2.27 hits per second",
                     "Critical Hit": "No",
                     "Special Effect": "The projectile features an attraction effect, pulling in the closest target to the crosshair and creating a spell field upon impact. This spell field provides healing effects",
-                    "Healing Per Hit": "16 per hit",
-                    "Area of Effect Healing": "16 per hit"
+                    "Healing Per Hit": "15 per hit",
+                    "Area of Effect Healing": "25 per hit"
                 },
                 "transformation_id": 1
             },
@@ -4057,9 +2637,9 @@ export const heroData =[
                     "Key": "Right Click",
                     "Range": "5m spherical radius",
                     "Casting": "Single-cast projectile with delayed impact that also generates a spell field",
-                    "Cooldown": "Veil of Lightforce & Terror Cape share charges, capped out at 2 with each taking 10s to recharge. After using either, both abilities enter a 2s cooldown",
+                    "Cooldown": "12s",
                     "Duration": "6s",
-                    "Healing Amount": "45\/s",
+                    "Healing Amount": "50\/s",
                     "Special Effect": "When a Spell Field is created, allies in range get a One-Time Healing of 60"
                 },
                 "transformation_id": 1
@@ -4078,47 +2658,12 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
-                "id": 102552,
-                "icon": "abilities\/1025\/102552.webp",
-                "name": "Light's Embrace",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Switch to Dagger.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Casting": "Instant Cast"
-                },
-                "transformation_id": 1
-            },
-            {
                 "id": 102561,
                 "icon": "abilities\/1025\/102561.webp",
                 "name": "Light Explosion",
                 "type": "Normal",
                 "isCollab": false,
                 "description": "Deploy a Veil of Lightforce to heal allies upon touch and grant them a <Buff>Healing Boost<\/>.",
-                "transformation_id": 1
-            },
-            {
-                "id": 102562,
-                "icon": "abilities\/1025\/102562.webp",
-                "name": "Terror Cape",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Deploy a Veil of Darkforce to damage enemies upon touch, applying <Debuff>Blind<\/> to narrow their sight and <Debuff>Vulnerability<\/> to amplify damage received.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Range": "Width: 6m, Height: 4.5m",
-                    "Damage": "55",
-                    "Casting": "Spell Field",
-                    "Cooldown": "12s",
-                    "Vulnerability": "28%",
-                    "Movement Speed": "20m\/s",
-                    "Special Effect": "The spell field advances along the casting path",
-                    "Maximum Distance": "25m",
-                    "Blinding Duration": "1.5s",
-                    "Vulnerability Duration": "3s"
-                },
                 "transformation_id": 1
             },
             {
@@ -4155,7 +2700,7 @@ export const heroData =[
                     "Critical Hit": "No",
                     "Special Effect": "Attacks will target the nearest enemy to the crosshair, dealing damage"
                 },
-                "transformation_id": 1
+                "transformation_id": 2
             },
             {
                 "id": 102591,
@@ -4168,81 +2713,9 @@ export const heroData =[
                     "Key": "Right Click",
                     "Range": "10m spherical radius",
                     "Casting": "Persistent Spell Field",
-                    "Cooldown": "Veil of Lightforce & Terror Cape share charges, capped out at 2 with each taking 10s to recharge. After using either, both abilities enter a 2s cooldown",
+                    "Cooldown": "12s",
                     "Duration": "2s",
                     "Special Effect": "Allies within the area gain Invisibility and Movement Boost"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 102594,
-                "name": "Share Light & Dark Energy",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 1
-            },
-            {
-                "id": 102597,
-                "name": "From Shadow To Light",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Cloak & Dagger inject light and dark energy into Hawkeye's katana. When Hawkeye uses <Orange>Crescent Slash<\/>, enemies hit are <Debuff>launched<\/> back, and a blade wave filled with light and energy sweeps forward. This wave passes through both allies and enemies: it heals and <Buff>boosts healing<\/> for allies, while damaging enemies and applying a <Debuff>healing reduction<\/>.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-up Bonus": "15% Healing Boost"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 102511,
-                "icon": "abilities\/1025\/102511.webp",
-                "name": "Lightforce Dagger",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Unleash a bouncing <Orange>Lightforce Dagger<\/> to damage enemies and heal nearby allies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "12",
-                    "Range": "8m spherical radius",
-                    "Damage": "18 damage per round",
-                    "Casting": "Single-cast projectile that generates a spell area upon impact",
-                    "Fire Rate": "2.27 hits per second",
-                    "Critical Hit": "No",
-                    "Special Effect": "The projectile features an attraction effect, pulling in the closest target to the crosshair and creating a spell field upon impact. This spell field provides healing effects",
-                    "Healing Per Hit": "16 per hit",
-                    "Area of Effect Healing": "16 per hit"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 102541,
-                "icon": "abilities\/1025\/102541.webp",
-                "name": "Dagger Storm",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Launch a volley of daggers, creating a <Buff>Healing-Over-Time<\/> field in the impact area. Allies in the area gain One-Time Healing when the field appears.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Range": "5m spherical radius",
-                    "Casting": "Single-cast projectile with delayed impact that also generates a spell field",
-                    "Cooldown": "Veil of Lightforce & Terror Cape share charges, capped out at 2 with each taking 10s to recharge. After using either, both abilities enter a 2s cooldown",
-                    "Duration": "6s",
-                    "Healing Amount": "45\/s",
-                    "Special Effect": "When a Spell Field is created, allies in range get a One-Time Healing of 60"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 102551,
-                "icon": "abilities\/1025\/102551.webp",
-                "name": "Shadow's Embrace",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Switch to Cloak.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Casting": "Instant Cast"
                 },
                 "transformation_id": 2
             },
@@ -4260,15 +2733,6 @@ export const heroData =[
                 "transformation_id": 2
             },
             {
-                "id": 102561,
-                "icon": "abilities\/1025\/102561.webp",
-                "name": "Light Explosion",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Deploy a Veil of Lightforce to heal allies upon touch and grant them a <Buff>Healing Boost<\/>.",
-                "transformation_id": 2
-            },
-            {
                 "id": 102562,
                 "icon": "abilities\/1025\/102562.webp",
                 "name": "Terror Cape",
@@ -4280,7 +2744,7 @@ export const heroData =[
                     "Range": "Width: 6m, Height: 4.5m",
                     "Damage": "55",
                     "Casting": "Spell Field",
-                    "Cooldown": "12s",
+                    "Cooldown": "Veil of Lightforce & Terror Cape share charges, capped out at 2 with each taking 10s to recharge. After using either, both abilities enter a 2s cooldown",
                     "Vulnerability": "28%",
                     "Movement Speed": "20m\/s",
                     "Special Effect": "The spell field advances along the casting path",
@@ -4305,61 +2769,6 @@ export const heroData =[
                     "Duration": "11s",
                     "Energy Cost": "4500",
                     "Healing Amount": "250\/s"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 102581,
-                "icon": "abilities\/1025\/102581.webp",
-                "name": "Darkforce Cloak",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Inflict continuous damage to an enemy.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "∞",
-                    "Range": "20m",
-                    "Damage": "80\/s",
-                    "Casting": "Cylindrical Spell Field",
-                    "Critical Hit": "No",
-                    "Special Effect": "Attacks will target the nearest enemy to the crosshair, dealing damage"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 102591,
-                "icon": "abilities\/1025\/102591.webp",
-                "name": "Dark Teleportation",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Enshroud nearby allies in the Darkforce Dimension and grant them <Buff>Phased<\/>, making them untargetable and invisible to enemies and granting them a <Buff>Movement Boost<\/>.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Range": "10m spherical radius",
-                    "Casting": "Persistent Spell Field",
-                    "Cooldown": "Veil of Lightforce & Terror Cape share charges, capped out at 2 with each taking 10s to recharge. After using either, both abilities enter a 2s cooldown",
-                    "Duration": "2s",
-                    "Special Effect": "Allies within the area gain Invisibility and Movement Boost"
-                },
-                "transformation_id": 2
-            },
-            {
-                "id": 102594,
-                "name": "Share Light & Dark Energy",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 2
-            },
-            {
-                "id": 102597,
-                "name": "From Shadow To Light",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Cloak & Dagger inject light and dark energy into Hawkeye's katana. When Hawkeye uses <Orange>Crescent Slash<\/>, enemies hit are <Debuff>launched<\/> back, and a blade wave filled with light and energy sweeps forward. This wave passes through both allies and enemies: it heals and <Buff>boosts healing<\/> for allies, while damaging enemies and applying a <Debuff>healing reduction<\/>.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-up Bonus": "15% Healing Boost"
                 },
                 "transformation_id": 2
             }
@@ -4412,7 +2821,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/black-panther-headbig-0.webp",
                 "name": "Black Panther",
-                "health": "275",
+                "health": "150+125 Regenerative Shield",
                 "movement_speed": "7m\/s"
             }
         ],
@@ -4434,15 +2843,29 @@ export const heroData =[
         "skins": [
             "1026001",
             "1026100",
-            "1026101",
             "1026300",
-            "1026301",
-            "1026302",
             "1026500",
+            "1026301",
             "1026501",
+            "1026101",
+            "1026302",
             "1026502"
         ],
         "abilities": [
+            {
+                "id": 102601,
+                "icon": "abilities\/1026\/102601.webp",
+                "name": "Panther's Cunning",
+                "type": "Passive",
+                "isCollab": false,
+                "description": "Deal higher damage when at low Health.",
+                "additional_fields": {
+                    "Key": "Passive",
+                    "Damage Boost": "20%",
+                    "Trigger Condition": "Health drops below 100"
+                },
+                "transformation_id": 0
+            },
             {
                 "id": 102611,
                 "icon": "abilities\/1026\/102611.webp",
@@ -4454,15 +2877,6 @@ export const heroData =[
                     "Key": "Space",
                     "Wall-Crawling Speed": "10m\/s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 102621,
-                "icon": "abilities\/1026\/102621.webp",
-                "name": "Tracker's Mark",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Activate the armor's stored Vibranium energy to attach a Vibranium Mark to an enemy.",
                 "transformation_id": 0
             },
             {
@@ -4552,30 +2966,6 @@ export const heroData =[
                     "Special Effect": "Gain 50% Damage Reduction during Bast's Descent startup animation"
                 },
                 "transformation_id": 0
-            },
-            {
-                "id": 102681,
-                "name": "Melee Normal Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 102691,
-                "name": "Wakandan Master",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Magik opens a portal that anchors an exit at its range limit or upon reactivation. {102600}{000001}{104900}{000001}{000003}{104800} can use the portal.",
-                "transformation_id": 0
-            },
-            {
-                "id": 102695,
-                "name": "Djalia Disc",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "When Magik is on the field, {102600}{000003}{104800} can tap into Limbo to rewind a few seconds back to a previous position; after passing through Limbo, {102600}{000003}{104800} gain an additional shield.",
-                "transformation_id": 0
             }
         ],
         "meta": [
@@ -4626,7 +3016,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/groot-headbig-0.webp",
                 "name": "Groot",
-                "health": "700",
+                "health": "850",
                 "movement_speed": "6m\/s"
             }
         ],
@@ -4637,7 +3027,7 @@ export const heroData =[
             "Guardiansofthegalaxy"
         ],
         "difficulty": "2",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Melee Heroes",
         "role": "VANGUARD",
         "image_square": "characters\/groot-square.webp",
         "image_transverse": "characters\/groot-transverse.webp",
@@ -4649,19 +3039,38 @@ export const heroData =[
             "1027001",
             "1027100",
             "1027301",
-            "1027302",
-            "1027303",
             "1027500",
+            "1027800",
+            "1027302",
             "1027501",
             "1027502",
-            "1027800"
+            "1027303",
+            "1027304"
         ],
         "abilities": [
+            {
+                "id": 102761,
+                "icon": "abilities\/1027\/102761.webp",
+                "name": "Strangling Prison",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Fire a massive vine cluster that pulls nearby enemies to its center and <Debuff>Imprisons<\/> them.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Range": "8m spherical radius",
+                    "Damage": "The projectile deals 10 damage, while the spell field deals 70 damage. While imprisoning enemies, it deals 20 damage every 0.5s",
+                    "Casting": "Single-cast projectile with a downward delay that creates a spell field upon impact",
+                    "Energy Cost": "2800",
+                    "Special Effect": "Imprison enemies for 3.5s",
+                    "Projectile Speed": "60m\/s"
+                },
+                "transformation_id": 0
+            },
             {
                 "id": 102711,
                 "icon": "abilities\/1027\/102711.webp",
                 "name": "Vine Strike",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Launch vines to attack enemies.",
                 "additional_fields": {
@@ -4672,27 +3081,6 @@ export const heroData =[
                     "Attack Interval": "0.7s",
                     "Maximum Distance": "22m",
                     "Projectile Speed": "120m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102719,
-                "name": "Groot Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 102721,
-                "icon": "abilities\/1027\/102721.webp",
-                "name": "Furious Flora",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Perform a combo with his arms, and the third strike will slightly <Debuff>Launch Up<\/> the hit enemy airborne.",
-                "additional_fields": {
-                    "Key": "V",
-                    "Range": "The first two strikes can reach 3m, while the third strike can reach 4m"
                 },
                 "transformation_id": 0
             },
@@ -4732,28 +3120,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102742,
-                "name": "Return To Nature",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Recall Wooden Walls.",
-                "transformation_id": 0
-            },
-            {
-                "id": 102743,
-                "icon": "abilities\/1027\/102743.webp",
-                "name": "Flora Colossus",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Wooden walls near Groot will <Orange>Awaken<\/>, activating an extra effect. Press {PrimaryAttack} while building a wooden wall to continue building additional walls.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Range": "A cylindrical spell field with a 24m radius and a height of 40m",
-                    "Casting": "Persistent spell field that surrounds the caster"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 102751,
                 "icon": "abilities\/1027\/102751.webp",
                 "name": "Ironwood Wall",
@@ -4771,39 +3137,38 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102761,
-                "icon": "abilities\/1027\/102761.webp",
-                "name": "Strangling Prison",
-                "type": "Ultimate",
+                "id": 102743,
+                "icon": "abilities\/1027\/102743.webp",
+                "name": "Flora Colossus",
+                "type": "Passive",
                 "isCollab": false,
-                "description": "Fire a massive vine cluster that pulls nearby enemies to its center and <Debuff>Imprisons<\/> them.",
+                "description": "Wooden walls near Groot will <Orange>Awaken<\/>, activating an extra effect. Press {PrimaryAttack} while building a wooden wall to continue building additional walls.",
                 "additional_fields": {
-                    "Key": "Q",
-                    "Range": "8m spherical radius",
-                    "Damage": "The projectile deals 10 damage, while the spell field deals 70 damage. While imprisoning enemies, it deals 20 damage every 0.5s",
-                    "Casting": "Single-cast projectile with a downward delay that creates a spell field upon impact",
-                    "Energy Cost": "2800",
-                    "Special Effect": "Imprison enemies for 3.5s",
-                    "Projectile Speed": "60m\/s"
+                    "Key": "Passive",
+                    "Range": "A cylindrical spell field with a 24m radius and a height of 40m",
+                    "Casting": "Persistent spell field that surrounds the caster"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 102781,
-                "icon": "abilities\/1027\/102781.webp",
-                "name": "Wild Wall",
+                "id": 102721,
+                "icon": "abilities\/1027\/102721.webp",
+                "name": "Furious Flora",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Mantis enhances Groot's wooden walls and Loki's Rune Stones with life energy. Groot can additionally unleash a Wild Wall, which, when in <Orange>Flora Colossus<\/> state, restores health to random nearby allies. Loki's Rune Stones grant allies within <Orange>Regeneration Domain<\/> a <Buff>Damage Boost<\/>.",
+                "description": "Perform a combo with his arms, and the third strike will slightly <Debuff>Launch Up<\/> the hit enemy airborne.",
                 "additional_fields": {
-                    "Key": "C",
-                    "Range": "10m spherical radius spell field",
-                    "Casting": "Targeted",
-                    "Cooldown": "10s",
-                    "Healing Amount": "40\/s",
-                    "Flower Wall Health": "150",
-                    "Maximum Unleash Distance": "7m"
+                    "Key": "V",
+                    "Range": "The first two strikes can reach 3m, while the third strike can reach 4m"
                 },
+                "transformation_id": 0
+            },
+            {
+                "id": 102742,
+                "name": "Return To Nature",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Recall Wooden Walls.",
                 "transformation_id": 0
             }
         ],
@@ -4866,7 +3231,7 @@ export const heroData =[
             "Villains"
         ],
         "difficulty": "2",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Hitscan Heroes",
         "role": "STRATEGIST",
         "image_square": "characters\/ultron-square.webp",
         "image_transverse": "characters\/ultron-transverse.webp",
@@ -4876,32 +3241,18 @@ export const heroData =[
         "logo": "characters\/ultron-logo-small.webp",
         "skins": [
             "1028001",
+            "1028500",
             "1028100",
             "1028101",
-            "1028102",
+            "1028800",
             "1028300",
-            "1028500",
+            "1028102",
             "1028502",
-            "1028800"
+            "1028302",
+            "1028503",
+            "1028504"
         ],
         "abilities": [
-            {
-                "id": 102811,
-                "icon": "abilities\/1028\/102811.webp",
-                "name": "Algorithm Correction",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "HOLD {Jump} to fall slowly.",
-                "transformation_id": 0
-            },
-            {
-                "id": 102812,
-                "name": "Ultron Descends",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
             {
                 "id": 102831,
                 "icon": "abilities\/1028\/102831.webp",
@@ -4920,39 +3271,23 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102832,
-                "name": "Nano Beam",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 102841,
                 "icon": "abilities\/1028\/102841.webp",
                 "name": "Imperative: Firewall",
-                "type": "Normal",
+                "type": "Weapon",
                 "isCollab": false,
                 "description": "Deploy drones to an ally marked by <Orange>Imperative: Patch<\/>, granting them increased <Buff>Speed<\/> and <Buff>Damage<\/>. Additionally, all allies within range of you and the chosen teammate receive <Buff>Bonus Health<\/>.",
                 "additional_fields": {
                     "Key": "Right Click",
                     "Range": "8m spherical radius spell field",
                     "Casting": "Instant Cast",
-                    "Cooldown": "10s",
+                    "Cooldown": "12s",
                     "Special Effect": "Grant bonus health to Ultron and Allies within range, centered around Ultron and the drones; the selected ally gains a 20% Movement Speed and 10% Damage boost",
                     "Bonus Health to Ultron": "65",
                     "Bonus Health Falloff Speed": "40\/s",
                     "Bonus Health Falloff Begins at": "3s",
                     "Bonus Health to allies near Ultron and the drones": "50"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 102851,
-                "name": "Ultron - Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -4985,13 +3320,13 @@ export const heroData =[
                 "additional_fields": {
                     "Key": "E",
                     "Casting": "Targeted",
-                    "Maximum Vision": "35m",
+                    "Maximum Vision": "30m",
                     "Special Effect": "Imperative: Patch can deploy up to 2 drones, allowing support for two allies at once",
                     "Target Distance": "25m",
                     "Drone Healing Range": "8m spherical radius spell field",
-                    "Healing Amount to the Targeted ally": "35\/s",
+                    "Healing Amount to the Targeted ally": "40\/s",
                     "Max Tolerance Duration out of Sight": "5s",
-                    "Healing Amount to other allies within range": "30\/s"
+                    "Healing Amount to other allies within range": "35\/s"
                 },
                 "transformation_id": 0
             },
@@ -5007,7 +3342,7 @@ export const heroData =[
                     "Casting": "Straight-line projectile that generates a spell field upon impact.",
                     "Duration": "9s",
                     "Beam Damage": "Ultron's Encephalo-Rays 18, Drone's Encephalo-Rays 12",
-                    "Energy Cost": "4000",
+                    "Energy Cost": "4300",
                     "Damage Falloff": "Starts at 1.5m after Encephalo-Rays explode, with a max falloff to 50% at 3m",
                     "Special Effect": "Within the ultimate duration, Ultron grants an Unstoppable effect; Deals 125% damage to Bonus Health",
                     "Projectile Speed": "120m\/s",
@@ -5020,14 +3355,6 @@ export const heroData =[
                     "Fire Interval Between Shots": "0.2s",
                     "Fire Interval Between Rounds": "0.5s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 102891,
-                "name": "Nano Armament Activation",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             }
         ],
@@ -5079,13 +3406,13 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/magik-headbig-0.webp",
                 "name": "Magik",
-                "health": "250",
+                "health": "150+125 Regenerative Shield",
                 "movement_speed": "6m\/s"
             },
             {
                 "id": 1,
                 "icon": "characters\/magik-headbig-1.webp",
-                "name": "Magik"
+                "name": "Darkchild"
             }
         ],
         "en_name": "Magik",
@@ -5097,7 +3424,7 @@ export const heroData =[
             "Midnightsons"
         ],
         "difficulty": "3",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Melee Heroes",
         "role": "DUELIST",
         "image_square": "characters\/magik-square.webp",
         "image_transverse": "characters\/magik-transverse.webp",
@@ -5108,49 +3435,28 @@ export const heroData =[
         "skins": [
             "1029001",
             "1029100",
-            "1029101",
             "1029300",
+            "1029500",
             "1029301",
-            "1029302",
+            "1029501",
+            "ps1029302",
+            "1029101",
+            "1029502",
             "1029303",
             "1029304",
-            "1029500",
-            "1029501",
-            "1029502",
             "1029503",
-            "1029505",
-            "1029506"
+            "ps1029505",
+            "ps1029506",
+            "1029305",
+            "ps1029306",
+            "ps1029307"
         ],
         "abilities": [
             {
-                "id": 102901,
-                "name": "Demonic Cleave",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swipe across the frontal area with Soulsword to inflict damage on enemies.",
-                "transformation_id": 0
-            },
-            {
                 "id": 102911,
                 "icon": "abilities\/1029\/102911.webp",
                 "name": "Soulsword",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Slash forward with the Soulsword.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "75",
-                    "Casting": "Melee",
-                    "Damage Falloff": "Falloff begins at 4.5m, decreasing to 50% at 6.5m",
-                    "Attack Interval": "0.83s per hit",
-                    "Maximum Distance": "6.5m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102915,
-                "name": "Soulsword",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Slash forward with the Soulsword.",
                 "additional_fields": {
@@ -5166,23 +3472,6 @@ export const heroData =[
             {
                 "id": 102921,
                 "icon": "abilities\/1029\/102921.webp",
-                "name": "Magik Slash",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Strike forward an air slash. Each enemy hit reduces the cooldown of <Orange>Stepping Discs<\/>.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "45 - 81 (Maximum damage is achieved after 1.2s of charging)",
-                    "Casting": "Charged projectile that travels in a straight trajectory",
-                    "Cooldown": "6s",
-                    "Special Effect": "Projectile pierces enemies and reduces Stepping Discs cooldown by 1s per enemy pierced",
-                    "Projectile Speed": "80m\/s",
-                    "Maximum Charge Time": "2s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102922,
                 "name": "Magik Slash",
                 "type": "Normal",
                 "isCollab": false,
@@ -5234,25 +3523,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102942,
-                "name": "Stepping Discs",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Jump through a Stepping Disc, teleporting a short distance in the direction of movement. Become <Buff>Invincible<\/> while teleporting.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Casting": "Dash",
-                    "Charges": "2",
-                    "Cooldown": "6s",
-                    "Average Speed": "12m\/s",
-                    "Maximum Distance": "10m",
-                    "Special Effect 1": "Magik is invincible while moving",
-                    "Special Effect 2": "Magik can perform a combo ability within a certain time frame, choosing between Eldritch Whirl or Demon's Rage",
-                    "Combo Ability Casting Window": "3s"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 102951,
                 "icon": "abilities\/1029\/102951.webp",
                 "name": "Eldritch Whirl",
@@ -5268,39 +3538,8 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102952,
-                "name": "Eldritch Whirl",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Spin while swinging the Soulsword after exiting a <Orange>Stepping Disc<\/>.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "A cylindrical spell field with a radius of 6m and a height of 5m",
-                    "Damage": "50",
-                    "Casting": "A cylindrical spell field in melee range"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 102961,
                 "icon": "abilities\/1029\/102961.webp",
-                "name": "Demon's Rage",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Summon a Limbo demon that attacks enemies after exiting a <Orange>Stepping Disc<\/>.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Range": "Length: 6.5m, Width: 3m, Height: 3m",
-                    "Damage": "20 damage per hit",
-                    "Casting": "A cuboid spell field in melee range",
-                    "Attack Speed": "0.25s per hit",
-                    "Summons' Health": "100",
-                    "Maximum Duration for Summons": "4s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102962,
                 "name": "Demon's Rage",
                 "type": "Normal",
                 "isCollab": false,
@@ -5334,22 +3573,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102973,
-                "name": "Umbral Incursion",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Dash forward and <Debuff>Launch Up<\/> enemies airborne.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Casting": "Movement-based damage ability",
-                    "Cooldown": "8s",
-                    "Average Speed": "46m\/s",
-                    "Maximum Distance": "16m",
-                    "Upward Slash Damage": "85"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 102981,
                 "icon": "abilities\/1029\/102981.webp",
                 "name": "Darkchild",
@@ -5366,78 +3589,9 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 102993,
-                "name": "Portal",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 102994,
-                "name": "Teleport Through Portals",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 102995,
-                "name": "Disc Master",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "When Magik is on the field, {102600}{000003}{104800} can tap into Limbo to rewind a few seconds back to a previous position; after passing through Limbo, {102600}{000003}{104800} gain an additional shield.",
-                "transformation_id": 0
-            },
-            {
-                "id": 102996,
-                "name": "Chain Of Cyttorak",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Doctor Strange shares his arcane mastery with Scarlet Witch and Magik. Scarlet Witch's <Orange>Chthonian Burst<\/> is replaced with <Orange>Mystic Burst<\/> upon activation. Hold down the attack button to unleash a rapid, relentless salvo of magical missiles in the target direction. Magik can unleash a <Orange>Chain of Cyttorak<\/> that links two enemies and slows them; the farther they are apart, the greater the <Debuff>Slow<\/> effect inflicted during the link.",
-                "additional_fields": {
-                    "Key": "C",
-                    "Cooldown": "20s",
-                    "Slow Rate": "Begins at 0%, growing to 40% at 5m",
-                    "Damage Over Time": "10\/s",
-                    "Projectile Speed": "120m\/s",
-                    "Link Maximum Duration": "4s",
-                    "Projectile Hit Damage": "45",
-                    "Link Breakage Distance": "30m",
-                    "Max Link Generation Distance": "15m",
-                    "Damage to the Link's Secondary Target": "30"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 102901,
-                "name": "Demonic Cleave",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Swipe across the frontal area with Soulsword to inflict damage on enemies.",
-                "transformation_id": 1
-            },
-            {
-                "id": 102911,
-                "icon": "abilities\/1029\/102911.webp",
-                "name": "Soulsword",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Slash forward with the Soulsword.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "75",
-                    "Casting": "Melee",
-                    "Damage Falloff": "Falloff begins at 4.5m, decreasing to 50% at 6.5m",
-                    "Attack Interval": "0.83s per hit",
-                    "Maximum Distance": "6.5m"
-                },
-                "transformation_id": 1
-            },
-            {
                 "id": 102915,
                 "name": "Soulsword",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Slash forward with the Soulsword.",
                 "additional_fields": {
@@ -5447,24 +3601,6 @@ export const heroData =[
                     "Damage Falloff": "Falloff begins at 4.5m, decreasing to 50% at 6.5m",
                     "Attack Interval": "0.83s per hit",
                     "Maximum Distance": "6.5m"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 102921,
-                "icon": "abilities\/1029\/102921.webp",
-                "name": "Magik Slash",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Strike forward an air slash. Each enemy hit reduces the cooldown of <Orange>Stepping Discs<\/>.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "45 - 81 (Maximum damage is achieved after 1.2s of charging)",
-                    "Casting": "Charged projectile that travels in a straight trajectory",
-                    "Cooldown": "6s",
-                    "Special Effect": "Projectile pierces enemies and reduces Stepping Discs cooldown by 1s per enemy pierced",
-                    "Projectile Speed": "80m\/s",
-                    "Maximum Charge Time": "2s"
                 },
                 "transformation_id": 1
             },
@@ -5501,26 +3637,6 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
-                "id": 102941,
-                "icon": "abilities\/1029\/102941.webp",
-                "name": "Stepping Discs",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Jump through a Stepping Disc, teleporting a short distance in the direction of movement. Become <Buff>Invincible<\/> while teleporting.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Casting": "Dash",
-                    "Charges": "2",
-                    "Cooldown": "6s",
-                    "Average Speed": "12m\/s",
-                    "Maximum Distance": "10m",
-                    "Special Effect 1": "Magik is invincible while moving",
-                    "Special Effect 2": "Magik can perform a combo ability within a certain time frame, choosing between Eldritch Whirl or Demon's Rage",
-                    "Combo Ability Casting Window": "3s"
-                },
-                "transformation_id": 1
-            },
-            {
                 "id": 102942,
                 "name": "Stepping Discs",
                 "type": "Normal",
@@ -5540,21 +3656,6 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
-                "id": 102951,
-                "icon": "abilities\/1029\/102951.webp",
-                "name": "Eldritch Whirl",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Spin while swinging the Soulsword after exiting a <Orange>Stepping Disc<\/>.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "A cylindrical spell field with a radius of 6m and a height of 5m",
-                    "Damage": "50",
-                    "Casting": "A cylindrical spell field in melee range"
-                },
-                "transformation_id": 1
-            },
-            {
                 "id": 102952,
                 "name": "Eldritch Whirl",
                 "type": "Normal",
@@ -5565,24 +3666,6 @@ export const heroData =[
                     "Range": "A cylindrical spell field with a radius of 6m and a height of 5m",
                     "Damage": "50",
                     "Casting": "A cylindrical spell field in melee range"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 102961,
-                "icon": "abilities\/1029\/102961.webp",
-                "name": "Demon's Rage",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Summon a Limbo demon that attacks enemies after exiting a <Orange>Stepping Disc<\/>.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Range": "Length: 6.5m, Width: 3m, Height: 3m",
-                    "Damage": "20 damage per hit",
-                    "Casting": "A cuboid spell field in melee range",
-                    "Attack Speed": "0.25s per hit",
-                    "Summons' Health": "100",
-                    "Maximum Duration for Summons": "4s"
                 },
                 "transformation_id": 1
             },
@@ -5604,23 +3687,6 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
-                "id": 102971,
-                "icon": "abilities\/1029\/102971.webp",
-                "name": "Umbral Incursion",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Dash forward and <Debuff>Launch Up<\/> enemies airborne.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Casting": "Movement-based damage ability",
-                    "Cooldown": "8s",
-                    "Average Speed": "46m\/s",
-                    "Maximum Distance": "16m",
-                    "Upward Slash Damage": "85"
-                },
-                "transformation_id": 1
-            },
-            {
                 "id": 102973,
                 "name": "Umbral Incursion",
                 "type": "Normal",
@@ -5633,66 +3699,6 @@ export const heroData =[
                     "Average Speed": "46m\/s",
                     "Maximum Distance": "16m",
                     "Upward Slash Damage": "85"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 102981,
-                "icon": "abilities\/1029\/102981.webp",
-                "name": "Darkchild",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Transform into Darkchild, gaining enhancements to all her abilities.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Casting": "Transformation",
-                    "Duration": "12s",
-                    "Energy Cost": "3400",
-                    "Special Effect": "When in the Darkchild state, all of Magik's abilities are enhanced"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 102993,
-                "name": "Portal",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 1
-            },
-            {
-                "id": 102994,
-                "name": "Teleport Through Portals",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 1
-            },
-            {
-                "id": 102995,
-                "name": "Disc Master",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "When Magik is on the field, {102600}{000003}{104800} can tap into Limbo to rewind a few seconds back to a previous position; after passing through Limbo, {102600}{000003}{104800} gain an additional shield.",
-                "transformation_id": 1
-            },
-            {
-                "id": 102996,
-                "name": "Chain Of Cyttorak",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Doctor Strange shares his arcane mastery with Scarlet Witch and Magik. Scarlet Witch's <Orange>Chthonian Burst<\/> is replaced with <Orange>Mystic Burst<\/> upon activation. Hold down the attack button to unleash a rapid, relentless salvo of magical missiles in the target direction. Magik can unleash a <Orange>Chain of Cyttorak<\/> that links two enemies and slows them; the farther they are apart, the greater the <Debuff>Slow<\/> effect inflicted during the link.",
-                "additional_fields": {
-                    "Key": "C",
-                    "Cooldown": "20s",
-                    "Slow Rate": "Begins at 0%, growing to 40% at 5m",
-                    "Damage Over Time": "10\/s",
-                    "Projectile Speed": "120m\/s",
-                    "Link Maximum Duration": "4s",
-                    "Projectile Hit Damage": "45",
-                    "Link Breakage Distance": "30m",
-                    "Max Link Generation Distance": "15m",
-                    "Damage to the Link's Secondary Target": "30"
                 },
                 "transformation_id": 1
             }
@@ -5768,31 +3774,18 @@ export const heroData =[
         "skins": [
             "1030001",
             "1030100",
-            "1030101",
+            "1030800",
+            "1030500",
             "1030300",
+            "1030101",
+            "1030501",
+            "1030801",
             "1030301",
             "1030302",
-            "1030500",
-            "1030501",
             "1030502",
-            "1030800",
-            "1030801"
+            "1030503"
         ],
         "abilities": [
-            {
-                "id": 103001,
-                "icon": "abilities\/1030\/103001.webp",
-                "name": "Triple Eclipse",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Perform a combo with his truncheon, and the third strike will slightly <Debuff>Launch Up<\/> enemies.",
-                "additional_fields": {
-                    "Key": "V",
-                    "Casting": "Melee",
-                    "Maximum Distance": "3m"
-                },
-                "transformation_id": 0
-            },
             {
                 "id": 103021,
                 "icon": "abilities\/1030\/103021.webp",
@@ -5803,7 +3796,7 @@ export const heroData =[
                 "additional_fields": {
                     "Key": "Left Click",
                     "Ammo": "30",
-                    "Damage": "25 damage per round",
+                    "Damage": "25 damage per round",
                     "Casting": "Triple shot that fires in a straight trajectory",
                     "Fire Rate": "The firing interval between shots is 0.05s, with an interval of 0.57s between each round of shooting",
                     "Critical Hit": "Yes",
@@ -5816,14 +3809,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103022,
-                "name": "Moon Knight Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 103031,
                 "icon": "abilities\/1030\/103031.webp",
                 "name": "Moon Blade",
@@ -5832,7 +3817,7 @@ export const heroData =[
                 "description": "Launch forward a Moon Blade that can bounce between enemies and <Orange>Ankhs<\/>, dealing damage to enemies while granting you <Buff>Bonus Health<\/>.",
                 "additional_fields": {
                     "Key": "Right Click",
-                    "Damage": "80",
+                    "Damage": "70",
                     "Casting": "Projectile that fires in a straight trajectory",
                     "Charges": "2",
                     "Cooldown": "6s",
@@ -5841,7 +3826,7 @@ export const heroData =[
                     "Damage Falloff": "Falloff begins at 30m, decreasing to 50% at 50m",
                     "Projectile Speed": "120m\/s",
                     "Maximum Bounce Distance": "7m",
-                    "Damage Falloff Per Bounce": "-20%",
+                    "Damage Falloff Per Bounce": "-30%",
                     "Maximum Number of Bounces": "3"
                 },
                 "transformation_id": 0
@@ -5874,7 +3859,7 @@ export const heroData =[
                 "additional_fields": {
                     "Key": "F",
                     "Casting": "Dash",
-                    "Cooldown": "15s",
+                    "Cooldown": "12s",
                     "Maximum Distance": "21.5m\/s",
                     "Grappling Hook Speed": "120m\/s",
                     "Grappling Hook Length": "25m"
@@ -5896,27 +3881,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103061,
-                "icon": "abilities\/1030\/103061.webp",
-                "name": "Hand Of Khonshu",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Open a portal that allows Khonshu to bombard enemies with his talons.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Range": "5m spherical radius",
-                    "Damage": "150 damage per hit",
-                    "Casting": "Delayed Spherical Spell Field",
-                    "Duration": "4.5s",
-                    "Frequency": "4 hits per second",
-                    "Energy Cost": "2800",
-                    "Damage Falloff": "Start at 1.5m, 70% falloff at 5m",
-                    "Number of Hits": "18",
-                    "Descending Range": "8m radius"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 103071,
                 "icon": "abilities\/1030\/103071.webp",
                 "name": "Rising Leap",
@@ -5930,22 +3894,37 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103091,
-                "name": "Lunar Aura",
-                "type": "Normal",
+                "id": 103061,
+                "icon": "abilities\/1030\/103061.webp",
+                "name": "Hand Of Khonshu",
+                "type": "Ultimate",
                 "isCollab": false,
-                "description": null,
+                "description": "Open a portal that allows Khonshu to bombard enemies with his talons.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Range": "5m spherical radius",
+                    "Damage": "150 damage per hit",
+                    "Casting": "Delayed Spherical Spell Field",
+                    "Duration": "4.5s",
+                    "Frequency": "4 hits per second",
+                    "Energy Cost": "3100",
+                    "Damage Falloff": "Start at 1.5m, 70% falloff at 5m",
+                    "Number of Hits": "18",
+                    "Descending Range": "8m radius"
+                },
                 "transformation_id": 0
             },
             {
-                "id": 103092,
-                "name": "Moon God's Chosen",
+                "id": 103001,
+                "icon": "abilities\/1030\/103001.webp",
+                "name": "Triple Eclipse",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Blessed by Khonshu, Blade gains a new ability. When activated, Blade swings his <Orange>Ancestral Sword<\/> in a powerful slash, dashing forward a short distance. At the end of the dash, he swiftly slashes four times, each strike sending a <Orange>Darkmoon Blade<\/> forward. When a <Orange>Darkmoon Blade<\/> hits an enemy, it bounces to nearby targets.",
+                "description": "Perform a combo with his truncheon, and the third strike will slightly <Debuff>Launch Up<\/> enemies.",
                 "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "5% Damage Boost"
+                    "Key": "V",
+                    "Casting": "Melee",
+                    "Maximum Distance": "3m"
                 },
                 "transformation_id": 0
             }
@@ -6023,18 +4002,22 @@ export const heroData =[
             "1031300",
             "1031301",
             "1031302",
+            "ps1031304",
             "1031303",
-            "1031304",
+            "ps1031306",
+            "ps1031307",
             "1031305",
-            "1031306",
-            "1031307",
             "1031308",
+            "ps1031310",
+            "ps1031311",
             "1031309",
-            "1031310",
-            "1031311",
+            "ps1031314",
+            "ps1031315",
             "1031312",
-            "1031314",
-            "1031315"
+            "1031313",
+            "ps1031318",
+            "ps1031317",
+            "1031316"
         ],
         "abilities": [
             {
@@ -6049,14 +4032,6 @@ export const heroData =[
                     "Skating Speed": "9.6m\/s",
                     "Time Required to Start Skating": "0.5s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 103121,
-                "name": "Ice Blade",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -6079,18 +4054,10 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103132,
-                "name": "Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 103141,
                 "icon": "abilities\/1031\/103141.webp",
                 "name": "Ice Arts",
-                "type": "Ultimate",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Fire ice shards for a short duration, damaging enemies or healing allies while restoring her own Health. Participating in a KO reduces the cooldown of <Orange>Ice Arts<\/>.",
                 "additional_fields": {
@@ -6104,15 +4071,6 @@ export const heroData =[
                     "Healing Amount": "75 health per round",
                     "Special Effect": "Replace the previous Light & Dark Ice cast"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 103142,
-                "icon": "abilities\/1031\/103142.webp",
-                "name": "Ice Shards",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -6148,28 +4106,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103162,
-                "name": "Idol Aura",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Automatically restore Health when casting <Orange>Ice Arts<\/> or <Orange>Absolute Zero<\/>.",
-                "transformation_id": 0
-            },
-            {
-                "id": 103163,
-                "icon": "abilities\/1031\/103163.webp",
-                "name": "Number One Idol",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Boost <Buff>Damage<\/> and <Buff>Healing<\/>. Gain extra healing when healing others.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Damage Boost": "10%",
-                    "Healing Boost": "10%"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 103171,
                 "icon": "abilities\/1031\/103171.webp",
                 "name": "Fate Of Both Worlds",
@@ -6180,7 +4116,7 @@ export const heroData =[
                     "Key": "Q",
                     "Casting": "Persistent spell field that surrounds the caster",
                     "Duration": "10s",
-                    "Energy Cost": "5000",
+                    "Energy Cost": "4800",
                     "Damage Boost": "40%",
                     "Shield Value": "250",
                     "Healing Amount": "250\/s",
@@ -6191,9 +4127,9 @@ export const heroData =[
             {
                 "id": 103191,
                 "name": "Cryo Heart",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
-                "description": "Automatically restore Health when casting <Orange>Ice Arts<\/>, <Orange>Absolute Zero<\/> or <Orange>Light & Shadow Karma<\/>.",
+                "description": "Automatically restore Health when casting <Orange>Ice Arts<\/> or <Orange>Absolute Zero<\/>.",
                 "additional_fields": {
                     "Key": "Passive",
                     "Healing Amount": "30\/s for 3 seconds"
@@ -6201,45 +4137,15 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103193,
-                "name": "Frozen Chi",
+                "id": 103163,
+                "icon": "abilities\/1031\/103163.webp",
+                "name": "Number One Idol",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Luna Snow unleashes a ring of icy air, launching up enemies and healing nearby allies.",
-                "transformation_id": 0
-            },
-            {
-                "id": 103194,
-                "name": "Winter's Chill",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Luna Snow infuses ice energy into an arrow for Hawkeye",
-                "transformation_id": 0
-            },
-            {
-                "id": 103195,
-                "name": "Light & Shadow Karma",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Adam Warlock imparts his mastery of quantum energy to Luna Snow, awakening her new ability <Orange>Light & Shadow Karma<\/>. When Luna uses <Orange>Light & Shadow Karma<\/>, she links to nearby enemies. Any damage she deals to linked enemies is converted into Light Energy, which is then transferred to Luna through the link, healing her Health.",
-                "transformation_id": 0
-            },
-            {
-                "id": 103197,
-                "name": "Spirit Fox Accord",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "White Fox grants Luna Snow a spirit fox for protection. Luna can activate it for a burst of <Buff>speed<\/> and fire it forward, healing allies in its path while applying <Debuff>Charm<\/> to enemies.",
+                "description": "Boost <Buff>Healing<\/> for self. Gain extra self healing when healing others.",
                 "additional_fields": {
-                    "Key": "C",
-                    "Damage": "35",
-                    "Cooldown": "20s",
-                    "Charm Duration": "0.4s",
-                    "Healing Amount": "60",
-                    "Projectile Speed": "60 m\/s",
-                    "Charm Area Radius": "0.8m",
-                    "Damage Area Radius": "3m",
-                    "Movement Boost (Self)": "30% for 4s"
+                    "Key": "F",
+                    "Healing Boost": "10%"
                 },
                 "transformation_id": 0
             }
@@ -6313,16 +4219,16 @@ export const heroData =[
         "logo": "characters\/squirrel-girl-logo-small.webp",
         "skins": [
             "1032001",
-            "1032100",
             "1032300",
+            "1032100",
             "1032301",
+            "1032500",
             "1032302",
+            "1032501",
             "1032303",
             "1032304",
             "1032305",
-            "1032306",
-            "1032500",
-            "1032501"
+            "1032306"
         ],
         "abilities": [
             {
@@ -6342,32 +4248,6 @@ export const heroData =[
                     "Projectile Speed": "80 m\/s",
                     "Spell Field Range": "3m spherical radius",
                     "Spell Field Damage": "110"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103212,
-                "name": "Squirrel Girl Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103221,
-                "icon": "abilities\/1032\/103221.webp",
-                "name": "Squirrel Blockade",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Launch an acorn to unleash Squirrel Guards, <Debuff>Imprisoning<\/> the first hit enemy.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "50",
-                    "Casting": "Charged projectile with an arced trajectory",
-                    "Cooldown": "8s",
-                    "Projectile Speed": "20 - 60 m\/s (Maximum speed is achieved after 0.7s of charging)",
-                    "Imprison Duration": "1.33s",
-                    "Maximum Charge Time": "1.5s"
                 },
                 "transformation_id": 0
             },
@@ -6394,8 +4274,26 @@ export const heroData =[
                 "description": "Reload Burst Acorns and can use an ability without cooldown once in a short duration.",
                 "additional_fields": {
                     "Key": "E",
-                    "Cooldown": "15s",
+                    "Cooldown": "12s",
                     "Maximum Duration": "5s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 103221,
+                "icon": "abilities\/1032\/103221.webp",
+                "name": "Squirrel Blockade",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Launch an acorn to unleash Squirrel Guards, <Debuff>Imprisoning<\/> the first hit enemy.",
+                "additional_fields": {
+                    "Key": "Right Click",
+                    "Damage": "50",
+                    "Casting": "Charged projectile with an arced trajectory",
+                    "Cooldown": "8s",
+                    "Projectile Speed": "20 - 60 m\/s (Maximum speed is achieved after 0.7s of charging)",
+                    "Imprison Duration": "1.33s",
+                    "Maximum Charge Time": "1.5s"
                 },
                 "transformation_id": 0
             },
@@ -6419,37 +4317,11 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103261,
-                "name": "Squirrel Girl - Melee Normal Attack",
-                "type": "Weapon",
-                "isCollab": false,
+                "id": 103281,
+                "name": "Squirrel Support",
+                "type": "Normal",
+                "isCollab": true,
                 "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103291,
-                "name": "Webbed Acorn",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Squirrel Girl swiftly produces a web-bomb, giving it a few deft spins before hurling it, ensnaring nearby enemies upon detonation.",
-                "transformation_id": 0
-            },
-            {
-                "id": 103292,
-                "name": "Squirrel Missile",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "When Iron Man, Ultron, and Squirrel Girl team up, Ultron's <Orange>Encephalo-Ray<\/> upgrades to <Orange>Nano-Ray<\/>, firing a beam that pierces through all characters, dealing continuous damage to foes while healing allies; Squirrel Girl gains the <Orange>Squirrel Missile<\/> ability. She directs a squirrel to ride Iron Man's nanotech glove as a homing missile. Upon hit, the squirrel flees just before a fiery explosion!",
-                "additional_fields": {
-                    "Key": "C",
-                    "Damage": "75",
-                    "Cooldown": "20",
-                    "Damage Falloff": "Falloff begins at 4m, decreasing to 50% at 8m",
-                    "Special Effect": "Automatically track enemies within a horizontal angle of 60°, a vertical angle of 60°, and a maximum distance of 60m",
-                    "Explosion Range": "8m spherical radius spell field",
-                    "Projectile Speed": "40 m\/s",
-                    "Projectile Radius": "0.5m"
-                },
                 "transformation_id": 0
             }
         ],
@@ -6501,8 +4373,8 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/black-widow-headbig-0.webp",
                 "name": "Black Widow",
-                "health": "250",
-                "movement_speed": "6m\/s"
+                "health": "275",
+                "movement_speed": "600"
             }
         ],
         "en_name": "Black Widow",
@@ -6512,7 +4384,7 @@ export const heroData =[
             "Avengers"
         ],
         "difficulty": "4",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Hitscan Heroes",
         "role": "DUELIST",
         "image_square": "characters\/black-widow-square.webp",
         "image_transverse": "characters\/black-widow-transverse.webp",
@@ -6522,110 +4394,18 @@ export const heroData =[
         "logo": "characters\/black-widow-logo-small.webp",
         "skins": [
             "1033001",
-            "1033100",
-            "1033300",
             "1033500",
+            "1033100",
+            "1033800",
             "1033501",
+            "1033300",
             "1033502",
             "1033503",
-            "1033800"
+            "1033504",
+            "ps1033505",
+            "ps1033506"
         ],
         "abilities": [
-            {
-                "id": 103301,
-                "icon": "abilities\/1033\/103301.webp",
-                "name": "Widow's Bite Baton",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Strike with the enhanced electric batons.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "45",
-                    "Casting": "Melee",
-                    "Fire Rate": "2 strikes per second",
-                    "Maximum Distance": "3m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103311,
-                "icon": "abilities\/1033\/103311.webp",
-                "name": "Red Room Rifle",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Attack with the Red Room Rifle.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "120 damage per round",
-                    "Casting": "Single-cast direct hit",
-                    "Fire Rate": "15",
-                    "Critical Hit": "Yes",
-                    "Damage Falloff": "Falloff begins at 10m, decreasing to 50% at 20m",
-                    "Special Effect": "Shares the same magazine with Red Room Rifle. Straight Shooter activates only after aiming down sights for a specific duration; otherwise, it will fire from the Red Room Rifle",
-                    "Aiming down sights times": "0.3s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103312,
-                "name": "Sniper Rifle Bolt Action",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103321,
-                "icon": "abilities\/1033\/103321.webp",
-                "name": "Straight Shooter",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Switch the Red Room Rifle to Sniper mode to fire high-energy rounds.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "120 damage per hit",
-                    "Casting": "Single-cast direct hit",
-                    "Fire Rate": "15",
-                    "Critical Hit": "Yes",
-                    "Special Effect": "Shares the same magazine with Red Room Rifle"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103322,
-                "name": "Red Room Rifle",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "120 damage per round",
-                    "Casting": "Single-cast direct hit",
-                    "Fire Rate": "15",
-                    "Critical Hit": "Yes",
-                    "Damage Falloff": "Falloff begins at 10m, decreasing to 50% at 20m",
-                    "Special Effect": "Shares the same magazine with Red Room Rifle. Straight Shooter activates only after aiming down sights for a specific duration; otherwise, it will fire from the Red Room Rifle",
-                    "Aiming down sights times": "0.3s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103323,
-                "icon": "abilities\/1033\/103323.webp",
-                "name": "Infra-detector",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Swap the next bullet for an Infra-Detector, revealing enemy positions in its area for a short duration.",
-                "transformation_id": 0
-            },
-            {
-                "id": 103324,
-                "name": "Reload",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
             {
                 "id": 103331,
                 "icon": "abilities\/1033\/103331.webp",
@@ -6638,30 +4418,31 @@ export const heroData =[
                     "Casting": "Melee",
                     "Cooldown": "15s",
                     "Maximum Distance": "5m",
-                    "Flying Kick Damage": "35",
                     "Flying Kick Distance": "12m",
-                    "Flying Kick Stun Duration": "1s",
-                    "Flying Kick Casting Window": "5s",
-                    "CastingSpinning Kick Damage": "35"
+                    "Spinning Kick Damage": "35",
+                    "Flying Kick Stun Duration": "0.2s",
+                    "Second Flying Kick Damage": "35",
+                    "Flying Kick Casting Window": "5s"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 103332,
-                "icon": "abilities\/1033\/103332.webp",
-                "name": "High-energy Kick Select",
+                "id": 103321,
+                "icon": "abilities\/1033\/103321.webp",
+                "name": "Assassin's Focus",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "When Edge Dancer is used and Black Widow is aloft, she can activate it again to unleash the accumulated energy, damaging and stunning nearby enemies.",
-                "transformation_id": 0
-            },
-            {
-                "id": 103333,
-                "icon": "abilities\/1033\/103333.webp",
-                "name": "High-energy Kick",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
+                "description": "Switch the Red Room Rifle to sniper mode. Shots fired in this state pierce through targets and deal increased damage.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Rounds": "6",
+                    "Fire Rate": "0.8s\/Round",
+                    "Energy Cost": "2800",
+                    "Critical Hit": "Yes",
+                    "Bullet Damage": "160",
+                    "Maximum Duration": "12s",
+                    "Critical Hit Multiplier": "1.5x"
+                },
                 "transformation_id": 0
             },
             {
@@ -6671,92 +4452,100 @@ export const heroData =[
                 "type": "Normal",
                 "isCollab": false,
                 "description": "Dash forward and enable a powerful jump.",
+                "transformation_id": 0
+            },
+            {
+                "id": 103311,
+                "icon": "abilities\/1033\/103311.webp",
+                "name": "Red Room Rifle",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Attack with the Red Room Rifle.",
                 "additional_fields": {
-                    "Key": "SHIFT",
-                    "Maximum Energy": "120",
-                    "Movement Boost": "33%",
-                    "Energy Recovery Speed": "30\/s",
-                    "Power Jump Energy Cost": "24 per leap",
-                    "Energy Cost (Sprinting)": "12\/s"
+                    "Key": "Left Click",
+                    "Ammo": "20",
+                    "Damage": "40 damage per round",
+                    "Casting": "Single-cast direct hit",
+                    "Fire Rate": "0.25s per hit",
+                    "Critical Hit": "Yes",
+                    "Damage Falloff": "Falloff begins at 10m, decreasing to 75% at 40m"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 103342,
-                "name": "Enhanced Jump",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103351,
-                "icon": "abilities\/1033\/103351.webp",
-                "name": "Electro-plasma Explosion",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Switch the Red Room Rifle to Destruction mode and unleash an electro-plasma blast, damaging enemies within range and inflicting them with <Debuff>Vulnerability<\/>. Additionally, leave a plasma pool on the ground to <Debuff>Slow<\/> nearby enemies.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Slow Rate": "-55%",
-                    "Energy Cost": "2800",
-                    "Plasma Range": "1.5m spherical radius",
-                    "Explosion Range": "5.6m - 8m (Maximum range is achieved after 0.6s of charging)",
-                    "Plasma Duration": "10s",
-                    "Explosion Damage": "120 - 170 (Maximum damage is achieved after 0.6s of charging)",
-                    "Projectile Speed": "100m\/s",
-                    "Number of Plasma Globules": "7 - 20 (Maximum amount is achieved after 0.6s of charging)",
-                    "Vulnerability Effect Rate": "15%",
-                    "Vulnerability Effect Duration": "4s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103352,
-                "name": "Plasma Cannon Fire",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103361,
-                "name": "Detector Bullet (toggle)",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103382,
-                "name": "Sync",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "When Hawkeye can use Hunter's Sight, he can synchronize with Black Widow. With the aid of Hunter's Sight, Black Widow also gains the ability to see enemy afterimages.",
-                "transformation_id": 0
-            },
-            {
-                "id": 103383,
-                "name": "Pulse Rifle",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "The Punisher upgrades Black Widow's arsenal, adding a Pulse Mode to her Red Room Rifle. While the ability is active, using <Orange>Straight Shooter<\/> fires a pulse beam that deals piercing damage.",
                 "transformation_id": 0
             },
             {
                 "id": 103391,
                 "name": "Lion's Launch",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
-                "description": "Launch the ball forward with incredible speed.",
+                "description": "Attack with the Red Room Rifle.",
                 "transformation_id": 0
             },
             {
                 "id": 103392,
                 "name": "Ferocious Throw",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Switch the Red Room Rifle to sniper mode. Shots fired in this state pierce through targets and deal increased damage.",
+                "transformation_id": 0
+            },
+            {
+                "id": 103343,
+                "name": "Fleet Foot",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Hurl the ball with fierce intensity. Charging longer enhances both speed and distance.",
+                "description": "Dash forward.",
+                "transformation_id": 0
+            },
+            {
+                "id": 103334,
+                "name": "Lion Dancer",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Unleash a spinning kick to <Debuff>Launch Up<\/> enemies and cause them to lose the ball. This ability can only be used when not in possession of the ball.",
+                "transformation_id": 0
+            },
+            {
+                "id": 103371,
+                "icon": "abilities\/1033\/103371.webp",
+                "name": "Widow's Bite Slam",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Leap toward a target area and slam the ground with her Widow's Bite gauntlet, dealing damage to enemies within range.",
+                "additional_fields": {
+                    "Key": "F",
+                    "Damage": "30",
+                    "Casting": "Targeted",
+                    "Cooldown": "15s",
+                    "Damage Range": "5m radius"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 103352,
+                "icon": "abilities\/1033\/103352.webp",
+                "name": "Electro-plasma Blast",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Fire an electro-plasma round forward. Upon hitting the environment or an enemy, it explodes and applies a <Debuff>Slow<\/> effect.",
+                "additional_fields": {
+                    "Key": "Right Click",
+                    "Casting": "Charged release, with delayed projectiles.",
+                    "Cooldown": "10s",
+                    "Slow Rate": "-0.40",
+                    "Explosion Range": "3.5m to 5m radius spherical spell field",
+                    "Explosion Damage": "50~70",
+                    "Projectile Speed": "100 m\/s",
+                    "Maximum Charge Time": "1s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 103301,
+                "icon": "abilities\/1033\/103301.webp",
+                "name": "Electric Batons",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Strike with the enhanced electric batons.",
                 "transformation_id": 0
             }
         ],
@@ -6819,7 +4608,7 @@ export const heroData =[
             "Avengers"
         ],
         "difficulty": "2",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Projectile Heroes",
         "role": "DUELIST",
         "image_square": "characters\/iron-man-square.webp",
         "image_transverse": "characters\/iron-man-transverse.webp",
@@ -6830,26 +4619,19 @@ export const heroData =[
         "skins": [
             "1034001",
             "1034100",
-            "1034300",
-            "1034301",
             "1034500",
             "1034501",
+            "1034800",
+            "1034300",
             "1034502",
             "1034503",
             "1034504",
-            "1034800",
-            "1034801"
+            "1034301",
+            "1034801",
+            "1034505",
+            "1034302"
         ],
         "abilities": [
-            {
-                "id": 103401,
-                "icon": "abilities\/1034\/103401.webp",
-                "name": "Fusion Boost",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Hold {Jump} or {Crouch} to fly vertically. Use direction keys to fly freely.",
-                "transformation_id": 0
-            },
             {
                 "id": 103411,
                 "icon": "abilities\/1034\/103411.webp",
@@ -6869,33 +4651,16 @@ export const heroData =[
                     "Projectile Speed": "80 m\/s",
                     "Special Mechanic 1": "After firing the one-handed repulsor twice in a row, the next attack will fire two repulsors at once",
                     "Special Mechanic 2": "Repulsor Blast and Unibeam share the same ammo count",
-                    "Spell Field Damage": "65",
+                    "Spell Field Damage": "50",
                     "Two-handed Repulsors": " ",
                     "Spell Field Damage Falloff": "40% falloff at 5m"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 103418,
-                "name": "Gamma Repulsor Blast",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103419,
-                "icon": "abilities\/1034\/103419.webp",
-                "name": "Repulsor Blast Fire",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 103421,
                 "name": "Unibeam",
-                "type": "Normal",
+                "type": "Weapon",
                 "isCollab": false,
                 "description": "Fire a unibeam forward.",
                 "additional_fields": {
@@ -6908,22 +4673,6 @@ export const heroData =[
                     "Ammo Consumption": "10\/s",
                     "Special Mechanic": "Repulsor Blast and Unibeam share the same ammo count"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 103428,
-                "name": "Gamma Unibeam",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103429,
-                "name": "Unibeam Fire",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -6943,15 +4692,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103439,
-                "icon": "abilities\/1034\/103439.webp",
-                "name": "Overdrive - Hyper-velocity",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 103441,
                 "icon": "abilities\/1034\/103441.webp",
                 "name": "Micro-missile Barrage",
@@ -6968,15 +4708,6 @@ export const heroData =[
                     "Special Mechanic": "Launch missiles directly beneath Iron Man",
                     "Spell Field Damage": "20 damage per round"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 103449,
-                "icon": "abilities\/1034\/103449.webp",
-                "name": "Overdrive - Micro-missile Barrage",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -7014,39 +4745,6 @@ export const heroData =[
                     "Dispersive Spell Field": "Length: 15m, Width: 5m, Height: 5m",
                     "Spell Field Damage Falloff": "5% falloff at 10m"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 103471,
-                "name": "Iron Man - Melee Normal Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103479,
-                "name": "Nano State - Melee Normal Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103481,
-                "icon": "abilities\/1034\/103481.webp",
-                "name": "Iron Man - Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103492,
-                "name": "Nano Upgrade",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             }
         ],
@@ -7098,7 +4796,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/venom-headbig-0.webp",
                 "name": "Venom",
-                "health": "675",
+                "health": "500+250 Regenerative Shield",
                 "movement_speed": "6 m\/s"
             }
         ],
@@ -7111,7 +4809,7 @@ export const heroData =[
             "Villains"
         ],
         "difficulty": "1",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Melee Heroes",
         "role": "VANGUARD",
         "image_square": "characters\/venom-square.webp",
         "image_transverse": "characters\/venom-transverse.webp",
@@ -7122,26 +4820,27 @@ export const heroData =[
         "skins": [
             "1035001",
             "1035100",
-            "1035101",
-            "1035102",
-            "1035103",
-            "1035300",
-            "1035301",
-            "1035302",
-            "1035303",
-            "1035304",
-            "1035305",
             "1035500",
             "1035501",
+            "1035101",
+            "1035300",
+            "1035102",
+            "1035103",
+            "1035301",
+            "1035302",
+            "ps1035305",
+            "ps1035304",
+            "1035800",
+            "1035303",
             "1035502",
-            "1035800"
+            "1035503"
         ],
         "abilities": [
             {
                 "id": 103501,
                 "icon": "abilities\/1035\/103501.webp",
                 "name": "Alien Biology",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
                 "description": "PRESS{Jump} to wall crawl, and while crawling, PRESS{PrimaryAttack}to sprint.",
                 "additional_fields": {
@@ -7149,14 +4848,6 @@ export const heroData =[
                     "Sprinting Speed": "9 m\/s",
                     "Wall-Crawling Speed": "3 m\/s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 103511,
-                "name": "Venom's V-key Normal Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -7222,7 +4913,7 @@ export const heroData =[
                 "additional_fields": {
                     "Key": "SHIFT",
                     "Casting": "Dash",
-                    "Cooldown": "8s",
+                    "Cooldown": "10s",
                     "Maximum Webbing Length": "30m"
                 },
                 "transformation_id": 0
@@ -7238,7 +4929,7 @@ export const heroData =[
                     "Key": "E",
                     "Casting": "Instant Cast",
                     "Cooldown": "15s",
-                    "Special Effect": "Grant 100 Bonus Health and convert 120% of lost Health into Bonus Health"
+                    "Special Effect": "Grant 100 Bonus Health and convert 110% of lost Health into Bonus Health"
                 },
                 "transformation_id": 0
             },
@@ -7260,18 +4951,6 @@ export const heroData =[
                     "Maximum Duration": "4s",
                     "HEALING REDUCTION DURATION": "4s",
                     "\n\t\t\t\t\t\tHEALING REDUCTION PROPORTION\n\t\t\t\t\t\t": "30%"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103582,
-                "name": "Healing Tendrils",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Venom shares his symbiotes with Jeff and Hela. Jeff's <Orange>Guardian of the Deep<\/> provides nearby allies with continuous healing, releasing a large healing burst that converts any excess into <Buff>Bonus Health<\/> when it ends. Hela's <Orange>Hel Tendrils<\/> pulls in nearby enemies, <Debuff>slowing<\/> those that try to escape.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "+150 Max Health"
                 },
                 "transformation_id": 0
             }
@@ -7335,7 +5014,7 @@ export const heroData =[
             "Web_warriors"
         ],
         "difficulty": "5",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Melee Heroes",
         "role": "DUELIST",
         "image_square": "characters\/spider-man-square.webp",
         "image_transverse": "characters\/spider-man-transverse.webp",
@@ -7346,27 +5025,29 @@ export const heroData =[
         "skins": [
             "1036001",
             "1036100",
-            "1036101",
-            "1036102",
-            "1036300",
+            "1036800",
             "1036500",
             "1036501",
-            "1036502",
+            "1036300",
+            "1036101",
             "1036503",
             "1036504",
+            "1036102",
+            "1036502",
             "1036505",
             "1036508",
+            "1036801",
             "1036509",
             "1036510",
-            "1036800",
-            "1036801"
+            "1036301",
+            "1036802"
         ],
         "abilities": [
             {
                 "id": 103601,
                 "icon": "abilities\/1036\/103601.webp",
                 "name": "Thwip And Flip",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
                 "description": "Perform a double jump.",
                 "additional_fields": {
@@ -7395,45 +5076,10 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103612,
-                "name": "Spider Power",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Punch and kick enemies in succession.",
-                "transformation_id": 0
-            },
-            {
-                "id": 103613,
-                "icon": "abilities\/1036\/103613.webp",
-                "name": "Amazing Combo",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Launch an enemy upward, dealing extra damage to the enemy with a <Orange>Spider-Tracer<\/>.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Range": "4m spherical radius",
-                    "Damage": "70",
-                    "Casting": "Melee",
-                    "Charges": "2",
-                    "Cooldown": "2s",
-                    "Recharge Speed": "6s per charge"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103614,
-                "icon": "abilities\/1036\/103614.webp",
-                "name": "Get Over Here",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "When attacking on the ground, launch an enemy upward; when attacking in the air, dash at a chosen enemy.",
-                "transformation_id": 0
-            },
-            {
                 "id": 103621,
                 "icon": "abilities\/1036\/103621.webp",
                 "name": "Web-cluster",
-                "type": "Normal",
+                "type": "Weapon",
                 "isCollab": false,
                 "description": "Shoot a Web-Cluster that deals damage and attaches a <Orange>Spider-Tracer<\/> to the hit enemy.",
                 "additional_fields": {
@@ -7471,22 +5117,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103641,
-                "icon": "abilities\/1036\/103641.webp",
-                "name": "Web-swing",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Shoot a strand of webbing to swing.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Casting": "Dash",
-                    "Charges": "3",
-                    "Recharge Speed": "6s per charge",
-                    "Maximum Webbing Length": "30m"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 103651,
                 "icon": "abilities\/1036\/103651.webp",
                 "name": "Spectacular Spin",
@@ -7496,7 +5126,7 @@ export const heroData =[
                 "additional_fields": {
                     "Key": "Q",
                     "Range": "8m spherical radius",
-                    "Damage": "13.6 damage per hit",
+                    "Damage": "15 damage per hit",
                     "Casting": "Spherical Spell Field",
                     "Duration": "2.4s",
                     "Energy Cost": "2800",
@@ -7513,13 +5143,29 @@ export const heroData =[
             {
                 "id": 103662,
                 "name": "Spider-sense",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
                 "description": "Give a warning of enemies that have been around.",
                 "additional_fields": {
                     "Key": "Passive",
                     "Range": "8m spherical radius",
                     "Disappearance Time To Trigger Detection": "3s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 103641,
+                "icon": "abilities\/1036\/103641.webp",
+                "name": "Web-swing",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Shoot a strand of webbing to swing.",
+                "additional_fields": {
+                    "Key": "SHIFT",
+                    "Casting": "Dash",
+                    "Charges": "3",
+                    "Recharge Speed": "6s per charge",
+                    "Maximum Webbing Length": "30m"
                 },
                 "transformation_id": 0
             },
@@ -7538,46 +5184,20 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103691,
-                "name": "Extra Web-fluid",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Spider-Man gave Squirrel Girl web-bombs, which bind nearby enemies upon explosion.",
-                "transformation_id": 0
-            },
-            {
-                "id": 103694,
-                "name": "Sticky Spider-bomb",
+                "id": 103613,
+                "icon": "abilities\/1036\/103613.webp",
+                "name": "Amazing Combo",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Peni Parker whips up a Sticky Bomb for Spider-Man! Prime it, then toss it before the timer's up for a blast that damages nearby enemies and attaches a <Orange>Spider-Tracer<\/> to them. If not thrown in time, it explodes on Spider-Man, recharging a <Orange>Web-Cluster<\/> shot and granting <Buff>Bonus Health<\/>.",
+                "description": "Launch an enemy upward, dealing extra damage to the enemy with a <Orange>Spider-Tracer<\/>.",
                 "additional_fields": {
-                    " ": " ",
-                    "Key": "C",
-                    "Cooldown": "20",
-                    "Bonus Health": "50",
-                    "Projectile Damage": "10",
-                    "Spell Field Range": "5m radius spherical spell field",
-                    "Countdown Duration": "3s",
-                    "Spell Field Damage": "30"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103695,
-                "name": "Sticky Spider-bomb",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    " ": " ",
-                    "Key": "C",
-                    "Cooldown": "20",
-                    "Bonus Health": "50",
-                    "Projectile Damage": "10",
-                    "Spell Field Range": "5m radius spherical spell field",
-                    "Countdown Duration": "3s",
-                    "Spell Field Damage": "30"
+                    "Key": "F",
+                    "Range": "4m spherical radius",
+                    "Damage": "70",
+                    "Casting": "Melee",
+                    "Charges": "2",
+                    "Cooldown": "2s",
+                    "Recharge Speed": "6s per charge"
                 },
                 "transformation_id": 0
             }
@@ -7643,7 +5263,7 @@ export const heroData =[
             "Villains"
         ],
         "difficulty": "2",
-        "attack_type": "Hitscan Heroes",
+        "attack_type": "Projectile Heroes",
         "role": "VANGUARD",
         "image_square": "characters\/magneto-square.webp",
         "image_transverse": "characters\/magneto-transverse.webp",
@@ -7654,22 +5274,23 @@ export const heroData =[
         "skins": [
             "1037001",
             "1037100",
-            "1037101",
-            "1037102",
-            "1037300",
-            "1037301",
-            "1037302",
             "1037500",
             "1037501",
+            "1037101",
+            "1037300",
+            "1037102",
+            "1037302",
+            "1037301",
             "1037502",
-            "1037503"
+            "1037503",
+            "1037303"
         ],
         "abilities": [
             {
                 "id": 103702,
                 "icon": "abilities\/1037\/103702.webp",
                 "name": "Magnetic Descent",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
                 "description": "Hold {Jump} to fall slowly.",
                 "additional_fields": {
@@ -7745,25 +5366,9 @@ export const heroData =[
                     "Key": "E",
                     "Casting": "Targeted",
                     "Cooldown": "15s",
-                    "Shield Value": "200",
+                    "Shield Value": "250",
                     "Special Effect": "The shield grants one charge of Iron Ring for every 100 damage it absorbs",
                     "Maximum Distance": "20m",
-                    "Max Shield Duration": "2.5s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103743,
-                "icon": "abilities\/1037\/103743.webp",
-                "name": "Iron Bulwark",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Conjure an iron shield around himself. Damage taken will transform into rings on Magneto's back.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Cooldown": "10s",
-                    "Shield Value": "200",
-                    "Special Effect": "The shield grants one charge of Iron Ring for every 100 damage it absorbs",
                     "Max Shield Duration": "2.5s"
                 },
                 "transformation_id": 0
@@ -7777,31 +5382,31 @@ export const heroData =[
                 "description": "Draw in all materials around to forge an iron meteor that deals massive damage upon impact. Absorbing enemy <Orange>Projectiles<\/> can enhance the meteor's power, yet overloading will cause it to self-destruct.",
                 "additional_fields": {
                     "Key": "Q",
-                    "Damage": "The projectile deals no damage. The base damage at the center of the spell field starts at 100 and increases to 300 when fully charged. Each point of Energy adds an extra 3 points of damage to the spell field, with damage reducing to 50% at a distance of 6m from the center",
+                    "Damage": "The projectile deals no damage. The base damage at the center of the spell field starts at 100 and increases to 350 when fully charged. Each point of Energy adds an extra 3 points of damage to the spell field, with damage reducing to 50% at a distance of 6m from the center",
                     "Casting": "Create a persistent spell field that launches a projectile upon completion, which generates another spell field on impact",
                     "Energy Cost": "3400",
                     "Special Effect": "For each point of projectile damage absorbed, the power increases by 0.125, with a maximum absorption of 800 projectile damage",
                     "Explosion Range": "Initially, the ability has a spherical range with a radius of 5m. After charging for 4s, it expands to an 8m radius",
-                    "Maximum Duration": "4s",
+                    "Maximum Duration": "5s",
                     "Projectile Speed": "45m\/s",
                     "Projectile Absorption Range": "15m spherical radius"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 103771,
-                "name": "Sword Of The King",
-                "type": "Weapon",
+                "id": 103743,
+                "icon": "abilities\/1037\/103743.webp",
+                "name": "Iron Bulwark",
+                "type": "Normal",
                 "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 103795,
-                "name": "Ace Greatswords Fired",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Gambit charges Magneto's greatsword with kinetic energy. When Magneto activates this ability, <Orange>Iron Volley<\/> is replaced with <Orange>Ace Greatsword<\/>, which detonates upon striking enemies. The explosion leaves residual kinetic energy within the target, inflicting secondary damage after a brief delay.",
+                "description": "Conjure an iron shield around himself. Damage taken will transform into rings on Magneto's back.",
+                "additional_fields": {
+                    "Key": "F",
+                    "Cooldown": "10s",
+                    "Shield Value": "250",
+                    "Special Effect": "The shield grants one charge of Iron Ring for every 100 damage it absorbs",
+                    "Max Shield Duration": "2.5s"
+                },
                 "transformation_id": 0
             }
         ],
@@ -7864,7 +5469,7 @@ export const heroData =[
             "Avengers"
         ],
         "difficulty": "1",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Melee Heroes",
         "role": "DUELIST",
         "image_square": "characters\/scarlet-witch-square.webp",
         "image_transverse": "characters\/scarlet-witch-transverse.webp",
@@ -7875,22 +5480,36 @@ export const heroData =[
         "skins": [
             "1038001",
             "1038100",
-            "1038101",
-            "1038102",
-            "1038300",
-            "1038301",
-            "1038302",
-            "1038303",
-            "1038304",
-            "1038305",
-            "1038306",
+            "1038800",
             "1038500",
             "1038501",
+            "1038101",
+            "1038300",
+            "ps1038303",
+            "ps1038302",
+            "1038301",
+            "1038801",
             "1038502",
-            "1038800",
-            "1038801"
+            "1038304",
+            "ps1038305",
+            "ps1038306",
+            "1038102",
+            "1038803"
         ],
         "abilities": [
+            {
+                "id": 103871,
+                "name": "Telekinesis",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "HOLD {Jump} to fall slowly.",
+                "additional_fields": {
+                    "Key": "Space",
+                    "Descending Speed": "3.5 m\/s",
+                    "Horizontal Movement Speed": "6 m\/s"
+                },
+                "transformation_id": 0
+            },
             {
                 "id": 103811,
                 "name": "Chaos Control",
@@ -7967,17 +5586,9 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 103842,
-                "name": "Teleportation Flight",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 103851,
                 "name": "Reality Erasure",
-                "type": "Ultimate",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Engage in free-flight while gaining <Buff>Bonus Health<\/> and charging energy. While flying, continuously <Debuff>pull in<\/> nearby enemies, then unleash charged energy to deal massive area damage.",
                 "additional_fields": {
@@ -7990,39 +5601,6 @@ export const heroData =[
                     "Energy Cost": "3400",
                     "Special Effect": "During this period, Scarlet Witch enters a Free-flight state, pulls in nearby enemies (within 15m radius) during cast charge. Max pull speed up to 3m\/s",
                     "Bonus Health (Self)": "100"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103871,
-                "name": "Telekinesis",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "HOLD {Jump} to fall slowly.",
-                "additional_fields": {
-                    "Key": "Space",
-                    "Descending Speed": "3.5 m\/s",
-                    "Horizontal Movement Speed": "6 m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103891,
-                "name": "Sorcery Surge",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Casting": "Straight-line projectile that generates a spell field upon impact",
-                    "Cooldown": "30s",
-                    "Duration": "10s",
-                    "Fire Rate": "0.15s per round",
-                    "Projectile Speed": "120 m\/s",
-                    "Special Mechanic": "Chaos Control can released during the Sorcery Surge",
-                    "Projectile Damage": "10",
-                    "Spell Field Range": "1.5m spherical radius",
-                    "Spell Field Damage": "6"
                 },
                 "transformation_id": 0
             }
@@ -8075,7 +5653,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/thor-headbig-0.webp",
                 "name": "Thor",
-                "health": "600",
+                "health": "300+300 Regenerative Shield",
                 "movement_speed": "6.5 m\/s"
             }
         ],
@@ -8087,7 +5665,7 @@ export const heroData =[
             "Godsofasgard"
         ],
         "difficulty": "3",
-        "attack_type": "Hitscan Heroes",
+        "attack_type": "Melee Heroes",
         "role": "VANGUARD",
         "image_square": "characters\/thor-square.webp",
         "image_transverse": "characters\/thor-transverse.webp",
@@ -8098,20 +5676,20 @@ export const heroData =[
         "skins": [
             "1039001",
             "1039100",
-            "1039300",
-            "1039301",
-            "1039302",
-            "1039303",
+            "1039800",
             "1039500",
-            "1039501",
             "1039502",
+            "1039501",
             "1039503",
+            "1039300",
+            "ps1039302",
+            "1039301",
+            "1039303",
             "1039504",
+            "ps1039507",
+            "ps1039508",
             "1039505",
-            "1039506",
-            "1039507",
-            "1039508",
-            "1039800"
+            "1039506"
         ],
         "abilities": [
             {
@@ -8136,7 +5714,7 @@ export const heroData =[
                 "id": 103911,
                 "icon": "abilities\/1039\/103911.webp",
                 "name": "Mjölnir Bash",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Wield Mjölnir to strike enemies. When <Orange>Awakened<\/>, Thor can launch lightning arc waves to deal damage.",
                 "transformation_id": 0
@@ -8150,11 +5728,11 @@ export const heroData =[
                 "description": "Throw Mjolnir forward, which then returns. Restore <Orange>Thorforce<\/> upon hit and gain <Buff>Bonus Health<\/>.",
                 "additional_fields": {
                     "Key": "Right Click",
-                    "Damage": "Outward Projectile Damage: 45; Returning Projectile Damage: 20",
+                    "Damage": "Outward Projectile Damage: 50; Returning Projectile Damage: 25",
                     "Casting": "Launch a single-target projectile that returns after a delayed hit",
                     "Cooldown": "6s",
                     "Critical Hit": "No",
-                    "Special Effect": "Hits grant 50 Bonus Health (only triggers once per throw, even if hitting multiple enemies)",
+                    "Special Effect": "Hits grant 75 Bonus Health (only triggers once per throw, even if hitting multiple enemies)",
                     "Maximum Distance": "24m",
                     "Projectile Speed": "The projectile travels outward at a speed of 60m per second and returns at a speed of 80m per second"
                 },
@@ -8196,6 +5774,28 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
+                "id": 103951,
+                "icon": "abilities\/1039\/103951.webp",
+                "name": "Awakening Rune",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Consume <Orange>Thorforce<\/> to enter the <Orange>Awakened<\/> state, granting <Buff>Bonus Health<\/> and enhancing Mjölnir Bash. Gain <Orange>Thorforce<\/> upon exiting the state.",
+                "additional_fields": {
+                    "Key": "F",
+                    "Range": "3m spherical radius",
+                    "Damage": "Projectile Damage: 70, Spell Field Damage: 15 per second",
+                    "Casting": "Ability Enhancement",
+                    "Duration": "5s",
+                    "Key (Enhanced)": "Left Click",
+                    "Special Effect": "Inflict damage over time on nearby enemies; After casting Awakening Rune, you can manually cancel the Awakened state after a brief delay. At the end of the Awakened state, Thor restores 1 point of Thunderforce.",
+                    "Thorforce Cost": "3",
+                    "Attack Interval": "The first three stages last for 0.4s each, while the fourth stage lasts for 0.8s",
+                    "Projectile Speed": "60 m\/s",
+                    "Max Shield Duration": "2.5s"
+                },
+                "transformation_id": 0
+            },
+            {
                 "id": 103961,
                 "icon": "abilities\/1039\/103961.webp",
                 "name": "God Of Thunder",
@@ -8211,25 +5811,6 @@ export const heroData =[
                     "Duration": "1.5s",
                     "Energy Cost": "3100",
                     "Special Effect": "After Ultimate Ability lands, Stun surrounding enemies for 1s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 103991,
-                "name": "Thunderstrike Pike",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Angela shares fragments of her Ichors with Thor, empowering him to hurl a <Orange>Thunder Spear<\/> that restores <Orange>Thorforce<\/> for each enemy struck. Afterward, Thor can leap to the spear's explosion point, dealing a second wave of damage to all enemies within range.",
-                "additional_fields": {
-                    "Key": "C",
-                    "Cooldown": "30s",
-                    "Projectile Speed": "80m\/s",
-                    "Projectile Damage": "25",
-                    "Hit Ground Maximum Distance": "30m",
-                    "Hit Ground Spell Field Range": "5m",
-                    "Hit Ground Spell Field Damage": "45",
-                    "Projectile-Generated Spell Field Range": "5m",
-                    "Projectile-Generated Spell Field Damage": "30"
                 },
                 "transformation_id": 0
             }
@@ -8293,7 +5874,7 @@ export const heroData =[
             "Fantasticfour"
         ],
         "difficulty": "3",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Melee Heroes",
         "role": "DUELIST",
         "image_square": "characters\/mister-fantastic-square.webp",
         "image_transverse": "characters\/mister-fantastic-transverse.webp",
@@ -8304,13 +5885,15 @@ export const heroData =[
         "skins": [
             "1040001",
             "1040100",
-            "1040101",
             "1040300",
-            "1040301",
-            "1040302",
             "1040500",
             "1040501",
-            "1040800"
+            "1040800",
+            "1040101",
+            "1040102",
+            "1040301",
+            "1040302",
+            "1040303"
         ],
         "abilities": [
             {
@@ -8332,22 +5915,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104004,
-                "name": "Inflated-standard Shapeshift",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104006,
-                "name": "Standard-distended Shapeshift",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 104011,
                 "icon": "abilities\/1040\/104011.webp",
                 "name": "Stretch Punch",
@@ -8363,16 +5930,8 @@ export const heroData =[
                     "Special Mechanic": "Swinging your arms can attack multiple targets",
                     "Gained Elasticity": "8",
                     "Spell Field Range": "15m",
-                    "Spell Field Damage": "65"
+                    "Spell Field Damage": "70"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 104013,
-                "name": "Inflated State Elastic Strike",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -8400,14 +5959,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104032,
-                "name": "Distended Grip Additionally Activates Left-hand Attack",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 104041,
                 "icon": "abilities\/1040\/104041.webp",
                 "name": "Flexible Elongation",
@@ -8418,9 +5969,7 @@ export const heroData =[
                     "Key": "E",
                     "Damage": "30",
                     "Charges": "2",
-                    "Cooldown": "8s",
-                    "Slow Rate": "-35%",
-                    "Slow Duration": "1.5s",
+                    "Cooldown": "6s",
                     "Gained Elasticity": "20",
                     "Bonus Health (Ally)": "75",
                     "Bonus Health (Self)": "75",
@@ -8447,14 +5996,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104052,
-                "name": "Reflexive Rubber: Standard Wall - Standard",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 104061,
                 "icon": "abilities\/1040\/104061.webp",
                 "name": "Brainiac Bounce",
@@ -8466,7 +6007,7 @@ export const heroData =[
                     "Range": "10m spherical radius",
                     "Casting": "Spherical Spell Field",
                     "Slow Rate": "Per Leap -10%, Can Stack, Max -60%",
-                    "Energy Cost": "3400",
+                    "Energy Cost": "3100",
                     "Maximum Leaps": "6",
                     "Minimum Leaps": "3",
                     "Slow Duration": "3s",
@@ -8474,14 +6015,6 @@ export const heroData =[
                     "Special Mechanic": "When Mister Fantastic uses Brainiac Bounce (Ultimate Ability), immediately gain Bonus Health equal to that gained when entering inflated state",
                     "Spell Field Damage": "Initial 70, Each Additional Leap +14, Max 140"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 104091,
-                "name": "Wedded Harmony",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "The Invisible Woman taps into her powers, channeling Psionic Might to fortify the entire Fantastic Four team. This formidable force bolsters Human Torch, The Thing, and Mister Fantastic, granting damage resistance. Once activated, they can continually generate <Buff>Bonus Health<\/>, making up for lost Health.",
                 "transformation_id": 0
             }
         ],
@@ -8555,17 +6088,18 @@ export const heroData =[
         "skins": [
             "1041001",
             "1041100",
-            "1041102",
-            "1041103",
-            "1041300",
-            "1041301",
-            "1041302",
-            "1041304",
             "1041500",
+            "1041300",
+            "1041800",
+            "ps1041302",
+            "1041301",
             "1041501",
             "1041502",
             "1041503",
-            "1041800"
+            "1041304",
+            "ps1041102",
+            "ps1041103",
+            "1041802"
         ],
         "abilities": [
             {
@@ -8678,41 +6212,6 @@ export const heroData =[
                     "Next Kraken Impact After A Culling": "8s"
                 },
                 "transformation_id": 0
-            },
-            {
-                "id": 104171,
-                "name": "Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104181,
-                "name": "Stellar Impact",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Inspired by Captain America's resolve, Winter Soldier can leap to the aid of a designated ally, slamming the ground with his mechanical arm to damage nearby foes and grant <Buff>Bonus Health<\/> to allies within range. Captain America and Winter Soldier can interact with each other once both parties confirm. The duo then collides and unleashes a shockwave that damages and <Debuff>slows<\/> enemies.",
-                "additional_fields": {
-                    "Key": "C",
-                    "Range": "8m spherical radius",
-                    "Damage": "70",
-                    "Cooldown": "12s",
-                    "Clash Damage": "80",
-                    "Special Effect": "Stellar Impact also triggers the Ceaseless Charge passive effect",
-                    "Clash Damage Range": "10m spherical radius",
-                    "Bonus Health (Ally)": "50",
-                    "Bonus Health (Self)": "30"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 104182,
-                "name": "Confirm Clash",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Captain America and Winter Soldier can interact with each other once both parties confirm. The duo hurtles toward one another; Their collision—fist against shield—unleashes a shockwave that deals damage and inflicts slow on enemies.",
-                "transformation_id": 0
             }
         ],
         "meta": [
@@ -8779,7 +6278,7 @@ export const heroData =[
             "Web_warriors"
         ],
         "difficulty": "4",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Projectile Heroes",
         "role": "VANGUARD",
         "image_square": "characters\/peni-parker-square.webp",
         "image_transverse": "characters\/peni-parker-transverse.webp",
@@ -8790,19 +6289,35 @@ export const heroData =[
         "skins": [
             "1042001",
             "1042100",
-            "1042101",
+            "1042500",
             "1042300",
+            "1042101",
             "1042301",
+            "ps1042304",
             "1042302",
             "1042303",
-            "1042304",
             "1042305",
-            "1042308",
-            "1042309",
-            "1042500"
+            "1042306",
+            "ps1042308",
+            "ps1042309",
+            "ps1042501",
+            "ps1042502"
         ],
         "abilities": [
             {
+                "id": 104202,
+                "icon": "abilities\/1042\/104202.webp",
+                "name": "Wall Crawl",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "HOLD {Jump} to crawl on vertical surfaces.",
+                "additional_fields": {
+                    "Key": "Space",
+                    "Wall-Crawling Speed": "7.2m\/s"
+                },
+                "transformation_id": 0
+            },
+            {
                 "id": 104221,
                 "icon": "abilities\/1042\/104221.webp",
                 "name": "Cyber-web Cluster",
@@ -8827,16 +6342,20 @@ export const heroData =[
                 "name": "Cyber-web Snare",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Cast futuristic webbing that <Debuff>Immobilizes<\/> enemies or creates a <Orange>Cyber-Web<\/>. While in the <Orange>Cyber-Web<\/>, Peni and allies gain <Buff>Healing Over Time<\/> and a <Buff>Movement Boost<\/>. Excess healing converts into <Buff>Bonus Health<\/>.",
+                "description": "Cast futuristic webbing that inflicts a <Orange>Web-Tracer<\/> and <Debuff>Slow<\/> on hit or creates a <Orange>Cyber-Web<\/>. If it hits an enemy marked with a <Orange>Web-Tracer<\/>, it <Debuff>Immobilizes<\/> them. In the <Orange>Cyber-Web<\/>, Peni and allies gain a <Buff>Movement Boost<\/> and <Orange>Healing Over Time<\/>.",
                 "additional_fields": {
                     "Key": "Right Click",
                     "Range": "3m spherical radius",
                     "Damage": "5",
                     "Casting": "Single-cast projectile with delayed impact",
-                    "Cooldown": "3s",
+                    "Cooldown": "2 charges, with each charge taking 3s to recharge",
+                    "SLOW RATE": "30%",
+                    "SLOW DURATION": "1s",
                     "Projectile Speed": "60 m\/s",
-                    "Special Effect 1": "Enemies hit are ensnared for 0.7s. While trapped in the Cyber-Web, Peni Parker receives 25 healing per second. Any excess healing is converted into Bonus Health, up to a maximum of 200 Health, and grants a 25% Movement Boost",
-                    "Special Effect 2": "Allies in Peni's Cyber-Webs now receive the same Healing Over Time and a Movement Boost effects as her. Movement Boost for allies is 25%, Healing is 15\/s. Ally excess healing converts into Bonus Health, up to 25"
+                    "Special Effect 1": "If an enemy with a Web-Tracer is hit by the snare again, they will be Immobilized for 0.7s",
+                    "Special Effect 2": "While trapped in the Cyber-Web, Peni Parker receives 25 healing per second. Any excess healing is converted into Bonus Health, up to a maximum of 150 Health, and grants a 25% Movement Boost",
+                    "Special Effect 3": "Allies in Peni's Cyber-Webs now receive the same Healing Over Time and a Movement Boost effects as her. Movement Boost for allies is 25%, Healing is 15\/s. Ally excess healing converts into Bonus Health, up to 25",
+                    "Web-Tracer DURATION": "5s"
                 },
                 "transformation_id": 0
             },
@@ -8857,14 +6376,6 @@ export const heroData =[
                     "Maximum Distance": "10m",
                     "Spider-Nest Health": "350"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 104242,
-                "name": "Armored Spider-nest",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Rocket Raccoon upgrades his <Orange>B.R.B.<\/>, which now creates <Orange>Cyber-Webs<\/> upon placement and periodically spawns <Orange>Arachno-Mines<\/> and <Orange>Spider-Drones<\/>. Peni Parker can also deploy an <Orange>Armored Spider-Nest<\/> that drops <Orange>Armor Packs<\/> for <Buff>Bonus Health<\/>. Star-Lord gets a teleport to its deployment point from anywhere on the map.",
                 "transformation_id": 0
             },
             {
@@ -8924,145 +6435,6 @@ export const heroData =[
                     "Spider-Drone Generation Interval": "0.5s"
                 },
                 "transformation_id": 0
-            },
-            {
-                "id": 104282,
-                "name": "Spider-tech",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Peni Parker whips up a Sticky Bomb for Spider-Man! Prime it, then toss it before the timer's up for a blast that damages nearby enemies and attaches a <Orange>Spider-Tracer<\/> to them. If not thrown in time, it explodes on Spider-Man, recharging a <Orange>Web-Cluster<\/> shot and granting <Buff>Bonus Health<\/>.",
-                "transformation_id": 0
-            },
-            {
-                "id": 104221,
-                "icon": "abilities\/1042\/104221.webp",
-                "name": "Cyber-web Cluster",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Launch forward a Cyber-Web Cluster.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Range": "1.5m spherical radius",
-                    "Damage": "Projectile Damage: 15; Spell Field Damage: 15",
-                    "Casting": "Rapid-fire, delayed projectile that is accompanied by a spell field",
-                    "Fire Rate": "3.33 rounds per second",
-                    "Critical Hit": "Yes",
-                    "Special Effect": "20% slowdown on release",
-                    "Projectile Speed": "150m\/s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 104231,
-                "icon": "abilities\/1042\/104231.webp",
-                "name": "Cyber-web Snare",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Cast futuristic webbing that <Debuff>Immobilizes<\/> enemies or creates a <Orange>Cyber-Web<\/>. While in the <Orange>Cyber-Web<\/>, Peni and allies gain <Buff>Healing Over Time<\/> and a <Buff>Movement Boost<\/>. Excess healing converts into <Buff>Bonus Health<\/>.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Range": "3m spherical radius",
-                    "Damage": "5",
-                    "Casting": "Single-cast projectile with delayed impact",
-                    "Cooldown": "3s",
-                    "Projectile Speed": "60 m\/s",
-                    "Special Effect 1": "Enemies hit are ensnared for 0.7s. While trapped in the Cyber-Web, Peni Parker receives 25 healing per second. Any excess healing is converted into Bonus Health, up to a maximum of 200 Health, and grants a 25% Movement Boost",
-                    "Special Effect 2": "Allies in Peni's Cyber-Webs now receive the same Healing Over Time and a Movement Boost effects as her. Movement Boost for allies is 25%, Healing is 15\/s. Ally excess healing converts into Bonus Health, up to 25"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 104241,
-                "icon": "abilities\/1042\/104241.webp",
-                "name": "Bionic Spider-nest",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Generate a <Orange>Bionic Spider-Nest<\/> at a targeted area, periodically spawning <Orange>Spider-Drones<\/> and creating <Orange>Cyber-Webs<\/>. While in the <Orange>Cyber-Web<\/>, Peni and allies gain <Buff>Healing Over Time<\/> and a <Buff>Movement Boost<\/>. Excess healing converts into <Buff>Bonus Health<\/>. <Orange>Spider-Drones<\/> inflict a <Debuff>Slow<\/> effect on hit, which can stack and refresh its effect period with multiple hits.",
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Range": "12m spherical radius",
-                    "Damage": "Each Spider-Drone inflicts 40 damage",
-                    "Casting": "Targeted",
-                    "Cooldown": "15s",
-                    "Special Effect": "Two Spider-Drones are generated every 3s, slows hit enemies by 8% for 2s, each hit stacks the effect and resets the slow period, stacking up to 40%",
-                    "Maximum Distance": "10m",
-                    "Spider-Nest Health": "350"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 104242,
-                "name": "Armored Spider-nest",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Rocket Raccoon upgrades his <Orange>B.R.B.<\/>, which now creates <Orange>Cyber-Webs<\/> upon placement and periodically spawns <Orange>Arachno-Mines<\/> and <Orange>Spider-Drones<\/>. Peni Parker can also deploy an <Orange>Armored Spider-Nest<\/> that drops <Orange>Armor Packs<\/> for <Buff>Bonus Health<\/>. Star-Lord gets a teleport to its deployment point from anywhere on the map.",
-                "transformation_id": 1
-            },
-            {
-                "id": 104251,
-                "icon": "abilities\/1042\/104251.webp",
-                "name": "Arachno-mine",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Deploy <Orange>Arachno-Mines<\/> that can be concealed within the confines of a <Orange>Cyber-Web<\/>.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Range": "3m spherical radius",
-                    "Damage": "100",
-                    "Casting": "Single-cast Spell Field",
-                    "Cooldown": "4 charges, with each charge taking 4s to recharge"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 104261,
-                "icon": "abilities\/1042\/104261.webp",
-                "name": "Cyber-bond",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Shoot a web strand that links to the targeted area or <Orange>Cyber-Web<\/>. If stretched too far, it will trigger a pullback.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Casting": "Dash",
-                    "Cooldown": "3s",
-                    "Projectile Speed": "100m\/s",
-                    "Pull-back Distance": "10m",
-                    "Maximum Dash Distance": "30m",
-                    "Minimum Dash Distance": "10m",
-                    "Maximum Cyber-Bond Distance": "19m, with the possibility to exceed this distance if descending"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 104271,
-                "icon": "abilities\/1042\/104271.webp",
-                "name": "Spider-sweeper",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Enhance the SP\/\/dr suit, <Buff>Launching Up<\/> enemies in its path and deploying <Orange>Arachno-Mines<\/>, <Orange>Spider-Drones<\/>, and <Orange>Cyber-Webs<\/> repeatedly. Spider-Drones inflict a <Debuff>Slow<\/> effect on hit, which can stack and refresh its effect period with multiple hits.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Range": "4m spherical radius",
-                    "Damage": "Sweep Attack Damage: 60",
-                    "Casting": "Enhancement",
-                    "Duration": "12s",
-                    "Energy Cost": "3400",
-                    "Sweep Range": "5m",
-                    "Special Effect": "Gain 450 Bonus Health and a 70% Movement Boost",
-                    "Attack Interval": "1s",
-                    "Arachno-Mine Attack Interval": "0.7s",
-                    "Maximum Arachno-Mine Quantity": "7",
-                    "Spider-Drone Generation Interval": "0.5s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 104282,
-                "name": "Spider-tech",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Peni Parker whips up a Sticky Bomb for Spider-Man! Prime it, then toss it before the timer's up for a blast that damages nearby enemies and attaches a <Orange>Spider-Tracer<\/> to them. If not thrown in time, it explodes on Spider-Man, recharging a <Orange>Web-Cluster<\/> shot and granting <Buff>Bonus Health<\/>.",
-                "transformation_id": 1
             }
         ],
         "meta": [
@@ -9113,7 +6485,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/star-lord-headbig-0.webp",
                 "name": "Star-lord",
-                "health": "250",
+                "health": "150+100 Regenerative Shield",
                 "movement_speed": "6 m\/s"
             }
         ],
@@ -9124,7 +6496,7 @@ export const heroData =[
             "Guardiansofthegalaxy"
         ],
         "difficulty": "2",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Hitscan Heroes",
         "role": "DUELIST",
         "image_square": "characters\/star-lord-square.webp",
         "image_transverse": "characters\/star-lord-transverse.webp",
@@ -9135,16 +6507,16 @@ export const heroData =[
         "skins": [
             "1043001",
             "1043100",
-            "1043102",
-            "1043103",
-            "1043300",
-            "1043301",
-            "1043302",
-            "1043303",
             "1043500",
+            "1043800",
+            "1043300",
             "1043501",
+            "1043102",
             "1043502",
-            "1043800"
+            "1043301",
+            "1043103",
+            "1043302",
+            "1043303"
         ],
         "abilities": [
             {
@@ -9156,22 +6528,14 @@ export const heroData =[
                 "description": "Shoot enemies with dual Element Guns.",
                 "additional_fields": {
                     "Key": "Left Click",
-                    "Ammo": "40",
+                    "Ammo": "50",
                     "Damage": "6.5 damage per round",
                     "Casting": "Rapid-fire shots with spread.",
                     "Fire Rate": "40 rounds per second",
                     "Critical Hit": "Yes",
-                    "Damage Falloff": "Falloff begins at 10m, decreasing to 65% at 25m",
+                    "Damage Falloff": "Falloff begins at 10m, decreasing to 50% at 25m",
                     "Crosshair Spread Radius (at 10m)": "After 2 consecutive shots, the spread increases to 0.15m; after 5 consecutive shots, the spread expands to 0.24m"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 104312,
-                "name": "Star-lord Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -9184,7 +6548,6 @@ export const heroData =[
                 "additional_fields": {
                     "Key": "Right Click",
                     "Charges": "2",
-                    "Bonus Health": "Unleashing Stellar Shift will grant Star-Lord 25 Bonus Health. Maximum Bonus Health is 25. Bonus Health falloff begins at 3s, decreasing to 0 in 1s.",
                     "Recharge Speed": "5s per charge",
                     "Invincibility Duration": "0.37s"
                 },
@@ -9203,25 +6566,6 @@ export const heroData =[
                     "Maximum Energy": "1800",
                     "Movement Boost": "100%",
                     "Energy Recovery Speed": "100\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 104332,
-                "icon": "abilities\/1043\/104332.webp",
-                "name": "Blaster Barrage",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Fire a frenzy of shots, causing damage to enemies within range.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Range": "8m spherical radius",
-                    "Damage": "7.5 damage per hit",
-                    "Casting": "Spherical Spell Field",
-                    "Cooldown": "8s",
-                    "Duration": "3s",
-                    "Damage Falloff": "Falloff begins at 4m, decreasing to 80% at 8m",
-                    "Attack Interval": "0.1 per hit"
                 },
                 "transformation_id": 0
             },
@@ -9250,44 +6594,69 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104342,
-                "icon": "abilities\/1043\/104342.webp",
-                "name": "Galactic Legend Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104343,
-                "name": "Galactic Legend Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104344,
-                "name": "Ultimate Flight",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104351,
-                "name": "Melee Normal Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104396,
-                "name": "Activate Warp",
+                "id": 104332,
+                "icon": "abilities\/1043\/104332.webp",
+                "name": "Blaster Barrage",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
+                "description": "Fire a frenzy of shots, causing damage to enemies within range.",
+                "additional_fields": {
+                    "Key": "E",
+                    "Range": "8m spherical radius",
+                    "Damage": "7.5 damage per hit",
+                    "Casting": "Spherical Spell Field",
+                    "Cooldown": "8s",
+                    "Duration": "3s",
+                    "Damage Falloff": "Falloff begins at 4m, decreasing to 80% at 8m",
+                    "Attack Interval": "0.1 per hit"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 104391,
+                "name": "Lion's Launch",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Launch the ball forward with incredible speed.",
+                "transformation_id": 0
+            },
+            {
+                "id": 104394,
+                "name": "Ferocious Throw",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Hurl the ball with fierce intensity. Charging longer enhances both speed and distance.",
+                "transformation_id": 0
+            },
+            {
+                "id": 104392,
+                "name": "Rocket Propulsion",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Consume energy to gain a <Buff>Movement Boost<\/> and soar forward.",
+                "additional_fields": {
+                    "Key": "SHIFT",
+                    "Energy Cost": "300\/s",
+                    "Maximum Energy": "1800",
+                    "Movement Boost": "100%",
+                    "Energy Recovery Speed": "100\/s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 104393,
+                "name": "Lion Leap",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Fire bullets in all directions, launching up nearby enemies and causing them to lose the ball. This ability can only be used when not in possession of the ball.",
+                "transformation_id": 0
+            },
+            {
+                "id": 104381,
+                "name": "Celestial Leap",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Dodge in the direction of movement and swiftly reload. Become <Buff>Unstoppable<\/> and <Buff>Invincible<\/> while dodging.",
                 "transformation_id": 0
             }
         ],
@@ -9352,7 +6721,7 @@ export const heroData =[
             "Midnightsons"
         ],
         "difficulty": "3",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Projectile Heroes",
         "role": "DUELIST",
         "image_square": "characters\/blade-square.webp",
         "image_transverse": "characters\/blade-transverse.webp",
@@ -9362,130 +6731,16 @@ export const heroData =[
         "logo": "characters\/blade-logo-small.webp",
         "skins": [
             "1044001",
-            "1044100",
-            "1044101",
-            "1044102",
             "1044300",
-            "1044301",
-            "1044302",
+            "1044100",
+            "1044102",
+            "1044101",
+            "1044800",
             "1044500",
-            "1044800"
+            "1044301",
+            "1044302"
         ],
         "abilities": [
-            {
-                "id": 104402,
-                "name": "Switch Weapon",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104411,
-                "icon": "abilities\/1044\/104411.webp",
-                "name": "Ancestral Sword",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Slash forward with Blade's Ancestral Sword.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "Cause 26 damage per single slash; double strike cause 13 damage per hit",
-                    "Casting": "Melee",
-                    "Attack Interval": "2 strikes per second",
-                    "Maximum Distance": "5m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 104421,
-                "icon": "abilities\/1044\/104421.webp",
-                "name": "Hunter's Shotgun",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Fire at enemies using your Shotgun.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Casting": "Projectile that fires in a straight trajectory, which breaks into shrapnel after reaching a certain distance",
-                    "Shrapnel Amount": "11",
-                    "Damage per Shrapnel Hit": "8",
-                    "Shrapnel Damage Falloff": "Falloff begins at 15m, decreasing to 50% at 30m",
-                    "Initial Projectile Speed": "180 m\/s",
-                    "Initial Projectile Damage": "45",
-                    "Shrapnel Projectile Speed": "150 m\/s",
-                    "Initial Projectile Maximum Distance": "8m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 104429,
-                "name": "Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104431,
-                "icon": "abilities\/1044\/104431.webp",
-                "name": "Daywalker Dash",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Dash forward. If wielding your gun, shoot at enemies upon impact, applying a <Debuff>Slow<\/> effect. If wielding your sword, deliver a cleaving strike that inflicts <Debuff>Healing Reduction<\/>.",
-                "additional_fields": {
-                    "Key": "Shift",
-                    "Damage": "20",
-                    "Casting": "Dash. Cause damage and special effects to the enemies hit",
-                    "Slow Rate": "40%",
-                    "Dash Distance": "15m",
-                    "Slow Duration": "1.5s",
-                    "Special Effect": "Hit while wielding the gun, inflict Slow effect to the enemy; hit while wielding the sword,  deal Healing Reduction to the enemy",
-                    "Gun Second Hit Damage": "50",
-                    "Second Hit Damage Range": "6.5m",
-                    "Sword Second Hit Damage": "8 per hit, 4 hits in total",
-                    "Healing Reduction Duration": "4s",
-                    "Healing Reduction Proportion": "apply 8% Healing Reduction per strike (32% total if all hit)"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 104432,
-                "name": "Stepping Heavy Slash (sword Form)",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Dash forward and slash hit enemies, dealing damage and reducing their movement speed.",
-                "transformation_id": 0
-            },
-            {
-                "id": 104441,
-                "icon": "abilities\/1044\/104441.webp",
-                "name": "Bloodline Awakening",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Awaken the Dhampir bloodline, enhancing slash speed during continuous attacks and triggering <Orange>Whirlwind Slash<\/>. If all <Orange>Whirlwind Slash<\/> strikes hit, your <Buff>Attack Speed<\/> will further increase. While under this state, you suffer <Debuff>Reduced Healing<\/>, but attacks gain <Buff>Lifesteal<\/>. Excess lifesteal converts to <Buff>Bonus Health<\/>.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Special Effect": "Landing all four hits of Whirlwind Slash grants 1 slash speed stack; Excess lifesteal grants Bonus Health( max 75; conversion rate 50%)",
-                    "Lifesteal Proportion": "70%, Affected by Healing Reduction",
-                    "Movement Speed Boost": "1.5 m\/s",
-                    "Shift Hit Buff Stack": "5",
-                    "Whirlwind Slash Damage": "64",
-                    "Left Click Hit Buff Stack": "1",
-                    "Duration of Each Buff Stack": "1s",
-                    "Self Reduce Healing Proportion": "25%",
-                    "Max Attack Speed Boost Buff Stack": "10",
-                    "Hits to Trigger the Whirlwind Slash": "5",
-                    "Attack Speed Boost Proportion from Each Buff Stack": "10%"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 104442,
-                "name": "Spinning Slash",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
             {
                 "id": 104451,
                 "icon": "abilities\/1044\/104451.webp",
@@ -9510,6 +6765,88 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
+                "id": 104411,
+                "icon": "abilities\/1044\/104411.webp",
+                "name": "Ancestral Sword",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Slash forward with Blade's Ancestral Sword.",
+                "additional_fields": {
+                    "Key": "Left Click",
+                    "Damage": "Cause 26 damage per single slash; double strike cause 13 damage per hit",
+                    "Casting": "Melee",
+                    "Attack Interval": "2 strikes per second",
+                    "Maximum Distance": "5m"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 104421,
+                "icon": "abilities\/1044\/104421.webp",
+                "name": "Hunter's Shotgun",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Fire at enemies using your Shotgun.",
+                "additional_fields": {
+                    "Key": "Left Click",
+                    "Casting": "Projectile that fires in a straight trajectory, which breaks into shrapnel after reaching a certain distance",
+                    "Shrapnel Amount": "11",
+                    "Damage per Shrapnel Hit": "8",
+                    "Shrapnel Damage Falloff": "Falloff begins at 15m, decreasing to 50% at 30m",
+                    "Initial Projectile Speed": "180 m\/s",
+                    "Initial Projectile Damage": "45",
+                    "Shrapnel Projectile Speed": "150 m\/s",
+                    "Initial Projectile Maximum Distance": "8m"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 104431,
+                "icon": "abilities\/1044\/104431.webp",
+                "name": "Daywalker Dash",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Dash forward. If wielding your gun, shoot at enemies upon impact, applying a <Debuff>Slow<\/> effect. If wielding your sword, deliver a cleaving strike that inflicts <Debuff>Healing Reduction<\/>.",
+                "additional_fields": {
+                    "Key": "Shift",
+                    "Damage": "30",
+                    "Casting": "Dash. Cause damage and special effects to the enemies hit",
+                    "Slow Rate": "40%",
+                    "Dash Distance": "15m",
+                    "Slow Duration": "1.5s",
+                    "Special Effect": "Hit while wielding the gun, inflict Slow effect to the enemy; hit while wielding the sword,  deal Healing Reduction to the enemy",
+                    "Gun Second Hit Damage": "50",
+                    "Second Hit Damage Range": "6.5m",
+                    "Sword Second Hit Damage": "10 per hit, 4 hits in total",
+                    "Healing Reduction Duration": "4s",
+                    "Healing Reduction Proportion": "apply 8% Healing Reduction per strike (32% total if all hit)"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 104441,
+                "icon": "abilities\/1044\/104441.webp",
+                "name": "Bloodline Awakening",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Awaken the Dhampir bloodline, enhancing slash speed during continuous attacks and triggering <Orange>Whirlwind Slash<\/>. If all <Orange>Whirlwind Slash<\/> strikes hit, your <Buff>Attack Speed<\/> will further increase. While under this state, you suffer <Debuff>Reduced Healing<\/>, but attacks gain <Buff>Lifesteal<\/>. Excess lifesteal converts to <Buff>Bonus Health<\/>.",
+                "additional_fields": {
+                    "Key": "E",
+                    "Special Effect": "Landing all four hits of Whirlwind Slash grants 1 slash speed stack; Excess lifesteal grants Bonus Health( max 75; conversion rate 50%)",
+                    "Lifesteal Proportion": "70%, Affected by Healing Reduction",
+                    "Movement Speed Boost": "1.5 m\/s",
+                    "Shift Hit Buff Stack": "5",
+                    "Whirlwind Slash Damage": "64",
+                    "Left Click Hit Buff Stack": "1",
+                    "Duration of Each Buff Stack": "1s",
+                    "Self Reduce Healing Proportion": "25%",
+                    "Max Attack Speed Boost Buff Stack": "10",
+                    "Hits to Trigger the Whirlwind Slash": "5",
+                    "Attack Speed Boost Proportion from Each Buff Stack": "10%"
+                },
+                "transformation_id": 0
+            },
+            {
                 "id": 104461,
                 "icon": "abilities\/1044\/104461.webp",
                 "name": "Scarlet Shroud",
@@ -9524,53 +6861,9 @@ export const heroData =[
                     "Special Effect": "Every 200 damage resisted grants 1 charge for Daywalker Dash",
                     "Activation Cost": "15",
                     "Damage Reduction": "80%",
-                    "Unstoppable Duration": "0.4s after activation",
+                    "Unstoppable Duration": "1s after activation",
                     "Energy Recovery Speed": "15\/s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 104471,
-                "name": "Melee Normal Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104493,
-                "name": "Light & Dark Realm",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104494,
-                "name": "Eclipse Edge",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Blessed by Khonshu, Blade gains a new ability. When activated, Blade swings his <Orange>Ancestral Sword<\/> in a powerful slash, dashing forward a short distance. At the end of the dash, he swiftly slashes four times, each strike sending a <Orange>Darkmoon Blade<\/> forward. When a <Orange>Darkmoon Blade<\/> hits an enemy, it bounces to nearby targets.",
-                "additional_fields": {
-                    "Key": "C",
-                    "Damage": "40",
-                    "Cooldown": "20s",
-                    "Dash Damage": "30",
-                    "Bounce Range": "8m",
-                    "Dash Duration": "8m",
-                    "Projectile Speed": "150m\/s",
-                    "Number of Projectiles": "4",
-                    "Maximum Times of Bounce": "3",
-                    "Damage Falloff Per Bounce": "20% per bounce"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 104495,
-                "name": "Darkmoon Blades Fired",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Blessed by Khonshu, Blade gains a new ability. When activated, Blade swings his <Orange>Ancestral Sword<\/> in a powerful slash, dashing forward a short distance. At the end of the dash, he swiftly slashes four times, each strike sending a <Orange>Darkmoon Blade<\/> forward. When a <Orange>Darkmoon Blade<\/> hits an enemy, it bounces to nearby targets.",
                 "transformation_id": 0
             }
         ],
@@ -9635,7 +6928,7 @@ export const heroData =[
             "Villains"
         ],
         "difficulty": "2",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Projectile Heroes",
         "role": "DUELIST",
         "image_square": "characters\/namor-square.webp",
         "image_transverse": "characters\/namor-transverse.webp",
@@ -9646,21 +6939,22 @@ export const heroData =[
         "skins": [
             "1045001",
             "1045100",
+            "1045800",
+            "1045500",
+            "1045501",
             "1045101",
+            "1045502",
             "1045300",
             "1045301",
             "1045302",
-            "1045500",
-            "1045501",
-            "1045502",
-            "1045800"
+            "1045503"
         ],
         "abilities": [
             {
                 "id": 104521,
                 "icon": "abilities\/1045\/104521.webp",
                 "name": "Trident Of Neptune",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Throw the trident forward, reducing <Orange>Aquatic Dominion's<\/> cooldown upon enemy impact. Critical hits cause <Orange>Monstro Spawn<\/> to enter a berserk state, gaining increased Attack Speed.",
                 "additional_fields": {
@@ -9671,7 +6965,7 @@ export const heroData =[
                     "Fire Rate": "1.09 rounds per second",
                     "Critical Hit": "Yes",
                     "Projectile Speed": "150 m\/s",
-                    "Aquatic Dominion Charge Per Hit": "0.084"
+                    "Aquatic Dominion Charge Per Hit": "0.13"
                 },
                 "transformation_id": 0
             },
@@ -9712,15 +7006,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104542,
-                "icon": "abilities\/1045\/104542.webp",
-                "name": "Tide Fall",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "HOLD {Jump} to fall slowly.",
-                "transformation_id": 0
-            },
-            {
                 "id": 104551,
                 "icon": "abilities\/1045\/104551.webp",
                 "name": "Aquatic Dominion",
@@ -9747,58 +7032,10 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104553,
-                "name": "Monstro Spawn - Normal Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104554,
-                "name": "Monstro Spawn - Enhanced Water Blast",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104556,
-                "name": "Ice Monstro Spawn - Normal Attack",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104557,
-                "name": "Ice Monstro Spawn - Enhanced Water Blast",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104558,
-                "name": "Gamma Ray",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104559,
-                "name": "Ultra Beam",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 104561,
                 "icon": "abilities\/1045\/104561.webp",
                 "name": "Horn Of Proteus",
-                "type": "Ultimate",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Summon Giganto to leap atop enemies within range, disabling their mobility abilities.",
                 "additional_fields": {
@@ -9814,40 +7051,12 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104591,
-                "name": "Gamma Control",
+                "id": 104542,
+                "icon": "abilities\/1045\/104542.webp",
+                "name": "Tide Fall",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104592,
-                "name": "Tidal Dirge",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Hela channels energy of the undead to empower Namor. When Namor strikes with his trident, a <Orange>spectral water column<\/> erupts at the target area. Enemies hit are <Debuff>Slowed<\/> and suffer <Debuff>Reduced Healing<\/>. Whenever Hela or Namor assist in a KO, an invulnerable <Orange>Undead Monstro<\/> spawns at the fallen enemy's position, automatically attacking the nearest foe for a short time before vanishing.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Cooldown": "30s",
-                    "Slow Rate": "35%",
-                    "Rage Duration": "2s",
-                    "Damage Falloff": "Falloff begins at 20m, decreasing to 50% at 40m",
-                    "Special Effect": "Undead Monstro is untargetable",
-                    "Undead Monstro": " ",
-                    "Inner Circle Damage": "65",
-                    "Outer Circle Damage": "45",
-                    "Reduced Healing Rate": "20%",
-                    "Undead Monstro Damage": "10",
-                    "Undead Monstro Duration": "3s",
-                    "Undead Monstro Fire Rate": "0.5s per hit",
-                    "Undead Monstro Rage Damage": "6",
-                    "Outer Circle Generate Delay": "0.5s",
-                    "Undead Monstro Maximum Amount": "2",
-                    "Undead Monstro Rage Fire Rate": "5 rounds per second",
-                    "Inner Circle Spell Field Range": "A cylindrical spell field with a radius of 3m and a height of 13m",
-                    "Outer Circle Spell Field Range": "A cylindrical spell field with a radius of 6m and a height of 11m"
-                },
+                "description": "HOLD {Jump} to fall slowly.",
                 "transformation_id": 0
             }
         ],
@@ -9899,7 +7108,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/adam-warlock-headbig-0.webp",
                 "name": "Adam Warlock",
-                "health": "250",
+                "health": "275",
                 "movement_speed": "6 m\/s"
             }
         ],
@@ -9910,7 +7119,7 @@ export const heroData =[
             "Guardiansofthegalaxy"
         ],
         "difficulty": "3",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Hitscan Heroes",
         "role": "STRATEGIST",
         "image_square": "characters\/adam-warlock-square.webp",
         "image_transverse": "characters\/adam-warlock-transverse.webp",
@@ -9921,48 +7130,27 @@ export const heroData =[
         "skins": [
             "1046001",
             "1046100",
-            "1046101",
-            "1046102",
+            "1046800",
             "1046300",
             "1046301",
-            "1046302",
+            "1046101",
+            "1046102",
             "1046500",
+            "1046302",
             "1046501",
-            "1046800"
+            "1046303"
         ],
         "abilities": [
             {
-                "id": 104603,
-                "icon": "abilities\/1046\/104603.webp",
-                "name": "Soaring Surge",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Take to the skies, entering a flying state and swiftly surge forward.",
-                "transformation_id": 0
-            },
-            {
-                "id": 104604,
-                "name": "Free Flight",
+                "id": 104601,
+                "icon": "abilities\/1046\/104601.webp",
+                "name": "Regenerative Cocoon",
                 "type": "Passive",
                 "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104605,
-                "name": "Heavenly Harmony",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Storm channels her elemental power into Adam Warlock. When Adam uses <Orange>Soaring Surge<\/>, his <Buff>movement speed<\/> is increased. While flying, Adam leaves behind a storm-charged trail that heals and <Buff>speeds up<\/> allies within it.",
+                "description": "Once his body perishes, Adam can freely move as a soul and reforge his body at a chosen spot.",
                 "additional_fields": {
-                    "Key": "F",
-                    "Energy Cost": "30\/s",
-                    "Trail Width": "4m",
-                    "Healing Amount": "35\/s",
-                    "Maximum Energy": "120",
-                    "Movement Boost": "0.25",
-                    "Trail Duration": "5s",
-                    "Energy Recovery Speed": "8\/s"
+                    "Key": "Passive",
+                    "Cooldown": "105s"
                 },
                 "transformation_id": 0
             },
@@ -9993,10 +7181,10 @@ export const heroData =[
                 "description": "Gather quantum energy into a cluster and then swiftly launch it at the enemy. Each hit reduces <Orange>Avatar Life Stream<\/> charge time.",
                 "additional_fields": {
                     "Key": "Right Click",
-                    "Damage": "38",
+                    "Damage": "35",
                     "Casting": "Charged release, with multiple delayed projectiles",
                     "Fire Rate": "The firing interval for a single charged shot is 0.3s, while the interval for multiple shots is 0.07s",
-                    "Special Effect": "Cosmic Cluster shares ammo with Quantum Magic, each hit reduces the cooldown of Avatar Life Stream by 0.08s.",
+                    "Special Effect": "Cosmic Cluster shares ammo with Quantum Magic, each hit reduces the cooldown of Avatar Life Stream by 0.6s.",
                     "Projectile Speed": "100 m\/s",
                     "Maximum Projectile Count": "5"
                 },
@@ -10058,11 +7246,12 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104671,
-                "name": "Cosmic Awareness",
+                "id": 104603,
+                "icon": "abilities\/1046\/104603.webp",
+                "name": "Soaring Surge",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Adam Warlock imparts his mastery of quantum energy to Luna Snow, awakening her new ability <Orange>Light & Shadow Karma<\/>. When Luna uses <Orange>Light & Shadow Karma<\/>, she links to nearby enemies. Any damage she deals to linked enemies is converted into Light Energy, which is then transferred to Luna through the link, healing her Health.",
+                "description": "Take to the skies, entering a flying state and swiftly surge forward.",
                 "transformation_id": 0
             }
         ],
@@ -10136,39 +7325,27 @@ export const heroData =[
         "skins": [
             "1047001",
             "1047100",
+            "1047500",
             "1047300",
             "1047301",
+            "ps1047303",
+            "ps1047304",
+            "1047501",
             "1047302",
-            "1047303",
-            "1047304",
-            "1047305",
-            "1047306",
+            "1047502",
+            "ps1047305",
+            "ps1047306",
             "1047307",
+            "1047800",
+            "ps1047310",
+            "ps1047311",
             "1047308",
             "1047309",
-            "1047310",
-            "1047311",
-            "1047312",
-            "1047313",
-            "1047500",
-            "1047501",
-            "1047502",
-            "1047800"
+            "ps1047312",
+            "ps1047313",
+            "1047505"
         ],
         "abilities": [
-            {
-                "id": 104701,
-                "icon": "abilities\/1047\/104701.webp",
-                "name": "Oblivious Cuteness",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Reduce damage taken from critical hits.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Critical Hit Damage Reduction": "50%"
-                },
-                "transformation_id": 0
-            },
             {
                 "id": 104711,
                 "icon": "abilities\/1047\/104711.webp",
@@ -10182,7 +7359,7 @@ export const heroData =[
                     "Damage": "70\/s",
                     "Casting": "Rapid-fire, delayed projectile",
                     "Fire Rate": "20 rounds per second",
-                    "Damage Falloff": "\n\t\t\t\t\t\tDamage falloff starts at 15m to a maximum of 65% at 30m\n\t\t\t\t\t\t",
+                    "Damage Falloff": "\n\t\t\t\t\t\tDamage falloff starts at 15m to a maximum of 60% at 30m\n\t\t\t\t\t\t",
                     "Healing Amount": "130\/s",
                     "Projectile Speed": "100m\/s"
                 },
@@ -10270,52 +7447,143 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104783,
-                "name": "Guardian Of The Deep",
-                "type": "Normal",
+                "id": 104701,
+                "icon": "abilities\/1047\/104701.webp",
+                "name": "Oblivious Cuteness",
+                "type": "Passive",
                 "isCollab": false,
-                "description": "Venom shares his symbiotes with Jeff and Hela. Jeff's <Orange>Guardian of the Deep<\/> provides nearby allies with continuous healing, releasing a large healing burst that converts any excess into <Buff>Bonus Health<\/> when it ends. Hela's <Orange>Hel Tendrils<\/> pulls in nearby enemies, <Debuff>slowing<\/> those that try to escape.",
+                "description": "Reduce damage taken from critical hits.",
                 "additional_fields": {
-                    "Key": "X",
-                    "Range": "10m spherical radius spell field",
-                    "Cooldown": "20s",
-                    "Bonus Health": "50",
-                    "Bonus Health Falloff": "Falloff begins at 3s and decreases by 30\/s",
-                    "One-time Healing Amount": "70",
-                    "Continuous Healing Duration": "5s",
-                    "Continuous Healing Efficiency": "60\/s"
+                    "Key": "Passive",
+                    "Critical Hit Damage Reduction": "50%"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 104784,
-                "name": "It's Jeff-nado!",
+                "id": 104713,
+                "name": "Snow Splash",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Unleash a damaging splash. This ability can paint the ground.",
+                "transformation_id": 0
+            },
+            {
+                "id": 104723,
+                "name": "Frost Burst",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Launch a high-speed snowball that bursts upon impact, dealing damage to enemies within range. This ability can paint the ground.",
+                "transformation_id": 0
+            },
+            {
+                "id": 104752,
+                "name": "Blasting Bubble",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "When Storm unleashes her <Orange>Omega Hurricane<\/>, if Jeff the Land Shark has <Orange>It's Jeff!<\/> ready, he can channel her power to conjure a ferocious <Orange>Jeff-nado<\/>! Additionally, a <Orange>Jeff-nado<\/> will form if Jeff encounters Storm's <Orange>Omega Hurricane<\/> after devouring enemies with <Orange>It's Jeff!<\/>. Enemies will be drawn into the swirling chaos after enduring sustained damage from the <Orange>Jeff-nado<\/> for some time.",
+                "description": "Spit a bubble that explodes after a short delay, dealing damage; using this Ability can paint the ground.",
+                "transformation_id": 0
+            },
+            {
+                "id": 104764,
+                "name": "Hide And Seek",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Dive into the scene with only his dorsal fin exposed, granting himself a <Buff>Movement Boost<\/>. Jeff can heal while submerged and gains the wall-crawl ability.",
                 "additional_fields": {
-                    "Key": "Z",
-                    "Select Range": "60m radius, 90° fan-shaped area in front of Jeff",
-                    "Swallow Range": "10m spherical radius spell field centered around Storm",
-                    "Swallow Damage": "80",
-                    "Attack Interval": "2 hits per second",
-                    "Swallow Time Required": "1.5s",
-                    "Warning before Swallow": "0.1"
+                    "Key": "SHIFT",
+                    "Casting": "Instant Cast",
+                    "Energy Cost": "20\/s",
+                    "Healing Amount": "35\/s",
+                    "Maximum Energy": "120",
+                    "Movement Boost": "60%",
+                    "Special Effect": "During the dive, gain Unstoppable, healing over time, and a Movement Boost, while Jeff's hitbox is reduced",
+                    "Energy Recovery Speed": "15\/s"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 104785,
-                "name": "Jeff's Cuddle Buddy",
+                "id": 104772,
+                "name": "It's Jeff!",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Deep dive into the scene and resurface to swallow both enemies and allies within range, activating <Orange>Hide and Seek<\/> for a brief duration before ejecting the swallowed heroes forward. Use this ability to paint the ground.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Range": "10m radius,5m high cylindrical spell field",
+                    "Damage": "25\/s",
+                    "Casting": "Targeted",
+                    "Duration": "6s",
+                    "Energy Cost": "4500",
+                    "Healing Amount": "225\/s",
+                    "Special Effect1": "After swallowing allies and enemies, Jeff will deal damage to enemies and heal allies for the duration of the effect, during which they will also benefit from Hide and Seek",
+                    "Special Effect2": "It's Jeff! (Ultimate Ability) leaves an 8m radius Healing Pool at the point of activation that heals allies within range by 100\/s. Healing Pool lasts for 8s",
+                    "Bonus Health (Ally)": "\n\t\t\t\t\t\tOverflow healing on swallowed allies grants 45 Health per second as Bonus Health, up to 150\n\t\t\t\t\t\t"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 104754,
+                "name": "Vitality Bubble",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Deadpool hands Jeff the Land Shark a plushie with attitude. Jeff can spit it ahead where it'll continuously <Debuff>Taunt<\/> nearby enemies and <Debuff>Block Vision<\/>, while allies in range enjoy a plush-powered healing party!",
+                "description": "Spit a bubble only Jeff can pick up; it grants healing, <Buff>Healing Boost<\/>, and <Buff>Movement Boost<\/> when collected.",
+                "transformation_id": 0
+            },
+            {
+                "id": 104774,
+                "name": "It's Jeff!",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Deep dive into the scene and resurface to swallow both enemies within range, activating <Buff>Hide and Seek<\/> for a brief duration before ejecting the swallowed enemies forward.",
                 "additional_fields": {
-                    "Key": "C",
-                    "Healing": "50\/s",
-                    "Cooldown": "35",
-                    "Duration": "5s",
-                    "Spell Field Range": "A cylindrical spell field with a 6m radius and a height of 6m."
+                    "Key": "Q",
+                    "Range": "10m radius,5m high cylindrical spell field",
+                    "Damage": "25\/s",
+                    "Casting": "Targeted",
+                    "Duration": "6s",
+                    "Energy Cost": "4500",
+                    "Healing Amount": "225\/s",
+                    "Special Effect1": "After swallowing allies and enemies, Jeff will deal damage to enemies and heal allies for the duration of the effect, during which they will also benefit from Hide and Seek",
+                    "Special Effect2": "It's Jeff! (Ultimate Ability) leaves an 8m radius Healing Pool at the point of activation that heals allies within range by 100\/s. Healing Pool lasts for 8s",
+                    "Bonus Health (Ally)": "\n\t\t\t\t\t\tOverflow healing on swallowed allies grants 45 Health per second as Bonus Health, up to 150\n\t\t\t\t\t\t"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 104768,
+                "name": "Hide And Seek",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Dive into the scene with only his dorsal fin exposed, granting himself a <Buff>Movement Boost<\/>. Jeff can heal while submerged, gains the wall-crawl ability, and leaves a trail of paint behind.",
+                "additional_fields": {
+                    "Key": "SHIFT",
+                    "Casting": "Instant Cast",
+                    "Energy Cost": "20\/s",
+                    "Healing Amount": "35\/s",
+                    "Maximum Energy": "120",
+                    "Movement Boost": "60%",
+                    "Special Effect": "During the dive, gain Unstoppable, healing over time, and a Movement Boost, while Jeff's hitbox is reduced",
+                    "Energy Recovery Speed": "15\/s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 104778,
+                "name": "It's Jeff!",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Deep dive into the scene and rapidly swallow both enemies and allies in a wide area, activating <Orange>Hide and Seek<\/> for a very brief duration before ejecting the swallowed heroes forward. Excess healing converts to <Buff>Bonus Health<\/>.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Range": "10m radius,5m high cylindrical spell field",
+                    "Damage": "25\/s",
+                    "Casting": "Targeted",
+                    "Duration": "6s",
+                    "Energy Cost": "4500",
+                    "Healing Amount": "225\/s",
+                    "Special Effect1": "After swallowing allies and enemies, Jeff will deal damage to enemies and heal allies for the duration of the effect, during which they will also benefit from Hide and Seek",
+                    "Special Effect2": "It's Jeff! (Ultimate Ability) leaves an 8m radius Healing Pool at the point of activation that heals allies within range by 100\/s. Healing Pool lasts for 8s",
+                    "Bonus Health (Ally)": "\n\t\t\t\t\t\tOverflow healing on swallowed allies grants 45 Health per second as Bonus Health, up to 150\n\t\t\t\t\t\t"
                 },
                 "transformation_id": 0
             }
@@ -10368,7 +7636,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/psylocke-headbig-0.webp",
                 "name": "Psylocke",
-                "health": "250",
+                "health": "150+100 Regenerative Shield",
                 "movement_speed": "6 m\/s"
             }
         ],
@@ -10380,7 +7648,7 @@ export const heroData =[
             "Mutants"
         ],
         "difficulty": "5",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Hitscan Heroes",
         "role": "DUELIST",
         "image_square": "characters\/psylocke-square.webp",
         "image_transverse": "characters\/psylocke-transverse.webp",
@@ -10391,51 +7659,44 @@ export const heroData =[
         "skins": [
             "1048001",
             "1048100",
+            "1048500",
             "1048300",
+            "1048501",
+            "ps1048503",
+            "1048502",
+            "ps1048504",
+            "ps1048505",
             "1048301",
+            "ps1048305",
+            "ps1048306",
             "1048302",
+            "ps1048307",
+            "ps1048308",
             "1048303",
             "1048304",
-            "1048305",
-            "1048306",
-            "1048307",
-            "1048308",
+            "ps1048311",
+            "ps1048312",
             "1048309",
-            "1048311",
-            "1048312",
-            "1048313",
-            "1048314",
-            "1048500",
-            "1048501",
-            "1048502",
-            "1048503",
-            "1048504",
-            "1048505"
+            "ps1048313",
+            "ps1048314",
+            "1048506"
         ],
         "abilities": [
-            {
-                "id": 104811,
-                "name": "Psionic Blades",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Conjure and slash a pair of psionic blades to inflict damage on enemies. ",
-                "transformation_id": 0
-            },
             {
                 "id": 104821,
                 "icon": "abilities\/1048\/104821.webp",
                 "name": "Psionic Crossbow",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Unleash bolts with psionic crossbows to damage enemies and reduce the cooldowns of all her abilities.",
                 "additional_fields": {
                     "Key": "Left Click",
                     "Ammo": "16",
-                    "Damage": "12 damage per round",
+                    "Damage": "12 damage per round",
                     "Casting": "Double projectile with spread",
                     "Fire Rate": "The firing interval between shots is 0.2s, with an interval of 0.6s between each round of shooting",
                     "Critical Hit": "Yes",
-                    "Damage Falloff": "Falloff begins at 15m, decreasing to 70% at 30m",
+                    "Damage Falloff": "Falloff begins at 8m, decreasing to 70% at 30m",
                     "Critical Damage": "150%",
                     "Bullets Fired Each Cast": "4",
                     "Cooldown Reduction On Hit": "0.3s per hit",
@@ -10506,7 +7767,7 @@ export const heroData =[
                 "id": 104861,
                 "icon": "abilities\/1048\/104861.webp",
                 "name": "Dance Of The Butterfly",
-                "type": "Ultimate",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Slash nearby enemies with a psionic katana, dealing massive damage.",
                 "additional_fields": {
@@ -10519,62 +7780,6 @@ export const heroData =[
                     "Attack Interval": "2 hits per second",
                     "Special Mechanic": "Psylocke will slash a random enemy, giving priority to the one who has been hit the least"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 104871,
-                "name": "Reload",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104881,
-                "name": "Light & Dark Dart",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Cloak & Dagger share light and dark energy with Hawkeye and Psylocke. When Hawkeye uses <Orange>Crescent Slash<\/>, he also releases a blade wave that heals and <Buff>boosts healing<\/> for teammates, while inflicting damage and <Debuff>Vulnerability<\/> on enemies. Psylocke can launch a Light Boomerang Dart that heals allies, harms enemies, and provides her with temporary healing upon return. She can also unleash a ring of Dark Darts that slow enemies while she briefly enters a <Buff>Phased<\/> state.",
-                "transformation_id": 0
-            },
-            {
-                "id": 104882,
-                "name": "Light Boomerang Dart",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Psylocke launches a Light Boomerang Dart that heals allies, harms enemies, and provides her with continuous healing upon return based on the number of targets hit.",
-                "transformation_id": 0
-            },
-            {
-                "id": 104883,
-                "name": "Dark Dagger",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Psylocke unleashes a ring of Dark Darts that slow enemies while she briefly enters a Phased state.",
-                "transformation_id": 0
-            },
-            {
-                "id": 104891,
-                "name": "Psionic Disc",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104892,
-                "name": "Psychic Echoes",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 104895,
-                "name": "Psionic Disc",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "When Magik is on the field, {102600}{000003}{104800} can tap into Limbo to rewind a few seconds back to a previous position; after passing through Limbo, {102600}{000003}{104800} gain an additional shield.",
                 "transformation_id": 0
             }
         ],
@@ -10649,25 +7854,28 @@ export const heroData =[
         "skins": [
             "1049001",
             "1049100",
-            "1049300",
-            "1049301",
-            "1049500",
             "1049501",
+            "1049500",
+            "1049300",
+            "1049800",
             "1049502",
+            "1049301",
             "1049503",
-            "1049800"
+            "1049302",
+            "1049101",
+            "1049504"
         ],
         "abilities": [
             {
                 "id": 104901,
                 "icon": "abilities\/1049\/104901.webp",
                 "name": "Regenerative Healing Factor",
-                "type": "Passive",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Begin to heal and rise with a hefty <Buff>Bonus Health<\/>, shaking off all debuffs. After a brief moment, any remaining <Buff>Bonus Health<\/> morphs into a one-off heal, zeroing out his <Orange>Rage<\/>. Assists in KOs reduce this cooldown.",
                 "additional_fields": {
                     "Key": "Passive",
-                    "Cooldown": "105s",
+                    "Cooldown": "90s",
                     "Bonus Health": "150 - 300 (Damage increases with Rage)",
                     "Bonus Health Duration": "3s",
                     "Bonus Health\/Healing Conversion": "1",
@@ -10676,24 +7884,16 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104911,
-                "name": "Adamantium Claws",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 104921,
                 "icon": "abilities\/1049\/104921.webp",
                 "name": "Berserker Rage",
-                "type": "Passive",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "<Orange>Rage<\/> builds when Wolverine attacks or takes hits, boosting the damage of his <Orange>Claw Strikes<\/> and the <Buff>Bonus Health<\/> from his regenerative healing factor.",
                 "additional_fields": {
                     "Key": "Passive",
                     "Max Rage": "100",
-                    "Rage Per Hit Taken": "5",
+                    "Rage Per Hit Taken": "8",
                     "Rage Per Savage Claw Hit": "10",
                     "Rage Gain From Taking Hits": "2 per second",
                     "Rage Per Feral Leap Snatch": "10",
@@ -10707,7 +7907,7 @@ export const heroData =[
                 "id": 104941,
                 "icon": "abilities\/1049\/104941.webp",
                 "name": "Savage Claw",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Slash with Adamantium claws for a <Orange>Claw Strike<\/>. Unleashing <Orange>Feral Leap<\/> will enhance it to <Orange>Berserk Claw Strike<\/> for a brief period.",
                 "additional_fields": {
@@ -10724,7 +7924,7 @@ export const heroData =[
                 "id": 104951,
                 "icon": "abilities\/1049\/104951.webp",
                 "name": "Vicious Rampage",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Dash forward and unleash a <Orange>Claw Strike<\/>.",
                 "additional_fields": {
@@ -10776,23 +7976,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 104972,
-                "icon": "abilities\/1049\/104972.webp",
-                "name": "Savage Claw",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Slash with Adamantium claws for a <Orange>Claw Strike<\/>. Unleashing Feral Leap will enhance it to <Orange>Berserk Claw Strike<\/> for a brief period.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Casting": "Melee",
-                    "Base Damage": "15 damage per strike",
-                    "Attack Interval": "The first three strikes have an interval of 0.27s between them, while the fourth strike has a 0.84s interval from the third strike",
-                    "Maximum Distance": "3.5m",
-                    "Percentage Damage": "Deal damage equal to 1.5% of the target's Max Health, with an extra 0.057% damage for each point of Rage"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 104981,
                 "icon": "abilities\/1049\/104981.webp",
                 "name": "Last Stand",
@@ -10810,14 +7993,6 @@ export const heroData =[
                     "Impact Percentage Damage": "Deal damage equal to 10% of the target's Max Health, with an extra 0.3% damage for each point of Rage",
                     "Snatching Damage Over Time": "20\/s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 104991,
-                "name": "Metal Cannonball",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             }
         ],
@@ -10890,27 +8065,30 @@ export const heroData =[
         "logo": "characters\/invisible-woman-logo-small.webp",
         "skins": [
             "1050001",
+            "1050500",
+            "1050300",
             "1050100",
             "1050101",
-            "1050103",
-            "1050300",
-            "1050301",
-            "1050302",
-            "1050303",
-            "1050304",
-            "1050305",
-            "1050306",
-            "1050307",
-            "1050308",
-            "1050309",
-            "1050500",
             "1050501",
+            "ps1050504",
+            "ps1050505",
+            "1050800",
             "1050502",
-            "1050504",
-            "1050505",
-            "1050506",
-            "1050507",
-            "1050800"
+            "ps1050506",
+            "ps1050507",
+            "1050301",
+            "ps1050303",
+            "ps1050304",
+            "1050302",
+            "1050103",
+            "ps1050308",
+            "ps1050309",
+            "1050305",
+            "ps1050306",
+            "ps1050307",
+            "1050310",
+            "ps1050311",
+            "ps1050312"
         ],
         "abilities": [
             {
@@ -10930,7 +8108,7 @@ export const heroData =[
                 "id": 105011,
                 "icon": "abilities\/1050\/105011.webp",
                 "name": "Agile Strike",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Release a three-hit combo, the third attack will <Debuff>launch up<\/> enemies in front.",
                 "transformation_id": 0
@@ -10949,36 +8127,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105031,
-                "icon": "abilities\/1050\/105031.webp",
-                "name": "Orb Projection",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Launch a force field that can pierce heroes, flying to maximum distance before returning to Invisible Woman; damaging enemies and healing teammates.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Ammo": "10",
-                    "Damage": "\n\t\t\t\t\t\tDeal 30 damage per hit upon being shot out and 15 damage per hit on its return journey.\n\t\t\t\t\t\t",
-                    "Casting": "Single-cast projectile with delayed impact.",
-                    "Fire Rate": "0.5s per hit",
-                    "Critical Hit": "No",
-                    "Damage Falloff": "No falloff",
-                    "Healing Amount": "\n\t\t\t\t\t\tHeal 45 health per hit upon being shot out and 35 health per hit on its return journey.\n\t\t\t\t\t\t",
-                    "Special Effect": "Orbs can pierce heroes and return to Invisible Woman after reaching their maximum distance. They damage enemies and heal teammates",
-                    "Projectile Speed": "150 m\/s",
-                    "Maximum Flight Distance": "35m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105032,
-                "name": "Psychic Surge",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Invisible Woman gathers surrounding psychic energy for future battles.",
-                "transformation_id": 0
-            },
-            {
                 "id": 105041,
                 "icon": "abilities\/1050\/105041.webp",
                 "name": "Guardian Shield",
@@ -10991,7 +8139,7 @@ export const heroData =[
                     "Casting": "Targeted",
                     "Slow Rate": "35%",
                     "Slow Duration": "3s",
-                    "Healing Amount": "50\/sec, self 15\/sec",
+                    "Healing Amount": "50\/sec, self 20\/sec",
                     "Special Effect 1": "Before the shield is destroyed, Invisible Woman can choose to reproject the shield onto a selected teammate at any time",
                     "Special Effect 2": "After the shield has been damaged, Invisible Woman can press the F key to reclaim the shield and restore its value",
                     "Special Effect 3": "If no Guardian Shield is present, pressing the recall key now deploys a shield in front of Invisible Woman",
@@ -10999,23 +8147,6 @@ export const heroData =[
                     "Cooldown After Destroyed": "6s",
                     "Recovery Shield Value Per Second": "34"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105042,
-                "name": "Guardian Shield - Recall",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 105043,
-                "icon": "abilities\/1050\/105043.webp",
-                "name": "Defensive Shell",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Generate a force shield in front of you. The shield can block damage and provide <Buff>Healing Over Time<\/> to nearby allies. Enemies that pass through the shield are <Debuff>Slowed<\/>.",
                 "transformation_id": 0
             },
             {
@@ -11039,14 +8170,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105052,
-                "name": "Psionic Vortex - Detonate",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 105061,
                 "icon": "abilities\/1050\/105061.webp",
                 "name": "Force Physics",
@@ -11056,11 +8179,11 @@ export const heroData =[
                 "additional_fields": {
                     "Key": "E",
                     "Range": "1.5m radius, 35m length",
-                    "Damage": "55",
+                    "Damage": "50",
                     "Casting": "Cylindrical Spell Field",
                     "Cooldown": "10s",
                     "Pull-Range": "7m",
-                    "Push Range": "12m"
+                    "Push Range": "10m"
                 },
                 "transformation_id": 0
             },
@@ -11076,32 +8199,34 @@ export const heroData =[
                     "Range": "10m radius, 40m height",
                     "Casting": "Targeted, generates a cylindrical spell field",
                     "Duration": "8s",
-                    "Energy Cost": "4500",
+                    "Energy Cost": "4300",
                     "Slow Duration": "1s",
-                    "Healing Amount": "180\/sec",
+                    "Healing Amount": "200\/sec",
                     "Special Effect": "Slows enemies within range by 20%",
                     "Pass-Through Slow Rate": "55%"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 105081,
-                "name": "Fantasti-force",
-                "type": "Passive",
+                "id": 105031,
+                "icon": "abilities\/1050\/105031.webp",
+                "name": "Orb Projection",
+                "type": "Weapon",
                 "isCollab": false,
-                "description": "The Invisible Woman taps into her powers, channeling Psionic Might to fortify the entire Fantastic Four team. This formidable force bolsters {104000}{000001}{105100}{000003}{101700}, granting damage resistance. Once activated, they can continually generate <Buff>Bonus Health<\/>, making up for lost Health with each passing moment.",
+                "description": "Launch a force field that can pierce heroes, flying to maximum distance before returning to Invisible Woman; damaging enemies and healing teammates.",
                 "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "15% Healing Boost"
+                    "Key": "Left Click",
+                    "Ammo": "10",
+                    "Damage": "\n\t\t\t\t\t\tDeal 30 damage per hit upon being shot out and 15 damage per hit on its return journey.\n\t\t\t\t\t\t",
+                    "Casting": "Single-cast projectile with delayed impact.",
+                    "Fire Rate": "0.5s per hit",
+                    "Critical Hit": "No",
+                    "Damage Falloff": "No falloff",
+                    "Healing Amount": "\n\t\t\t\t\t\tHeal 50 health per hit upon being shot out and 45 health per hit on its return journey.\n\t\t\t\t\t\t",
+                    "Special Effect": "Orbs can pierce heroes and return to Invisible Woman after reaching their maximum distance. They damage enemies and heal teammates",
+                    "Projectile Speed": "150 m\/s",
+                    "Maximum Flight Distance": "35m"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105082,
-                "name": "Psionic Force",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Invisible Woman enhances Doctor Strange's <Orange>Maelstrom of Madness<\/> with a psionic explosion. The explosion damages and pulls enemies toward Doctor Strange. Based on the explosion's damage, Doctor Strange and nearby allies gain <Buff>Bonus Health<\/>.",
                 "transformation_id": 0
             }
         ],
@@ -11153,7 +8278,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/the-thing-headbig-0.webp",
                 "name": "The Thing",
-                "health": "700",
+                "health": "750",
                 "movement_speed": "6m\/s"
             }
         ],
@@ -11174,25 +8299,25 @@ export const heroData =[
         "logo": "characters\/the-thing-logo-small.webp",
         "skins": [
             "1051001",
+            "1051500",
             "1051100",
             "1051101",
-            "1051102",
-            "1051300",
-            "1051301",
-            "1051302",
-            "1051500",
             "1051501",
+            "1051800",
             "1051502",
+            "1051301",
+            "1051300",
+            "ps1051302",
+            "1051102",
             "1051504",
-            "1051505",
-            "1051800"
+            "1051505"
         ],
         "abilities": [
             {
                 "id": 105101,
                 "icon": "abilities\/1051\/105101.webp",
                 "name": "Unyielding Will",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
                 "description": "Immune to <Debuff>launch-up<\/>, <Debuff>knock-back<\/>, and other displacement effects.",
                 "additional_fields": {
@@ -11229,7 +8354,7 @@ export const heroData =[
                     "Damage": "55+10% of enemies' max Health per hit",
                     "Casting": "Single-cast Spell Field",
                     "Attack Range": "8m",
-                    "Special Effect": "Move forward 3 meters while punching; gain Bonus Health equal to damage dealt (up to 100); once hit, this ability can knock down flying enemies to the ground"
+                    "Special Effect": "Move forward 3 meters while punching; gain Bonus Health equal to damage dealt (up to 150); once hit, this ability can knock down flying enemies to the ground"
                 },
                 "transformation_id": 0
             },
@@ -11268,22 +8393,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105142,
-                "icon": "abilities\/1051\/105142.webp",
-                "name": "Battle Blitz",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Jump toward an enemy and apply <Debuff>Vulnerability<\/> to enemies within the landing area.",
-                "additional_fields": {
-                    "Key": "F",
-                    "CASTING": "Targeted",
-                    "COOLDOWN": "Basic Cooldown 3s, with a charge of 10s per use, shares the same Cooldown with the E Key ability",
-                    "SPECIAL EFFECT": "Apply a 20% Vulnerability to all enemies within 5m of his landing point for 3s",
-                    "MAXIMUM DISTANCE": "20m"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 105151,
                 "icon": "abilities\/1051\/105151.webp",
                 "name": "Clobberin' Time",
@@ -11300,74 +8409,19 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105161,
-                "name": "Cosmic Fastball",
+                "id": 105142,
+                "icon": "abilities\/1051\/105142.webp",
+                "name": "Battle Blitz",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
+                "description": "Jump toward an enemy and apply <Debuff>Vulnerability<\/> to enemies within the landing area.",
                 "additional_fields": {
-                    "Key": "Z",
-                    "Casting": "Targeted",
-                    "Cooldown": "3s when not thrown, 15s when thrown",
-                    "Maximum Distance": "20m"
+                    "Key": "F",
+                    "CASTING": "Targeted",
+                    "COOLDOWN": "Basic Cooldown 3s, with a charge of 10s per use, shares the same Cooldown with the E Key ability",
+                    "SPECIAL EFFECT": "Apply a 20% Vulnerability to all enemies within 5m of his landing point for 3s",
+                    "MAXIMUM DISTANCE": "20m"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105162,
-                "name": "Cosmic Fastball",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Z",
-                    "Casting": "Targeted",
-                    "Cooldown": "3s when not thrown, 15s when thrown",
-                    "Maximum Distance": "20m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105171,
-                "name": "Flying Thing",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "X",
-                    "Damage": "Launch-up spell field causes 30 damage; mobility abilities disabling spell field causes 15 damage per second",
-                    "Cooldown": "Successfully interacted: 30s; fail to interact: 3s",
-                    "Flight Speed": "15m\/s",
-                    "Launch Up Range": "A cylindrical spell field with a radius of 8m and a height of 1m",
-                    "Maximum Distance": "20m",
-                    "Maximum Flight Duration": "8s",
-                    "Mobility Abilities Disabling Range": "A cylindrical spell field with a radius of 8m and a height of 8m",
-                    "Slam Down Initial Horizontal Velocity": "15m\/s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105191,
-                "name": "Cooperative Comrades",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "The Invisible Woman taps into her powers, channeling Psionic Might to fortify the entire Fantastic Four team. This formidable force bolsters Human Torch, The Thing, and Mister Fantastic, granting damage resistance. Once activated, they can continually generate <Buff>Bonus Health<\/>, making up for lost Health.",
-                "transformation_id": 0
-            },
-            {
-                "id": 105193,
-                "name": "Gamma Jab",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Rapidly punch forward with Gamma-powered jabs.",
-                "transformation_id": 0
-            },
-            {
-                "id": 105194,
-                "name": "Gamma Gauntlets",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Hulk charges Black Panther and The Thing with gamma radiation. Black Panther's Vibranium armor is enhanced; when his health is low, he receives a gamma shield, blocking incoming attacks and becoming <Buff>Unstoppable<\/>. The Thing gains Gamma Gauntlets. While active, <Orange>Rocky Jab<\/> and <Orange>Stone Haymaker<\/> deal increased <Buff>Damage<\/> and have extended Attack Range. During this period, hitting enemies with these attacks grants <Buff>Bonus Health<\/>, and maximum <Buff>Bonus Health<\/> cap is increased.",
                 "transformation_id": 0
             }
         ],
@@ -11431,7 +8485,7 @@ export const heroData =[
             "Immortalweapon"
         ],
         "difficulty": "4",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Melee Heroes",
         "role": "DUELIST",
         "image_square": "characters\/iron-fist-square.webp",
         "image_transverse": "characters\/iron-fist-transverse.webp",
@@ -11442,50 +8496,33 @@ export const heroData =[
         "skins": [
             "1052001",
             "1052100",
-            "1052101",
-            "1052300",
-            "1052301",
-            "1052302",
-            "1052303",
-            "1052304",
-            "1052305",
             "1052500",
+            "1052300",
             "1052501",
-            "1052502"
+            "1052301",
+            "1052502",
+            "1052101",
+            "1052302",
+            "ps1052304",
+            "ps1052305",
+            "1052303",
+            "ps1052310",
+            "1052306",
+            "ps1052308",
+            "ps1052309"
         ],
         "abilities": [
             {
                 "id": 105201,
                 "icon": "abilities\/1052\/105201.webp",
                 "name": "Wall Runner",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
-                "description": null,
+                "description": "Run horizontally along the walls.",
                 "additional_fields": {
                     "Key": "Space",
                     "Wall-Crawling Speed": "9 m\/s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105203,
-                "icon": "abilities\/1052\/105203.webp",
-                "name": "Chi Absorption",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Bonus Health": "50"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105204,
-                "name": "Ultimate Light-body Skill",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -11494,7 +8531,7 @@ export const heroData =[
                 "name": "Crane Leap",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
+                "description": "Perform up to three consecutive jumps while airborne.",
                 "additional_fields": {
                     "Key": "Space",
                     "Cooldown": "3 charges, with each charge taking 1s to recharge"
@@ -11507,7 +8544,7 @@ export const heroData =[
                 "name": "Jeet Kune Do",
                 "type": "Weapon",
                 "isCollab": false,
-                "description": null,
+                "description": "Strike the targeted enemy with Jeet Kune Do, and the last strike will <Debuff>Launch Up<\/> enemies, reducing the cooldown of <Orange>Dragon's Defense<\/> with every hit.",
                 "additional_fields": {
                     "Key": "Left Click",
                     "Damage": "The first four strikes each deal 35 damage, while the fifth strike deals 55 damage",
@@ -11515,32 +8552,8 @@ export const heroData =[
                     "Attack Interval": "The first four strikes have an interval of 0.45s between them, while the fifth strike has a 0.67s interval from the fourth strike",
                     "Maximum Distance": "3m",
                     "Maximum Pull-In Distance": "6m",
-                    "Dragon's Defense Cooldown Reduction Per Hit": "1s"
+                    "Dragon's Defense Cooldown Reduction Per Hit": "1.2s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105222,
-                "name": "Jeet Kune Do - In Midair",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 105223,
-                "name": "Jeet Kune Do - Ultimate On Ground",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 105224,
-                "name": "Yat Jee Chung Kuen - Ultimate In Midair",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -11549,7 +8562,7 @@ export const heroData =[
                 "name": "Dragon's Defense",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
+                "description": "Assume a defensive stance with a boost of Chi to block incoming attacks and gain <Buff>Damage Reduction<\/>. Once he exits the defensive stance, he gains <Buff>Bonus Health<\/> and can strike back with <Orange>Yat Jee Chung Kuen<\/>.",
                 "additional_fields": {
                     "Key": "Right Click",
                     "Cooldown": "15s",
@@ -11564,9 +8577,9 @@ export const heroData =[
                 "id": 105232,
                 "icon": "abilities\/1052\/105232.webp",
                 "name": "Yat Jee Chung Kuen",
-                "type": "Normal",
+                "type": "Weapon",
                 "isCollab": false,
-                "description": null,
+                "description": "Dash forward to pursue the targeted enemy and unleash a flurry of attacks.",
                 "additional_fields": {
                     "Key": "Left Click",
                     "Range": "3m",
@@ -11581,20 +8594,12 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105233,
-                "name": "Ultimate Yat Jee Chung Kuen",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 105241,
                 "icon": "abilities\/1052\/105241.webp",
                 "name": "Harmony Recovery",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
+                "description": "Cross legs and channel Chi, recovering health. Excess healing converts to <Buff>Bonus Health<\/>.",
                 "additional_fields": {
                     "Key": "E",
                     "Cooldown": "12s",
@@ -11610,14 +8615,14 @@ export const heroData =[
                 "name": "K'un-lun Kick",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
+                "description": "Dash forward, delivering a flying kick when hitting an enemy or reaching full range, dealing damage to nearby enemies. Damage increases with lower enemy health.",
                 "additional_fields": {
                     "Key": "SHIFT",
                     "Casting": "Movement-based damage ability",
                     "Cooldown": "10s",
                     "Dashing Speed": "40 m\/s",
                     "Maximum Dash Distance": "12m",
-                    "First Flying Kick Damage": "35",
+                    "First Flying Kick Damage": "40",
                     "Second Flying Kick Damage": "35 - 70 (Maximum damage is achieved when the target is at 50% Health)"
                 },
                 "transformation_id": 0
@@ -11628,7 +8633,7 @@ export const heroData =[
                 "name": "Living Chi",
                 "type": "Ultimate",
                 "isCollab": false,
-                "description": null,
+                "description": "Become living Chi to boost his speed, damage, and attack range, delivering stronger punches while reducing the cooldown of <Orange>Dragon's Defense<\/>.",
                 "additional_fields": {
                     "Key": "Q",
                     "Duration": "12s",
@@ -11642,11 +8647,52 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105271,
-                "name": "Dragon's Chill",
+                "id": 105203,
+                "icon": "abilities\/1052\/105203.webp",
+                "name": "Chi Absorption",
+                "type": "Passive",
+                "isCollab": false,
+                "description": "Assists in taking down enemies allow him to absorb their Chi and gain <Buff>Bonus Health<\/>.",
+                "additional_fields": {
+                    "Key": "Passive",
+                    "Bonus Health": "50"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105291,
+                "name": "Lion's Launch",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Launch the ball forward with incredible speed.",
+                "transformation_id": 0
+            },
+            {
+                "id": 105292,
+                "name": "Ferocious Throw",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Hurl the ball with fierce intensity. Charging longer enhances both speed and distance.",
+                "transformation_id": 0
+            },
+            {
+                "id": 105212,
+                "name": "Crane Leap",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
+                "description": "Perform up to three consecutive jumps while airborne.",
+                "additional_fields": {
+                    "Key": "Space",
+                    "Cooldown": "3 charges, with each charge taking 1s to recharge"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105252,
+                "name": "Lion Kick",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Sprint forward and hit the enemy or use a flying kick to launch surrounding enemies up upon reaching maximum distance, causing the enemy to lose the ball. This ability can only be used when not in possession of the ball.",
                 "transformation_id": 0
             }
         ],
@@ -11711,7 +8757,7 @@ export const heroData =[
             "Villains"
         ],
         "difficulty": "3",
-        "attack_type": "0",
+        "attack_type": "Hitscan Heroes",
         "role": "VANGUARD",
         "image_square": "characters\/emma-frost-square.webp",
         "image_transverse": "characters\/emma-frost-transverse.webp",
@@ -11721,30 +8767,25 @@ export const heroData =[
         "logo": "characters\/emma-frost-logo-small.webp",
         "skins": [
             "1053001",
+            "1053500",
             "1053100",
             "1053101",
             "1053102",
+            "1053501",
             "1053300",
             "1053301",
+            "1053502",
             "1053304",
-            "1053500",
-            "1053501",
-            "1053502"
+            "1053302",
+            "ps1053305",
+            "ps1053306"
         ],
         "abilities": [
-            {
-                "id": 105311,
-                "name": "Psionic Surge",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
             {
                 "id": 105321,
                 "icon": "abilities\/1053\/105321.webp",
                 "name": "Telepathic Pulse",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Fire a psionic beam to deal damage; the longer the beam hits, the higher the damage.",
                 "additional_fields": {
@@ -11753,7 +8794,7 @@ export const heroData =[
                     "Damage": "Damage increases with energy: 0 - 70\/s, 99 - 110\/s, full energy - 140\/s",
                     "Casting": "Channeled",
                     "Attack Range": "18m",
-                    "Special Effect": "Energy gain: Hero hit: 12\/s; Sentience hit: 18\/s; Common summons hit: 5\/s; Shield hit: 6\/s. Falloff begins 3s after not hitting an enemy, at a rate of 30\/s",
+                    "Special Effect": "Energy gain: Hero hit: 12\/s; Sentience hit: 18\/s; Common summons hit: 5\/s; Shield hit: 6\/s. Falloff begins 4s after not hitting an enemy, at a rate of 30\/s",
                     "Ammo Consumption": "10\/s"
                 },
                 "transformation_id": 0
@@ -11769,20 +8810,11 @@ export const heroData =[
                     "Key": "Right Click",
                     "Casting": "Deployable Shield",
                     "Recovery Speed": "80\/s",
-                    "Reposition Cooldown": "3s",
+                    "Reposition Cooldown": "1s",
                     "Maximum Shield Value": "400",
                     "Cooldown After Destroyed": "4s",
                     "Delayed Recovery After Release": "2s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105332,
-                "icon": "abilities\/1053\/105332.webp",
-                "name": "Retract Psionic Barrier",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -11797,56 +8829,7 @@ export const heroData =[
                     "Casting": "Switch Form",
                     "Cooldown": "15s",
                     "Duration": "8s",
-                    "Special Effect": "20% Damage Reduction in Diamond form"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105342,
-                "icon": "abilities\/1053\/105342.webp",
-                "name": "Faceted Fury",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "In <Orange>Diamond Form<\/>, deliver a crushing double-fisted strike to enemies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "First & second hit: 50; third hit: 70; fourth hit: 80",
-                    "Casting": "Single-cast Spell Field",
-                    "Attack Range": "4m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105343,
-                "icon": "abilities\/1053\/105343.webp",
-                "name": "Crystal Kick",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "In <Orange>Diamond Form<\/>, unleash a flying kick forward and <Debuff>knock back<\/> enemies; extra damage is dealt if they're propelled into a wall.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "Hit damage: 40; damage increases to 90 when the target is knocked into walls",
-                    "Casting": "Single-cast Spell Field",
-                    "Cooldown": "2s",
-                    "Hit Range": "5m",
-                    "Special Effect": "Maximum knockback distance: 10m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105344,
-                "icon": "abilities\/1053\/105344.webp",
-                "name": "Carbon Crush",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "In <Orange>Diamond Form<\/>, lunge forward to grab an enemy, then execute a back slam to inflict damage.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Damage": "30",
-                    "Casting": "Dash Based Control",
-                    "Cooldown": "6s",
-                    "Special Effect": "Control effect duration: 1.6s",
-                    "Maximum Distance": "7m"
+                    "Special Effect": "25% Damage Reduction in Diamond form"
                 },
                 "transformation_id": 0
             },
@@ -11872,7 +8855,7 @@ export const heroData =[
                 "id": 105361,
                 "icon": "abilities\/1053\/105361.webp",
                 "name": "Psionic Seduction",
-                "type": "Ultimate",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Project a forward psychic assault that stuns foes and prevents them from unleashing their Ultimate Abilities; if the effect lingers, it gradually commandeers their mind, forcing them to move toward Emma Frost.",
                 "additional_fields": {
@@ -11882,33 +8865,8 @@ export const heroData =[
                     "Casting": "Large-ranged Persistent Spell Field",
                     "Duration": "6s",
                     "Energy Cost": "3100",
-                    "Special Effect": "When exposed to the ability, enemies accumulate 10 stacks per second, and the stacks decrease by 10 stacks per second when they leave the exposure. At 15 stacks, a control effect is triggered. Each enemy can only be controlled once per ultimate activation. Gain 20% Damage Reduction during the ability."
+                    "Special Effect": "When exposed to the ability, enemies accumulate 10 stacks per second, and the stacks decrease by 10 stacks per second when they leave the exposure. At 15 stacks, a control effect is triggered. Each enemy can only be controlled once per ultimate activation. Gain 25% Damage Reduction during the ability."
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105392,
-                "name": "Iced Out Diamond",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Luna Snow grants Winter's Chill to Iron Fist and Emma Frost. When Iron Fist activates <Orange>Harmony Recovery<\/>, he can heal nearby allies with <Orange>Lunar Chi<\/>. Emma Frost can project ice energy forward, dealing damage and <Debuff>slowing<\/> enemies. She can also enhance her diamond form, condensing frost into an <Orange>Iced Out Diamond<\/> barrier that blocks enemy attacks and movement.",
-                "additional_fields": {
-                    "Key": "C",
-                    "Cooldown": "20s",
-                    "Slow Rate": "45%",
-                    "Slow Duration": "3s",
-                    "Summons' Health": "250",
-                    "Spell Field Range": "A fan-shaped spell field with a radius of 8m, a height of 3m, and an angle of 60°",
-                    "Spell Field Damage": "60"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105393,
-                "name": "Cancel Iced Out Diamond",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             }
         ],
@@ -11973,7 +8931,7 @@ export const heroData =[
             "Villains"
         ],
         "difficulty": "3",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Hitscan Heroes",
         "role": "DUELIST",
         "image_square": "characters\/phoenix-square.webp",
         "image_transverse": "characters\/phoenix-transverse.webp",
@@ -11983,14 +8941,15 @@ export const heroData =[
         "logo": "characters\/phoenix-logo-small.webp",
         "skins": [
             "1054001",
+            "1054300",
             "1054100",
             "1054101",
-            "1054102",
-            "1054300",
-            "1054301",
             "1054500",
+            "1054301",
+            "1054102",
             "1054501",
-            "1054502"
+            "1054502",
+            "1054503"
         ],
         "abilities": [
             {
@@ -12002,39 +8961,15 @@ export const heroData =[
                 "description": "Launch a fiery projectile forward, applying 1 <Orange>Spark<\/> to enemies hit. Critical hits apply 2 <Orange>Sparks<\/>. At 3 <Orange>Sparks<\/> Phoenix triggers a fiery explosion that applies 1 <Orange>Spark<\/> to enemies around and <Buff>Healing Over Time<\/> to self. <Orange>Sparks<\/> from explosions will not stack within a brief period.",
                 "additional_fields": {
                     "Key": "Left Click",
-                    "Damage": "50",
+                    "Damage": "60",
                     "Fire Rate": "0.435s per round",
-                    "Damage Falloff": "Falloff begins at 10m, decreasing to 75% at 30m",
+                    "Damage Falloff": "Falloff begins at 10m, decreasing to 65% at 30m",
                     "Special Effect": "Apply 1 Spark to enemies hit. Critical hits apply 2 Sparks. At 3 Sparks, Phoenix triggers a fiery explosion that applies 1 Spark to enemies around. Sparks from explosions will not stack within a brief period.",
                     "Explosion Range": "4m spherical radius spell field",
-                    "Explosion Range Damage": "12",
+                    "Explosion Range Damage": "15",
                     "Explosion Direct Damage": "40",
-                    "Self Healing Amount after the Explosion": "10\/s for 4 s"
+                    "Self Healing Amount after the Explosion": "5\/s for 4 s"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105412,
-                "name": "Phoenix Ray - Pursuit",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 105421,
-                "name": "Reload",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 105431,
-                "name": "Phoenix's Punishment",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -12044,14 +8979,6 @@ export const heroData =[
                 "type": "Normal",
                 "isCollab": false,
                 "description": "Mark a targeted area with psionic energy, followed by a series of fiery explosions. The first blast <Debuff>Stuns<\/> enemies, while the subsequent two explosions inflict <Debuff>Slow<\/>. Applies 1 <Orange>Spark<\/> to enemies hit.",
-                "transformation_id": 0
-            },
-            {
-                "id": 105442,
-                "name": "Psionic Detonation - Pursuit",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -12072,14 +8999,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105453,
-                "name": "Phoenix Wing Ascension - Flight",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
                 "id": 105461,
                 "icon": "abilities\/1054\/105461.webp",
                 "name": "Telepathic Illusion",
@@ -12094,14 +9013,6 @@ export const heroData =[
                     "Detonation Range": "3m spherical radius spell field",
                     "Detonation Damage": "50"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105462,
-                "name": "Telekinesis Shift - Pursuit",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -12120,18 +9031,6 @@ export const heroData =[
                     "Explosion Damage": "140",
                     "Shockwave Damage": "50",
                     "Self Healing Amount": "250"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105481,
-                "name": "Mind's Grace",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "10% damage boost"
                 },
                 "transformation_id": 0
             }
@@ -12184,7 +9083,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/daredevil-headbig-0.webp",
                 "name": "Daredevil",
-                "health": "300",
+                "health": "150+150 Regenerative Shield",
                 "movement_speed": "6m\/s"
             }
         ],
@@ -12205,25 +9104,28 @@ export const heroData =[
         "logo": "characters\/daredevil-logo-small.webp",
         "skins": [
             "1055001",
-            "1055100",
+            "1055500",
             "1055101",
             "1055102",
-            "1055103",
-            "1055500",
+            "1055100",
             "1055501",
-            "1055800"
+            "1055800",
+            "1055103",
+            "1055502",
+            "1055300",
+            "1055104"
         ],
         "abilities": [
             {
                 "id": 105501,
                 "icon": "abilities\/1055\/105501.webp",
                 "name": "Radar Sense",
-                "type": "Passive",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Detect enemy movements within a set radius.",
                 "additional_fields": {
                     "Key": "Passive",
-                    "Maximum Detection Distance": "50m"
+                    "Maximum Detection Distance": "40m"
                 },
                 "transformation_id": 0
             },
@@ -12243,18 +9145,9 @@ export const heroData =[
                     "Movement Boost": "2.1m\/s. Falloff begins at 10m away from the target, decreasing to 0.9m\/s at 40m from the target",
                     "Special Effect": "If Daredevil defeats the target, refresh the cooldown. Gain 60 Fury after the dash",
                     "Dash Damage Range": "1m spherical radius spell field",
-                    "Dash Select Range": "20m",
+                    "Dash Select Range": "12m",
                     "Self Damage Reduction": "10%"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105503,
-                "icon": "abilities\/1055\/105503.webp",
-                "name": "Demon's Rage",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -12271,35 +9164,10 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105505,
-                "name": "Agile Form – Wall Detection",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 105506,
-                "name": "Demon Assault",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Blink next to a target, inflicting brief Fear and Blindness. Temporarily enables Righteous Cross.",
-                "transformation_id": 0
-            },
-            {
-                "id": 105511,
-                "icon": "abilities\/1055\/105511.webp",
-                "name": "Devil Strike",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Rapidly strike enemies using boxing techniques. Gain Fury on hit.",
-                "transformation_id": 0
-            },
-            {
                 "id": 105521,
                 "icon": "abilities\/1055\/105521.webp",
                 "name": "Justice Jab",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Swing Billy Clubs forward. Gain <Orange>Fury<\/> on hit.",
                 "additional_fields": {
@@ -12321,7 +9189,7 @@ export const heroData =[
                 "additional_fields": {
                     "Key": "Right Click",
                     "Cooldown": "12s",
-                    "Duration": "1.5s",
+                    "Duration": "1.2s",
                     "Special Effect": "Block frontal damage and reflect projectiles, becoming immune to all incoming harm during this stance. Gain 60 Fury when successfully blocking an attack."
                 },
                 "transformation_id": 0
@@ -12343,26 +9211,10 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105542,
-                "icon": "abilities\/1055\/105542.webp",
-                "name": "Righteous Cross",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Cross Billy Clubs and surge forward. Gain <Orange>Fury<\/> on hit.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Special Effect": "Gain 15 Fury on hit",
-                    "Spell Field Damage": "50",
-                    "Maximum Dash Distance": "6m",
-                    "Spell Field Maximum Distance": "6m"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 105551,
                 "icon": "abilities\/1055\/105551.webp",
                 "name": "Infernal Fury",
-                "type": "Normal",
+                "type": "Passive",
                 "isCollab": false,
                 "description": "Consume <Orange>Fury<\/> to unleash either <Orange>Devil's Chain<\/> or <Orange>Devil's Throw<\/>. <Orange>Devil's Chain<\/> converts damage dealt into <Buff>Bonus Health<\/>; <Orange>Devil's Throw<\/> <Debuff>Slows<\/> hit targets. Both temporarily enable <Orange>Righteous Cross<\/>.",
                 "additional_fields": {
@@ -12386,26 +9238,10 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105552,
-                "name": "Devil's Chain",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Swing both Billy Clubs while grappling, then slam downward to deal damage. Hitting enemies grants a larger amount of Bonus Health.",
-                "transformation_id": 0
-            },
-            {
-                "id": 105553,
-                "name": "Devil's Throw",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Retract the grappling cord, then throw both Billy Clubs in succession. Billy Clubs ricochet between enemies, granting a small amount of Bonus Health with each hit.",
-                "transformation_id": 0
-            },
-            {
                 "id": 105561,
                 "icon": "abilities\/1055\/105561.webp",
                 "name": "Let The Devil Out",
-                "type": "Ultimate",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Embrace the Beast within. Enemies with Daredevil in their line of sight take damage and suffer a ramping <Debuff>Blind<\/> effect. Continually gain <Orange>Fury<\/> while active.",
                 "additional_fields": {
@@ -12421,14 +9257,18 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105591,
-                "name": "Blind Verdict",
-                "type": "Passive",
+                "id": 105542,
+                "icon": "abilities\/1055\/105542.webp",
+                "name": "Righteous Cross",
+                "type": "Weapon",
                 "isCollab": false,
-                "description": "Daredevil shares the location of his <Orange>Sonic Pursuit<\/> target with The Punisher. At the same time, The Punisher can launch a devil-infused shock grenade to damage and <Debuff>Blind<\/> enemies.",
+                "description": "Cross Billy Clubs and surge forward. Gain <Orange>Fury<\/> on hit.",
                 "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "5% damage boost"
+                    "Key": "Left Click",
+                    "Special Effect": "Gain 15 Fury on hit",
+                    "Spell Field Damage": "50",
+                    "Maximum Dash Distance": "6m",
+                    "Spell Field Maximum Distance": "6m"
                 },
                 "transformation_id": 0
             }
@@ -12443,7 +9283,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/angela-headbig-0.webp",
                 "name": "Angela",
-                "health": "450",
+                "health": "350+200 Regenerative Shield",
                 "movement_speed": "6m\/s"
             }
         ],
@@ -12464,36 +9304,34 @@ export const heroData =[
         "logo": "characters\/angela-logo-small.webp",
         "skins": [
             "1056001",
+            "1056500",
             "1056100",
             "1056101",
-            "1056300",
-            "1056500",
             "1056501",
+            "1056300",
             "1056502"
         ],
         "abilities": [
             {
-                "id": 105601,
-                "icon": "abilities\/1056\/105601.webp",
-                "name": "Seraphic Soar",
-                "type": "Passive",
+                "id": 105661,
+                "icon": "abilities\/1056\/105661.webp",
+                "name": "Heven's Retribution",
+                "type": "Ultimate",
                 "isCollab": false,
-                "description": "Glide freely through the air. Continuous flight builds <Orange>Attack Charge<\/>.",
+                "description": "Wrap your spear in ribbons and hurl it with force. Upon impact, the ribbons bind nearby enemies. Angela can leap to the spear's location, damaging surrounding enemies and creating a <Orange>Divine Judgement Zone<\/>.",
                 "additional_fields": {
-                    "Key": "PASSIVE",
-                    "Glide Speed": "10m\/s",
-                    "Glide Activation Condition": "Maintain the forward speed faster than 5m\/s for 1s",
-                    "Time Required to Enter Glide": "0.1s",
-                    "Passive Energy Gained During Glide": "22.2\/s"
+                    "Key": "Q",
+                    "Slow Rate": "80%",
+                    "Energy Cost": "3100",
+                    "Special Effect": "Mobility abilities of enemies bound by the ribbons will be disabled. Enemies within a certain distance around the spear will be slowed.",
+                    "SUMMONS' HEALTH": "650",
+                    "Projectile Speed": "60 m\/s",
+                    "Hit Ground Damage": "100",
+                    "Projectile Damage": "30",
+                    "Spell Field Range": "8m spherical radius",
+                    "Spell Field Damage": "40",
+                    "HIt Ground Spell Field Range": "8m spherical radius"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105602,
-                "name": "Glide",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Keep moving forward while flying to enter a glide state.",
                 "transformation_id": 0
             },
             {
@@ -12533,11 +9371,19 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105621,
-                "name": "Angel's Smite",
-                "type": "Weapon",
+                "id": 105601,
+                "icon": "abilities\/1056\/105601.webp",
+                "name": "Seraphic Soar",
+                "type": "Passive",
                 "isCollab": false,
-                "description": "Slash at enemies with the Blade of the Stars.",
+                "description": "Glide freely through the air. Continuous flight builds <Orange>Attack Charge<\/>.",
+                "additional_fields": {
+                    "Key": "PASSIVE",
+                    "Glide Speed": "10m\/s",
+                    "Glide Activation Condition": "Maintain the forward speed faster than 5m\/s for 1s",
+                    "Time Required to Enter Glide": "0.1s",
+                    "Passive Energy Gained During Glide": "22.2\/s"
+                },
                 "transformation_id": 0
             },
             {
@@ -12546,12 +9392,12 @@ export const heroData =[
                 "name": "Shielded Stance",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Transform Ichors into a shield, gaining <Orange>Attack Charge<\/> when absorbing damage.",
+                "description": "Transform Ichors into a shield, gaining <Orange>Attack Charge<\/> when absorbing damage. Releasing the shield increases its recovery rate.",
                 "additional_fields": {
                     "Key": "Right Click",
-                    "Cooldown": "1.5s",
-                    "Recovery Speed": "50\/s",
-                    "Maximum Shield Value": "300",
+                    "Cooldown": "1s",
+                    "Recovery Speed": "60\/s",
+                    "Maximum Shield Value": "350",
                     "Cooldown After Destroyed": "4s",
                     "Delayed Recovery After Release": "2s",
                     "Damage Resisted-Charge Conversion Ratio": "35%"
@@ -12567,7 +9413,7 @@ export const heroData =[
                 "description": "Enter an <Buff>accelerated<\/> dash state. Enemies struck head-on are carried through the air for a short distance.",
                 "additional_fields": {
                     "Key": "Shift",
-                    "Cooldown": "6s",
+                    "Cooldown": "4s",
                     "Energy Cost": "25\/s; 75\/s when piercing an enemy",
                     "Recover Delay": "2",
                     "Maximum Energy": "100",
@@ -12615,28 +9461,6 @@ export const heroData =[
                     "Ascent Elevation Angle": "60°"
                 },
                 "transformation_id": 0
-            },
-            {
-                "id": 105661,
-                "icon": "abilities\/1056\/105661.webp",
-                "name": "Heven's Retribution",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Wrap your spear in ribbons and hurl it with force. Upon impact, the ribbons bind nearby enemies. Angela can leap to the spear's location, damaging surrounding enemies and creating a <Orange>Divine Judgement Zone<\/>.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Slow Rate": "80%",
-                    "Energy Cost": "3100",
-                    "Special Effect": "Mobility abilities of enemies bound by the ribbons will be disabled. Enemies within a certain distance around the spear will be slowed.",
-                    "SUMMONS' HEALTH": "650",
-                    "Projectile Speed": "60 m\/s",
-                    "Hit Ground Damage": "100",
-                    "Projectile Damage": "30",
-                    "Spell Field Range": "8m spherical radius",
-                    "Spell Field Damage": "40",
-                    "HIt Ground Spell Field Range": "8m spherical radius"
-                },
-                "transformation_id": 0
             }
         ]
     },
@@ -12649,8 +9473,8 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/deadpool-headbig-0.webp",
                 "name": "Deadpool",
-                "health": "450",
-                "movement_speed": "600"
+                "health": "500",
+                "movement_speed": "6m\/s"
             },
             {
                 "id": 1,
@@ -12665,7 +9489,7 @@ export const heroData =[
             "X_men"
         ],
         "difficulty": "0",
-        "attack_type": "Projectile Heroes",
+        "attack_type": "Hitscan Heroes",
         "role": "DUELIST",
         "image_square": "characters\/deadpool-square.webp",
         "image_transverse": "characters\/deadpool-transverse.webp",
@@ -12675,33 +9499,34 @@ export const heroData =[
         "logo": "characters\/deadpool-logo-small.webp",
         "skins": [
             "1057001",
-            "1057100",
-            "1057101",
-            "1057102",
-            "1057103",
-            "1057104",
-            "1057105",
-            "1057106",
-            "1057107",
-            "1057108",
-            "1057109",
-            "1057110",
-            "1057111",
-            "1057112",
-            "1057113",
             "1057300",
-            "1057301",
+            "1057101",
+            "1057100",
+            "1057102",
+            "1057106",
+            "1057109",
+            "1057800",
+            "1057110",
+            "1057107",
+            "1057111",
             "1057500",
-            "1057501",
-            "1057502",
-            "1057800"
+            "1057105",
+            "1057112",
+            "1057103",
+            "1057108",
+            "1057113",
+            "1057104",
+            "ps1057501",
+            "ps1057502",
+            "1057301",
+            "1057302"
         ],
         "abilities": [
             {
                 "id": 105701,
                 "icon": "abilities\/1057\/105701.webp",
                 "name": "Healing Factor",
-                "type": "Passive",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "<Buff>Continuously heal<\/> while out of combat. When taking heavy fatal damage, briefly become invincible and rapidly heal.",
                 "additional_fields": {
@@ -12730,10 +9555,23 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
+                "id": 105703,
+                "icon": "abilities\/1057\/105703.webp",
+                "name": "Maximum Flair",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Increase your <Orange>Style Rating<\/> by landing abilities. Ultimate Ability can be unleashed after reaching an \"S\" rating.",
+                "additional_fields": {
+                    "Key": "Passive",
+                    "Special Effect": "The ultimate ability can be unleashed after reaching an S rating. The rating is cleared if Deadpool is defeated."
+                },
+                "transformation_id": 0
+            },
+            {
                 "id": 105704,
                 "icon": "abilities\/1057\/105704.webp",
                 "name": "Deadpool On Air",
-                "type": "Passive",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Get close to other characters to roast them!",
                 "transformation_id": 0
@@ -12754,7 +9592,7 @@ export const heroData =[
             {
                 "id": 105712,
                 "name": "Xp Management",
-                "type": "Passive",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Logic Management Abilities (Not displayed on F1, no localization needed)",
                 "transformation_id": 0
@@ -12808,7 +9646,6 @@ export const heroData =[
                 "name": "Reload",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -12847,7 +9684,6 @@ export const heroData =[
                 "name": "Melee Attack",
                 "type": "Weapon",
                 "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -12892,7 +9728,6 @@ export const heroData =[
                 "name": "Heroic Frisbee And Pistol",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -12933,11 +9768,24 @@ export const heroData =[
                 "name": "Magical Unicorn Shield!",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
                 "additional_fields": {
                     "Key": "Right Click",
                     "Cooldown": "12s",
                     "Summons' Health": "300",
+                    "Maximum Duration for Summons": "4s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105747,
+                "icon": "abilities\/1057\/105747.webp",
+                "name": "Magical Unicorn Shield! - Upgraded",
+                "type": "Normal",
+                "isCollab": false,
+                "additional_fields": {
+                    "Key": "Right Click",
+                    "Cooldown": "12s",
+                    "Summons' Health": "400",
                     "Maximum Duration for Summons": "4s"
                 },
                 "transformation_id": 0
@@ -13079,7 +9927,7 @@ export const heroData =[
                 "id": 105701,
                 "icon": "abilities\/1057\/105701.webp",
                 "name": "Healing Factor",
-                "type": "Passive",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "<Buff>Continuously heal<\/> while out of combat. When taking heavy fatal damage, briefly become invincible and rapidly heal.",
                 "additional_fields": {
@@ -13108,10 +9956,23 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
+                "id": 105703,
+                "icon": "abilities\/1057\/105703.webp",
+                "name": "Maximum Flair",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Increase your <Orange>Style Rating<\/> by landing abilities. Ultimate Ability can be unleashed after reaching an \"S\" rating.",
+                "additional_fields": {
+                    "Key": "Passive",
+                    "Special Effect": "The ultimate ability can be unleashed after reaching an S rating. The rating is cleared if Deadpool is defeated."
+                },
+                "transformation_id": 1
+            },
+            {
                 "id": 105704,
                 "icon": "abilities\/1057\/105704.webp",
                 "name": "Deadpool On Air",
-                "type": "Passive",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Get close to other characters to roast them!",
                 "transformation_id": 1
@@ -13132,7 +9993,7 @@ export const heroData =[
             {
                 "id": 105712,
                 "name": "Xp Management",
-                "type": "Passive",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Logic Management Abilities (Not displayed on F1, no localization needed)",
                 "transformation_id": 1
@@ -13186,7 +10047,6 @@ export const heroData =[
                 "name": "Reload",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
                 "transformation_id": 1
             },
             {
@@ -13225,7 +10085,6 @@ export const heroData =[
                 "name": "Melee Attack",
                 "type": "Weapon",
                 "isCollab": false,
-                "description": null,
                 "transformation_id": 1
             },
             {
@@ -13270,7 +10129,6 @@ export const heroData =[
                 "name": "Heroic Frisbee And Pistol",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
                 "transformation_id": 1
             },
             {
@@ -13311,11 +10169,24 @@ export const heroData =[
                 "name": "Magical Unicorn Shield!",
                 "type": "Normal",
                 "isCollab": false,
-                "description": null,
                 "additional_fields": {
                     "Key": "Right Click",
                     "Cooldown": "12s",
                     "Summons' Health": "300",
+                    "Maximum Duration for Summons": "4s"
+                },
+                "transformation_id": 1
+            },
+            {
+                "id": 105747,
+                "icon": "abilities\/1057\/105747.webp",
+                "name": "Magical Unicorn Shield! - Upgraded",
+                "type": "Normal",
+                "isCollab": false,
+                "additional_fields": {
+                    "Key": "Right Click",
+                    "Cooldown": "12s",
+                    "Summons' Health": "400",
                     "Maximum Duration for Summons": "4s"
                 },
                 "transformation_id": 1
@@ -13476,7 +10347,7 @@ export const heroData =[
             "Mutants"
         ],
         "difficulty": "4",
-        "attack_type": "Melee Heroes",
+        "attack_type": "Projectile Heroes",
         "role": "STRATEGIST",
         "image_square": "characters\/gambit-square.webp",
         "image_transverse": "characters\/gambit-transverse.webp",
@@ -13486,28 +10357,21 @@ export const heroData =[
         "logo": "characters\/gambit-logo-small.webp",
         "skins": [
             "1058001",
-            "1058100",
-            "1058101",
-            "1058102",
             "1058300",
+            "1058101",
+            "1058100",
             "1058302",
             "1058303",
-            "1058500"
+            "1058102",
+            "1058500",
+            "1058304"
         ],
         "abilities": [
-            {
-                "id": 105811,
-                "name": "Street Staff Arts",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Gambit skillfully wields his staff to pummel enemies in front of him.",
-                "transformation_id": 0
-            },
             {
                 "id": 105821,
                 "icon": "abilities\/1058\/105821.webp",
                 "name": "Kinetic Cards",
-                "type": "Weapon",
+                "type": "Ultimate",
                 "isCollab": false,
                 "description": "Launch three kinetic-charged cards in an arc ahead. Each card detonates on impact, creating a single-target explosion that damages enemies and heals allies.",
                 "additional_fields": {
@@ -13516,21 +10380,13 @@ export const heroData =[
                     "Casting": "Projectile that fires in a straight trajectory",
                     "Fire Rate": "0.45s per round",
                     "Card Damage": "20 damage per round",
-                    "Card Healing": "28 health per round",
+                    "Card Healing": "30 health per round",
                     "Critical Hit": "No",
                     "Maximum Distance": "60m",
                     "Projectile Speed": "150 m\/s",
                     "Cards Launched Per Unleash": "3 cards per unleash",
                     "Angle Between the Side Cards and the Center Card": "2°"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 105822,
-                "name": "Hand Reorder",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Draw a fresh deck, shuffle, and reload ammo.",
                 "transformation_id": 0
             },
             {
@@ -13571,14 +10427,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105842,
-                "name": "Big Easy Impact",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Follow up <Orange>Cajun Charge<\/> with a forward sprint while striking with the bo staff, triggering three kinetic explosions along the path.",
-                "transformation_id": 0
-            },
-            {
                 "id": 105851,
                 "icon": "abilities\/1058\/105851.webp",
                 "name": "Healing Hearts",
@@ -13588,47 +10436,9 @@ export const heroData =[
                 "additional_fields": {
                     "Key": "E",
                     "Cooldown": "4 charges, with each charge taking 8s to recharge.",
-                    "Self Healing": "Heal 20 health per second within duration",
+                    "Self Healing": "Heal 30 health per second within duration",
                     "Special Effect": "Within the duration, consume one stack of Sleight of Hand to use Bridge Boost and Purifying Pick-Up.",
                     "Maximum Duration": "6s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105852,
-                "icon": "abilities\/1058\/105852.webp",
-                "name": "Bridge Boost",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "While the <Buff>Healing Hearts<\/> deck is active, spend one stack of <Orange>Sleight of Hand<\/> to <Orange>Flush<\/> and card spring before firing a full deck forward. Cards bounce between allies on impact, granting Health and a <Buff>Healing Boost<\/>.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Casting": "Projectile that fires in a straight trajectory.",
-                    "Healing": "50 damage per round",
-                    "Duration": "4s",
-                    "Special Effect": "The projectile automatically tracks allies and will bounce between allies on impact. Bridge Boost bounces on a single target are set to a maximum of 2",
-                    "Projectile Speed": "120m\/s",
-                    "Healing Boost Ratio": "0.15",
-                    "Max Number of Ricochets": "6"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105853,
-                "icon": "abilities\/1058\/105853.webp",
-                "name": "Purifying Pick-up",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "While the <Buff>Healing Hearts<\/> deck is active, spend one stack of <Orange>Sleight of Hand<\/> to <Orange>Raise<\/> and launch a cluster of cards in an arc ahead. Explosions heal nearby allies and <Buff>Purify<\/> them.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Casting": "Projectile that generates a spell field upon impact.",
-                    "Special Effect": "The spell field applies Purify to allies upon impact. This can take effect on allies a maximum of 2 times and on himself once.",
-                    "Maximum Distance": "15m",
-                    "Projectile Speed": "100 m\/s",
-                    "Spell Field Range": "5m spherical radius",
-                    "Spell Field Healing": "70 per field",
-                    "Number of Generated Projectiles": "10"
                 },
                 "transformation_id": 0
             },
@@ -13649,43 +10459,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 105862,
-                "icon": "abilities\/1058\/105862.webp",
-                "name": "Explosive Trick",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "While the <Orange>Breaking Spades<\/> deck is active, spend one stack of <Orange>Sleight of Hand<\/> to <Orange>Flush<\/> and fire a full set of cards forward. Cards explode on impact, dealing damage while inflicting <Debuff>Reduced Healing<\/>.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Damage": "70",
-                    "Casting": "Projectile that generates a spell field upon impact",
-                    "Projectile Speed": "150 m\/s",
-                    "Spell Field Range": "5m spherical radius",
-                    "Reduced Healing Ratio": "0.25",
-                    "Reduced Healing Duration": "4s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105863,
-                "icon": "abilities\/1058\/105863.webp",
-                "name": "Bidding Barrage",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "While the <Orange>Breaking Spades<\/> deck is active, spend one stack of <Orange>Sleight of Hand<\/> to <Orange>Raise<\/> and scatter cards in an arc in all directions. Explosions damage enemies and <Debuff>Launch<\/> them up.",
-                "additional_fields": {
-                    "Key": "E",
-                    "Damage": "70",
-                    "Casting": "Projectile that generates a spell field upon impact",
-                    "Special Effect": "Launch enemies up on hit, which can take effect only once.",
-                    "Maximum Distance": "15m",
-                    "Projectile Speed": "100 m\/s",
-                    "Spell Field Range": "5m spherical radius",
-                    "Number of Projectiles": "10"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 105871,
                 "icon": "abilities\/1058\/105871.webp",
                 "name": "Ragin' Royal Flush",
@@ -13701,22 +10474,10 @@ export const heroData =[
                     "One-Time Healing": "100",
                     "Healing over time": "55\/s",
                     "Spell Field Duration": "8s",
-                    "Enhanced Damage Ratio": "25%",
+                    "Enhanced Damage Ratio": "20%",
                     "Damage Trigger Interval": "0.5s",
-                    "Movement Speed Boost Ratio": "40%",
+                    "Movement Speed Boost Ratio": "30%",
                     "Ultimate Abilities Charge Acceleration Ratio": "20%"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 105881,
-                "name": "Ace Of Aces",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Gambit shares kinetic energy with Magneto and Rogue. When Magneto activates this ability, <Orange>Iron Volley<\/> is replaced with <Orange>Ace Greatsword<\/>, which detonates upon striking enemies. The explosion leaves residual kinetic energy within the target, inflicting secondary damage after a brief delay. When Rogue activates the ability, each of her attacks causes a kinetic explosion that damages nearby enemies and heals nearby allies.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "5% Healing Boost"
                 },
                 "transformation_id": 0
             }
@@ -13742,7 +10503,7 @@ export const heroData =[
             "Midnightsons"
         ],
         "difficulty": "3",
-        "attack_type": "0",
+        "attack_type": "Hitscan Heroes",
         "role": "DUELIST",
         "image_square": "characters\/elsa-bloodstone-square.webp",
         "image_transverse": "characters\/elsa-bloodstone-transverse.webp",
@@ -13752,28 +10513,174 @@ export const heroData =[
         "logo": "characters\/elsa-bloodstone-logo-small.webp",
         "skins": [
             "1059001",
+            "1059300",
             "1059100",
             "1059101",
-            "1059300",
             "1059500",
-            "1059501",
-            "1059502"
+            "ps1059501",
+            "ps1059502",
+            "1059503",
+            "ps1059302",
+            "ps1059301",
+            "1059102"
         ],
         "abilities": [
             {
-                "id": 105942,
-                "name": "Bloodstone's Boombox Bullets",
+                "id": 105911,
+                "icon": "abilities\/1059\/105911.webp",
+                "name": "Double-barrel Blaster",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Deadpool hands Jeff the Land Shark a plushie. Jeff can spit it ahead where it'll continuously <Debuff>Taunt<\/> nearby enemies and <Debuff>Block Vision<\/>, while allies in range are healed! Elsa Bloodstone's <Orange>Living Bullet<\/> changes to special rounds that <Debuff>Taunt<\/> targets with Deadpool's chatter, while <Debuff>Slowing<\/>, and damaging nearby enemies over time. Elsa can recall the rounds to heal based on damage dealt.",
+                "description": "Fire your shotgun forward.",
+                "additional_fields": {
+                    "Key": "Left Click",
+                    "Ammo": "12",
+                    "Damage": "4.5 per round",
+                    "Casting": "Shotgun projectiles that hit instantly",
+                    "Fire Rate": "The firing interval between shots is 0.12s, with an interval of 0.8s between each round of shooting",
+                    "Critical Hit": "Yes",
+                    "Damage Falloff": "Falloff begins at 20m, decreasing to 70% at 30m",
+                    "Bullets Fired Each Cast": "10",
+                    "Crosshair Spread Radius(at 10m)": "0.13m"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105912,
+                "icon": "abilities\/1059\/105912.webp",
+                "name": "Monster-piercer",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Unleash your elephant gun forward. Bullets pierce enemies and deal high damage.",
+                "additional_fields": {
+                    "Key": "Left Click",
+                    "Damage": "13+0.8% of enemy's maximum health",
+                    "Casting": "Shotgun projectiles that hit instantly",
+                    "Critical Hit": "No",
+                    "Bullets Fired Each Cast": "5",
+                    "Crosshair Spread Radius (at 10m)": "6m"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105921,
+                "icon": "abilities\/1059\/105921.webp",
+                "name": "Ruthless Pursuit",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Dash forward, gaining <Buff>Bonus Health<\/> and launching enemies hit. Follow up with a <Orange>Double-Barrel Blaster<\/> shot that propels you backward and <Debuff>Slows<\/> enemies. Using either stage empowers your next <Orange>Double-Barrel Blaster<\/>, transforming it into <Orange>Monster-Piercer<\/>.",
+                "additional_fields": {
+                    "Key": "E",
+                    "Damage": "30",
+                    "Casting": "Movement-based damage ability",
+                    "Cooldown": "8s",
+                    "Follow Up": " ",
+                    "Dash Speed": "15 m\/s",
+                    "Bonus Health": "Every unleash of Ruthless Pursuit and Helix Advance grants 30 bonus health. Max bonus health is 75",
+                    "Max Dash Speed": "40m\/s",
+                    "Special Effect 1": "Launch up enemies hit, and activate the follow up in 5s",
+                    "Special Effect 2": "Using either stage empowers your next Double-Barrel Blaster, transforming it into Monster-Piercer",
+                    "Max Dash Duration": "0.3s",
+                    "Max Damage Distance": "8m"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105931,
+                "icon": "abilities\/1059\/105931.webp",
+                "name": "Helix Advance",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Dash in your movement direction. Your next <Orange>Double-Barrel Blaster<\/> becomes <Orange>Monster-Piercer<\/>.",
+                "additional_fields": {
+                    "Key": "Shift",
+                    "Cooldown": "11s",
+                    "Max Dash Speed": "27.5m\/s",
+                    "Special Effect": "In 6s after unleashing Helix Advance, the next Double-Barrel Blaster becomes Monster-Piercer",
+                    "Special Effect 2": "Every unleash of Ruthless Pursuit and Helix Advance grants 30 bonus health. Max bonus health is 75",
+                    "Max Dash Duration": "0.28s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105941,
+                "icon": "abilities\/1059\/105941.webp",
+                "name": "Living Bullet",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Fire a Living Bullet round that splits upon impact, seeking nearby enemies and marking each with a <Orange>Spectral Sigil<\/>. Hitting marked targets with <Orange>Double-Barrel Blaster<\/> or <Orange>Monster-Piercer<\/> grants Elsa a brief <Buff>Speed<\/> boost. Living Bullets deal extra damage to shields and enemies with <Buff>Bonus Health<\/>.",
                 "additional_fields": {
                     "Key": "Right Click",
-                    "Slow Effect": "Reduce movement speed by 35% for 2s",
-                    "Taunt Duration": "2s",
+                    "Cooldown": "8s",
+                    "Speed Boost": "Increase movement speed by 40% for 1s",
+                    "Tracing Range": "8m radius spherical spell field",
+                    "Maximum Splits": "3",
                     "Projectile Speed": "60m\/s",
-                    "Projectile Damage": "First hit: 60; second hit: 40",
-                    "Second Hit Damage Over Time": "20\/s for 2s",
-                    "Damage\/Healing Conversion Rate": "30%"
+                    "Special Effect 1": "After hits an enemy, the projectile splits to several bullets to trace the enemies in range",
+                    "Special Effect 2": "Projectile deals 40 extra damage to shields and enemies with bonus health",
+                    "Projectile Damage": "60"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105951,
+                "icon": "abilities\/1059\/105951.webp",
+                "name": "Smoky Snare",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Launch a trap containing the monster Diablo. Once deployed, it becomes <Buff>Invisible<\/> and <Buff>Invulnerable<\/>. When an enemy triggers it, Diablo <Debuff>Immobilizes<\/> and Damages them. Use {Interactive} to dash to the trapped enemy. Enemies can destroy Diablo to break free.",
+                "additional_fields": {
+                    "Key": "F",
+                    "Cooldown": "12s",
+                    "Trap Health": "100",
+                    "Summons' Health": "50",
+                    "Special Effect 1": "The trap becomes Invisible and Invulnerable after one-second deployment",
+                    "Special Effect 2": "Defeat the summon to end the Immobolized state early",
+                    "Special Effect 3": "Elsa can dash to the enemy who triggers the trap",
+                    "Maximum Dash Speed": "60m\/s",
+                    "Maximum Dash Duration": "0.25s",
+                    "Triggered Trap Damage": "Cause 5 damage every 0.2s, last 1.2s",
+                    "Maximum Select Distance": "30m",
+                    "Maximum Immobilizing Duration": "1.2s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105981,
+                "icon": "abilities\/1059\/105981.webp",
+                "name": "Apex Predator",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Summon the Glartrox to charge forward. The Glartrox can be recalled to charge back toward Elsa. When colliding with terrain or upon return, it bites fiercely, dealing heavy damage.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Energy Cost": "3400",
+                    "Special Effect": "Glartrox cannot be critical hit. Drag 8 targets at most",
+                    "Glartrox Health": "400",
+                    "Special Effect 1": "Enemies seized by Glartrox cannot use their abilities until it stops moving",
+                    "Special Effect 2": "Elsa can recall Glartrox at any time",
+                    "Special Effect 3": "When the Glartrox collides with terrain, returns, or reaches its maximum dash duration, it bites fiercely, dealing massive damage. If Glartrox is defeated, the bite will not be triggered",
+                    "Glartrox Bite Damage": "125",
+                    "Glartrox Seize Damage": "75",
+                    "Glartrox Movement Speed": "15m\/s",
+                    "Glartrox Maximum Dash Duration": "Maximum durations for dashing and returning are 3.5s each"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 105901,
+                "icon": "abilities\/1059\/105901.webp",
+                "name": "Inherited Instinct",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Dealing damage increases hunting <Orange>Instinct<\/>. Defeating enemies caught by <Orange>Smoky Snare<\/> grants additional <Orange>Instinct<\/>. Higher <Orange>Instinct<\/> reduces the cooldown of <Orange>Helix Advance<\/>.",
+                "additional_fields": {
+                    "Key": "PASSIVE",
+                    "Special Effect 1": "Instinct levels up when it reaches 100, up to 3 levels",
+                    "Special Effect 2": "For each Instinct level gained, reduce the cooldown of Helix Advance by 2s",
+                    "Instinct from KOs": "100",
+                    "Damage\/Instinct Conversion Rate": "0.009",
+                    "Additional Instinct from KOs Caught by Smoky Snare": "200"
                 },
                 "transformation_id": 0
             }
@@ -13804,7 +10711,7 @@ export const heroData =[
             "Agentsofatlas"
         ],
         "difficulty": "3",
-        "attack_type": "0",
+        "attack_type": "Projectile Heroes",
         "role": "STRATEGIST",
         "image_square": "characters\/white-fox-square.webp",
         "image_transverse": "characters\/white-fox-transverse.webp",
@@ -13814,9 +10721,12 @@ export const heroData =[
         "logo": "characters\/white-fox-logo-small.webp",
         "skins": [
             "1060001",
+            "1060500",
             "1060100",
             "1060101",
-            "1060500"
+            "1060501",
+            "ps1060300",
+            "ps1060301"
         ],
         "abilities": [
             {
@@ -13839,22 +10749,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 106021,
-                "name": "Reload",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Not shown in F1, no description is required.",
-                "transformation_id": 0
-            },
-            {
-                "id": 106031,
-                "name": "Melee Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Not shown in F1, no description is required.",
-                "transformation_id": 0
-            },
-            {
                 "id": 106041,
                 "icon": "abilities\/1060\/106041.webp",
                 "name": "Spectral Surge",
@@ -13871,7 +10765,7 @@ export const heroData =[
                     "Projectile Speed": "60m\/s",
                     "Self Healing Amount": "50",
                     "Damage\/Healing Radius": "3m",
-                    "Charm\/Invincibility Radius": "0.8m",
+                    "Charm\/Invincibility Radius": "0.6m",
                     "Allies' Invincibility Duration": "0.4s"
                 },
                 "transformation_id": 0
@@ -13897,7 +10791,7 @@ export const heroData =[
                 "id": 106052,
                 "icon": "abilities\/1060\/106052.webp",
                 "name": "Claw Strike",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "While <Orange>Awakened<\/>, slash forward with a flurry of attacks.",
                 "additional_fields": {
@@ -13948,228 +10842,7 @@ export const heroData =[
                 "description": "Teleport to a chosen ally, instantly healing White Fox and allies in the area while generating a shield. While the shield is active, White Fox and allies within gain <Buff>Healing Over Time<\/>.",
                 "additional_fields": {
                     "Key": "Shift",
-                    "Cooldown": "12s",
-                    "Summon Health": "200",
-                    "Special Effect": "While the shield is active, it provides 20\/s Healing Over Time to allies (including White Fox) within the shield's range",
-                    "Maximum Distance": "30m",
-                    "One-time Healing Amount": "50",
-                    "Healing Spell Field Range": "5m radius spherical spell field",
-                    "MAXIMUM DURATION FOR SUMMONS": "5s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106071,
-                "icon": "abilities\/1060\/106071.webp",
-                "name": "Kumiho Unleashed",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Manifest the full Nine-Tailed Fox form and <Buff>continuously heal<\/> nearby allies. Cannot receive healing effects from others while in this form.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Energy Cost": "4800",
-                    "Healing Amount": "85\/s",
-                    "Maximum Health": "900",
-                    "Continuous Healing Spell Field Range": "10m radius spherical spell field"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106072,
-                "icon": "abilities\/1060\/106072.webp",
-                "name": "Ninefold Slam",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "In <Orange>Kumiho Form<\/>, slam the ground, causing an explosive shockwave. Hitting enemies or summons grants One-Time Healing to self and nearby allies.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "50 per hit",
-                    "Healing Amount": "100 per hit",
-                    "Attack Interval": "1 per second",
-                    "Explosion Damage": "50 per hit",
-                    "Max Attack Range": "5m",
-                    "Explosion Spell Field Range": "6m radius spherical spell field",
-                    "Attack Generated Healing Spell Field Range": "10m radius spherical spell field"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106073,
-                "icon": "abilities\/1060\/106073.webp",
-                "name": "Blessed By The Nine",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "In <Orange>Kumiho Form<\/>, select an ally to grant <Buff>Continuous Healing<\/>, <Buff>Unstoppable<\/>, and <Buff>Lifesteal<\/> for a short time.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Cooldown": "2s",
-                    "Life-steal Ratio": "0.25",
-                    "Maximum Select Distance": "50m",
-                    "Healing Over Time Amount": "40\/s",
-                    "Unstoppable State Duration": "3s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106081,
-                "name": "Spirit Fox Ward",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "White Fox grants Luna Snow a spirit fox for protection. Luna can activate it for a burst of <Buff>speed<\/> and fire it forward, healing allies in its path while applying <Debuff>Charm<\/> to enemies.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "10% Healing Boost"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106082,
-                "name": "Nine-tailed Aura",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Black Cat shares her luck with her allies. When White Fox embraces her newfound fortune, she unleashes tracking <Orange>Spirit Tails<\/> to grant <Buff>Healing<\/> and <Buff>Speed<\/> to allies, while damaging and <Debuff>Slowing<\/> foes. \nWhen Captain America enjoys his luck, his shield's block radius expands and allows him to aim deflected <Orange>Projectiles<\/> directly toward his target.",
-                "additional_fields": {
-                    "Key": "C",
-                    "Range": "10m spherical radius spell field",
-                    "Cooldown": "20",
-                    "Slow Effect": "30% for 2s",
-                    "Movement Boost": "30% for 2s",
-                    "One-Time Damage": "40",
-                    "One-Time Healing": "60",
-                    "Passive Energy Recover": "1"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106011,
-                "icon": "abilities\/1060\/106011.webp",
-                "name": "Yeowoo Guseul",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Fire a Fox Marble forward that bounces off terrain or heroes, then homes in on nearby heroes. It damages enemies, heals allies, and restores <Orange>Spirit Tail<\/> energy.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "Direct hit: 40 per round; bounce hit: 25 per round",
-                    "Fire Rate": "0.45s per round",
-                    "Healing Amount": "Direct hit: 50 per round; bounce hit: 35 per round",
-                    "Maximum Distance": "35m",
-                    "Projectile Speed": "120m\/s",
-                    "Bounce Projectile Speed": "80m\/s",
-                    "Bounce Projectile Max Distance": "6m"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106021,
-                "name": "Reload",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Not shown in F1, no description is required.",
-                "transformation_id": 1
-            },
-            {
-                "id": 106031,
-                "name": "Melee Attack",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "Not shown in F1, no description is required.",
-                "transformation_id": 1
-            },
-            {
-                "id": 106041,
-                "icon": "abilities\/1060\/106041.webp",
-                "name": "Spectral Surge",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Consume one <Orange>Spirit Tail<\/> to send a spectral fox forward and instantly restore Health. The fox heals and grants <Buff>invulnerability<\/> to allies it passes through, while damaging and <Debuff>Charming<\/> enemies, luring them toward White Fox.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "Damage": "65",
-                    "Cooldown": "6s",
-                    "Charm Duration": "0.4s",
-                    "Healing Amount": "65",
-                    "Maximum Distance": "35m",
-                    "Projectile Speed": "60m\/s",
-                    "Self Healing Amount": "50",
-                    "Damage\/Healing Radius": "3m",
-                    "Charm\/Invincibility Radius": "0.8m",
-                    "Allies' Invincibility Duration": "0.4s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106051,
-                "icon": "abilities\/1060\/106051.webp",
-                "name": "Fox Form Awakening",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Enter <Orange>Awakened<\/> state, transforming <Orange>Spirit Tails<\/> into physical tails. While active, continuously drain <Orange>Spirit Tail<\/> energy and <Buff>heal<\/> nearby allies. Striking enemies provides additional area healing.",
-                "additional_fields": {
-                    "Key": "E",
                     "Cooldown": "15s",
-                    "Healing Amount": "25\/s",
-                    "Ability Duration": "Transform 3 tails: 9s; 2 tails: 8s; 1 tail: 7s",
-                    "Attack Generated Healing Spell Field Range": "10m radius spherical spell field",
-                    "Healing Spell Field That Surrounds the Caster": "10m radius spherical spell field"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106052,
-                "icon": "abilities\/1060\/106052.webp",
-                "name": "Claw Strike",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": "While <Orange>Awakened<\/>, slash forward with a flurry of attacks.",
-                "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage": "35 per hit",
-                    "Attack Range": "4m",
-                    "Attack Interval": "0.45s per use"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106053,
-                "icon": "abilities\/1060\/106053.webp",
-                "name": "Tail Sweep",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "While <Orange>Awakened<\/>, sweep forward tails to <Debuff>launch up<\/> hit enemies.",
-                "additional_fields": {
-                    "Key": "Right Click",
-                    "DAMAGE": "50",
-                    "Cooldown": "3s",
-                    "Attack Range": "5m"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106054,
-                "icon": "abilities\/1060\/106054.webp",
-                "name": "Predatory Pounce",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "While <Orange>Awakened<\/>, dash forward. Hit an enemy to <Debuff>Slow<\/> and flip over them, enabling a <Debuff>second dash<\/> that <Orange>knocks back<\/> enemies.",
-                "additional_fields": {
-                    "Key": "Shift",
-                    "Damage": "40",
-                    "Cooldown": "6s",
-                    "Dash Duration": "15m",
-                    "Predatory Pounce Second Unleash": " "
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106061,
-                "icon": "abilities\/1060\/106061.webp",
-                "name": "Spirit Sanctuary",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Teleport to a chosen ally, instantly healing White Fox and allies in the area while generating a shield. While the shield is active, White Fox and allies within gain <Buff>Healing Over Time<\/>.",
-                "additional_fields": {
-                    "Key": "Shift",
-                    "Cooldown": "12s",
                     "Summon Health": "200",
                     "Special Effect": "While the shield is active, it provides 20\/s Healing Over Time to allies (including White Fox) within the shield's range",
                     "Maximum Distance": "30m",
@@ -14177,29 +10850,30 @@ export const heroData =[
                     "Healing Spell Field Range": "5m radius spherical spell field",
                     "MAXIMUM DURATION FOR SUMMONS": "5s"
                 },
-                "transformation_id": 1
+                "transformation_id": 0
             },
             {
                 "id": 106071,
                 "icon": "abilities\/1060\/106071.webp",
                 "name": "Kumiho Unleashed",
-                "type": "Ultimate",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Manifest the full Nine-Tailed Fox form and <Buff>continuously heal<\/> nearby allies. Cannot receive healing effects from others while in this form.",
                 "additional_fields": {
                     "Key": "Q",
-                    "Energy Cost": "4800",
+                    "Energy Cost": "4300",
                     "Healing Amount": "85\/s",
-                    "Maximum Health": "900",
+                    "Maximum Health": "1200",
+                    "Special Effect": "After casting, automatically apply the Blessed by the Nine effect to all allies within a 10m radius for 3s.",
                     "Continuous Healing Spell Field Range": "10m radius spherical spell field"
                 },
-                "transformation_id": 1
+                "transformation_id": 0
             },
             {
                 "id": 106072,
                 "icon": "abilities\/1060\/106072.webp",
                 "name": "Ninefold Slam",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "In <Orange>Kumiho Form<\/>, slam the ground, causing an explosive shockwave. Hitting enemies or summons grants One-Time Healing to self and nearby allies.",
                 "additional_fields": {
@@ -14228,36 +10902,6 @@ export const heroData =[
                     "Maximum Select Distance": "50m",
                     "Healing Over Time Amount": "40\/s",
                     "Unstoppable State Duration": "3s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106081,
-                "name": "Spirit Fox Ward",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "White Fox grants Luna Snow a spirit fox for protection. Luna can activate it for a burst of <Buff>speed<\/> and fire it forward, healing allies in its path while applying <Debuff>Charm<\/> to enemies.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "10% Healing Boost"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106082,
-                "name": "Nine-tailed Aura",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Black Cat shares her luck with her allies. When White Fox embraces her newfound fortune, she unleashes tracking <Orange>Spirit Tails<\/> to grant <Buff>Healing<\/> and <Buff>Speed<\/> to allies, while damaging and <Debuff>Slowing<\/> foes. \nWhen Captain America enjoys his luck, his shield's block radius expands and allows him to aim deflected <Orange>Projectiles<\/> directly toward his target.",
-                "additional_fields": {
-                    "Key": "C",
-                    "Range": "10m spherical radius spell field",
-                    "Cooldown": "20",
-                    "Slow Effect": "30% for 2s",
-                    "Movement Boost": "30% for 2s",
-                    "One-Time Damage": "40",
-                    "One-Time Healing": "60",
-                    "Passive Energy Recover": "1"
                 },
                 "transformation_id": 1
             }
@@ -14272,7 +10916,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/black-cat-headbig-0.webp",
                 "name": "Black Cat",
-                "health": "275",
+                "health": "150+125 Regenerative Shield",
                 "movement_speed": "600"
             },
             {
@@ -14288,7 +10932,7 @@ export const heroData =[
             "Villains"
         ],
         "difficulty": "4",
-        "attack_type": "0",
+        "attack_type": "Melee Heroes",
         "role": "DUELIST",
         "image_square": "characters\/black-cat-square.webp",
         "image_transverse": "characters\/black-cat-transverse.webp",
@@ -14298,9 +10942,12 @@ export const heroData =[
         "logo": "characters\/black-cat-logo-small.webp",
         "skins": [
             "1061001",
+            "1061300",
             "1061100",
             "1061101",
-            "1061300"
+            "1061500",
+            "ps1061301",
+            "ps1061302"
         ],
         "abilities": [
             {
@@ -14316,24 +10963,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 106103,
-                "icon": "abilities\/1061\/106103.webp",
-                "name": "Sticky Paws",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Steal a set amount of <Orange>Fortune<\/> whenever your attacks hit an enemy.",
-                "additional_fields": {
-                    "Key": "PASSIVE",
-                    "Fortune Lost Upon Death": "Lose 50% of Fortune when defeated, with a minimum deduction of 200",
-                    "Fortune Gained per Hit (Calling Card)": "300",
-                    "Fortune Gained per Hit (Turn of Fortune)": "300",
-                    "Fortune Gained per Target Hit (Claw Whip)": "50, up to 100",
-                    "Fortune Gained per Target Hit (Feline Fury)": "50, up to 50",
-                    "Fortune Gained per Target Hit (Phantom Pursuit)": "150, up to 150"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 106111,
                 "icon": "abilities\/1061\/106111.webp",
                 "name": "Thieving Grace",
@@ -14349,7 +10978,7 @@ export const heroData =[
                 "id": 106121,
                 "icon": "abilities\/1061\/106121.webp",
                 "name": "Feline Fury",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Swipe forward with razor-sharp claws.",
                 "additional_fields": {
@@ -14375,36 +11004,36 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 106132,
-                "icon": "abilities\/1061\/106132.webp",
-                "name": "Claw Whip",
-                "type": "Weapon",
+                "id": 106151,
+                "icon": "abilities\/1061\/106151.webp",
+                "name": "Cat's Cradle",
+                "type": "Normal",
                 "isCollab": false,
-                "description": "Fire out tethered claws and whip them forward in a devastating arc, dealing damage to all enemies caught in range.",
+                "description": "Lunge forward with claws bared, slicing through any enemies caught in your path.",
                 "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage Falloff": "Falloff begins at 30°, drop to 30% of maximum damage at 75°",
-                    "Attack Interval": "0.6s per hit",
-                    "Max Bonus Health": "50",
-                    "Spell Field Range": "150° cone spell field with a radius of 7.5m and a height of 2.5m",
-                    "Spell Field Damage": "65",
-                    "Bonus Health Per Hit": "25"
+                    "Key": "Shift",
+                    "Damage": "40",
+                    "Cooldown": "1 charges, with each charge taking 8s to recharge",
+                    "Maximum Dash Distance": "15m"
                 },
                 "transformation_id": 0
             },
             {
-                "id": 106133,
-                "icon": "abilities\/1061\/106133.webp",
-                "name": "Phantom Pursuit",
+                "id": 106171,
+                "icon": "abilities\/1061\/106171.webp",
+                "name": "Calling Card",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Swiftly dash to an enemy, unleash a rapid flurry of claw attacks, and flash back to your starting position. Black Cat is <Buff>Untargetable<\/> during this move.",
+                "description": "Issue a Calling Card to all enemies. Instantly dash to any enemy in sight and range, tearing into them with your claws to deal Damage.",
                 "additional_fields": {
-                    "Key": "E",
-                    "Damage": "75",
-                    "Cooldown": "2s",
-                    "Dash Duration": "0.25s",
-                    "Maximum Dash Distance": "20m"
+                    "Key": "Q",
+                    "Energy Cost": "3100",
+                    "Ability Duration": "10s",
+                    "Maximum Dash Distance": "40m",
+                    "1st Claw Strike Damage": "30",
+                    "2nd Claw Strike Damage": "70",
+                    "Maximum Targeting Distance": "8m",
+                    "Fore-swing Damage Reduction": "50%"
                 },
                 "transformation_id": 0
             },
@@ -14426,142 +11055,14 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 106151,
-                "icon": "abilities\/1061\/106151.webp",
-                "name": "Cat's Cradle",
+                "id": 106104,
+                "icon": "abilities\/1061\/106104.webp",
+                "name": "Malkin Misfortune",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Lunge forward with claws bared, slicing through any enemies caught in your path.",
+                "description": "Apply <Debuff>Jinx<\/> to enemies on hit. <Debuff>Jinxed<\/> foes have a chance to lose their bonus damage when striking Black Cat with a Critical Hit.",
                 "additional_fields": {
-                    "Key": "Shift",
-                    "Damage": "50",
-                    "Cooldown": "2 charges, with each charge taking 10s to recharge",
-                    "Maximum Dash Distance": "15m"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106161,
-                "icon": "abilities\/1061\/106161.webp",
-                "name": "Gilded Deal",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Open a dimensional rift via the Randall Gate. Spend <Orange>Fortune<\/> to barter with the Gilded Saint for rare relics from the New York Thieves Guild Vault.",
-                "additional_fields": {
-                    "Key": "F"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106162,
-                "icon": "abilities\/1061\/106162.webp",
-                "name": "Tablet Of Destinies",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Gain a random amount of <Orange>Fortune<\/>.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Special Effect": "Gain 0\/50\/200\/500 Fortune randomly",
-                    "Fortune Consumption": "100"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106163,
-                "icon": "abilities\/1061\/106163.webp",
-                "name": "Helm Of Hades",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Enter <Buff>Invisible<\/> state for a set duration.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Movement Boost": "60%, drop to 0 in 2s",
-                    "Fortune Consumption": "200",
-                    "Invisibility Duration": "2s",
-                    "Movement Speed Boost Duration": "2s"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106164,
-                "icon": "abilities\/1061\/106164.webp",
-                "name": "Faltine Flame Orb",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Conjure an orb of mystical Faltine Flame to <Buff>Reveal<\/> and mark all nearby enemies.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Summon Health": "50",
-                    "Fortune Consumption": "100",
-                    "Maximum Reveal Distance": "20m",
-                    "Maximum Summon Quantity": "1"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106165,
-                "icon": "abilities\/1061\/106165.webp",
-                "name": "Chernobog's Crystal",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Purify yourself, instantly removing any active control effects.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Special Effect": "Remove any active control effects",
-                    "Fortune Consumption": "200"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106166,
-                "icon": "abilities\/1061\/106166.webp",
-                "name": "Ring Of Zona",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Open a portal on a surface, allowing instant traversal to the opposite side.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Fortune Consumption": "200"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106167,
-                "icon": "abilities\/1061\/106167.webp",
-                "name": "Hypno-fish",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Create a hypnosis field. Disables movement abilities, and <Debuff>Grounds<\/> all enemies caught within.",
-                "transformation_id": 0
-            },
-            {
-                "id": 106171,
-                "icon": "abilities\/1061\/106171.webp",
-                "name": "Calling Card",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Issue a Calling Card to all enemies. Instantly dash to any enemy in sight and range, tearing into them with your claws to deal Percentage Damage.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Energy Cost": "3100",
-                    "Ability Duration": "10s",
-                    "Maximum Dash Distance": "60m",
-                    "1st Claw Strike Damage": "30",
-                    "2nd Claw Strike Damage": "30+20% Target's Maximum Health",
-                    "Maximum Targeting Distance": "8m",
-                    "Fore-swing Damage Reduction": "50%"
-                },
-                "transformation_id": 0
-            },
-            {
-                "id": 106181,
-                "name": "Gift Of Gold",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Black Cat shares her luck with her allies. When White Fox embraces her newfound fortune, she unleashes tracking <Orange>Spirit Tails<\/> to grant <Buff>Healing<\/> and <Buff>Speed<\/> to allies, while damaging and <Debuff>Slowing<\/> foes. \nWhen Captain America enjoys his luck, his shield's block radius expands and allows him to aim deflected <Orange>Projectiles<\/> directly toward his target.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "5% Damage Boost"
+                    "Key": "Passive"
                 },
                 "transformation_id": 0
             },
@@ -14578,24 +11079,6 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
-                "id": 106103,
-                "icon": "abilities\/1061\/106103.webp",
-                "name": "Sticky Paws",
-                "type": "Passive",
-                "isCollab": false,
-                "description": "Steal a set amount of <Orange>Fortune<\/> whenever your attacks hit an enemy.",
-                "additional_fields": {
-                    "Key": "PASSIVE",
-                    "Fortune Lost Upon Death": "Lose 50% of Fortune when defeated, with a minimum deduction of 200",
-                    "Fortune Gained per Hit (Calling Card)": "300",
-                    "Fortune Gained per Hit (Turn of Fortune)": "300",
-                    "Fortune Gained per Target Hit (Claw Whip)": "50, up to 100",
-                    "Fortune Gained per Target Hit (Feline Fury)": "50, up to 50",
-                    "Fortune Gained per Target Hit (Phantom Pursuit)": "150, up to 150"
-                },
-                "transformation_id": 1
-            },
-            {
                 "id": 106111,
                 "icon": "abilities\/1061\/106111.webp",
                 "name": "Thieving Grace",
@@ -14608,17 +11091,20 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
-                "id": 106121,
-                "icon": "abilities\/1061\/106121.webp",
-                "name": "Feline Fury",
-                "type": "Weapon",
+                "id": 106132,
+                "icon": "abilities\/1061\/106132.webp",
+                "name": "Claw Whip",
+                "type": "Normal",
                 "isCollab": false,
-                "description": "Swipe forward with razor-sharp claws.",
+                "description": "Fire out tethered claws and whip them forward in a devastating arc, dealing damage to all enemies caught in range.",
                 "additional_fields": {
                     "Key": "Left Click",
-                    "Damage": "35",
-                    "Casting": "Melee",
-                    "Maximum Distance": "3.5m"
+                    "Damage Falloff": "Falloff begins at 30°, drop to 30% of maximum damage at 75°",
+                    "Attack Interval": "0.6s per hit",
+                    "Max Bonus Health": "50",
+                    "Spell Field Range": "150° cone spell field with a radius of 7.5m and a height of 2.5m",
+                    "Spell Field Damage": "65",
+                    "Bonus Health Per Hit": "25"
                 },
                 "transformation_id": 1
             },
@@ -14637,20 +11123,36 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
-                "id": 106132,
-                "icon": "abilities\/1061\/106132.webp",
-                "name": "Claw Whip",
-                "type": "Weapon",
+                "id": 106151,
+                "icon": "abilities\/1061\/106151.webp",
+                "name": "Cat's Cradle",
+                "type": "Normal",
                 "isCollab": false,
-                "description": "Fire out tethered claws and whip them forward in a devastating arc, dealing damage to all enemies caught in range.",
+                "description": "Lunge forward with claws bared, slicing through any enemies caught in your path.",
                 "additional_fields": {
-                    "Key": "Left Click",
-                    "Damage Falloff": "Falloff begins at 30°, drop to 30% of maximum damage at 75°",
-                    "Attack Interval": "0.6s per hit",
-                    "Max Bonus Health": "50",
-                    "Spell Field Range": "150° cone spell field with a radius of 7.5m and a height of 2.5m",
-                    "Spell Field Damage": "65",
-                    "Bonus Health Per Hit": "25"
+                    "Key": "Shift",
+                    "Damage": "40",
+                    "Cooldown": "1 charges, with each charge taking 8s to recharge",
+                    "Maximum Dash Distance": "15m"
+                },
+                "transformation_id": 1
+            },
+            {
+                "id": 106171,
+                "icon": "abilities\/1061\/106171.webp",
+                "name": "Calling Card",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Issue a Calling Card to all enemies. Instantly dash to any enemy in sight and range, tearing into them with your claws to deal Damage.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Energy Cost": "3100",
+                    "Ability Duration": "10s",
+                    "Maximum Dash Distance": "40m",
+                    "1st Claw Strike Damage": "30",
+                    "2nd Claw Strike Damage": "70",
+                    "Maximum Targeting Distance": "8m",
+                    "Fore-swing Damage Reduction": "50%"
                 },
                 "transformation_id": 1
             },
@@ -14663,7 +11165,7 @@ export const heroData =[
                 "description": "Swiftly dash to an enemy, unleash a rapid flurry of claw attacks, and flash back to your starting position. Black Cat is <Buff>Untargetable<\/> during this move.",
                 "additional_fields": {
                     "Key": "E",
-                    "Damage": "75",
+                    "Damage": "70",
                     "Cooldown": "2s",
                     "Dash Duration": "0.25s",
                     "Maximum Dash Distance": "20m"
@@ -14671,159 +11173,14 @@ export const heroData =[
                 "transformation_id": 1
             },
             {
-                "id": 106141,
-                "icon": "abilities\/1061\/106141.webp",
-                "name": "Turn Of Fortune",
+                "id": 106104,
+                "icon": "abilities\/1061\/106104.webp",
+                "name": "Malkin Misfortune",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Launch a grappling hook forward that damages an enemy on impact and steals <Orange>Fortune<\/>.",
+                "description": "Apply <Debuff>Jinx<\/> to enemies on hit. <Debuff>Jinxed<\/> foes have a chance to lose their bonus damage when striking Black Cat with a Critical Hit.",
                 "additional_fields": {
-                    "Key": "E",
-                    "Cooldown": "5s",
-                    "Hook Speed": "120m\/s",
-                    "Hook Damage": "30",
-                    "Hook Maximum Distance": "30m",
-                    "Bonus Health from Hook Hit": "50"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106151,
-                "icon": "abilities\/1061\/106151.webp",
-                "name": "Cat's Cradle",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Lunge forward with claws bared, slicing through any enemies caught in your path.",
-                "additional_fields": {
-                    "Key": "Shift",
-                    "Damage": "50",
-                    "Cooldown": "2 charges, with each charge taking 10s to recharge",
-                    "Maximum Dash Distance": "15m"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106161,
-                "icon": "abilities\/1061\/106161.webp",
-                "name": "Gilded Deal",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Open a dimensional rift via the Randall Gate. Spend <Orange>Fortune<\/> to barter with the Gilded Saint for rare relics from the New York Thieves Guild Vault.",
-                "additional_fields": {
-                    "Key": "F"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106162,
-                "icon": "abilities\/1061\/106162.webp",
-                "name": "Tablet Of Destinies",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Gain a random amount of <Orange>Fortune<\/>.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Special Effect": "Gain 0\/50\/200\/500 Fortune randomly",
-                    "Fortune Consumption": "100"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106163,
-                "icon": "abilities\/1061\/106163.webp",
-                "name": "Helm Of Hades",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Enter <Buff>Invisible<\/> state for a set duration.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Movement Boost": "60%, drop to 0 in 2s",
-                    "Fortune Consumption": "200",
-                    "Invisibility Duration": "2s",
-                    "Movement Speed Boost Duration": "2s"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106164,
-                "icon": "abilities\/1061\/106164.webp",
-                "name": "Faltine Flame Orb",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Conjure an orb of mystical Faltine Flame to <Buff>Reveal<\/> and mark all nearby enemies.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Summon Health": "50",
-                    "Fortune Consumption": "100",
-                    "Maximum Reveal Distance": "20m",
-                    "Maximum Summon Quantity": "1"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106165,
-                "icon": "abilities\/1061\/106165.webp",
-                "name": "Chernobog's Crystal",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Purify yourself, instantly removing any active control effects.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Special Effect": "Remove any active control effects",
-                    "Fortune Consumption": "200"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106166,
-                "icon": "abilities\/1061\/106166.webp",
-                "name": "Ring Of Zona",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Open a portal on a surface, allowing instant traversal to the opposite side.",
-                "additional_fields": {
-                    "Key": "F",
-                    "Fortune Consumption": "200"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106167,
-                "icon": "abilities\/1061\/106167.webp",
-                "name": "Hypno-fish",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Create a hypnosis field. Disables movement abilities, and <Debuff>Grounds<\/> all enemies caught within.",
-                "transformation_id": 1
-            },
-            {
-                "id": 106171,
-                "icon": "abilities\/1061\/106171.webp",
-                "name": "Calling Card",
-                "type": "Ultimate",
-                "isCollab": false,
-                "description": "Issue a Calling Card to all enemies. Instantly dash to any enemy in sight and range, tearing into them with your claws to deal Percentage Damage.",
-                "additional_fields": {
-                    "Key": "Q",
-                    "Energy Cost": "3100",
-                    "Ability Duration": "10s",
-                    "Maximum Dash Distance": "60m",
-                    "1st Claw Strike Damage": "30",
-                    "2nd Claw Strike Damage": "30+20% Target's Maximum Health",
-                    "Maximum Targeting Distance": "8m",
-                    "Fore-swing Damage Reduction": "50%"
-                },
-                "transformation_id": 1
-            },
-            {
-                "id": 106181,
-                "name": "Gift Of Gold",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Black Cat shares her luck with her allies. When White Fox embraces her newfound fortune, she unleashes tracking <Orange>Spirit Tails<\/> to grant <Buff>Healing<\/> and <Buff>Speed<\/> to allies, while damaging and <Debuff>Slowing<\/> foes. \nWhen Captain America enjoys his luck, his shield's block radius expands and allows him to aim deflected <Orange>Projectiles<\/> directly toward his target.",
-                "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "5% Damage Boost"
+                    "Key": "Passive"
                 },
                 "transformation_id": 1
             }
@@ -14838,7 +11195,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/devil-dinosaur-headbig-0.webp",
                 "name": "Devil Dinosaur",
-                "health": "750",
+                "health": "850",
                 "movement_speed": "600"
             }
         ],
@@ -14847,7 +11204,7 @@ export const heroData =[
         "slug": "devil-dinosaur",
         "team": [],
         "difficulty": "3",
-        "attack_type": "0",
+        "attack_type": "Melee Heroes",
         "role": "VANGUARD",
         "image_square": "characters\/devil-dinosaur-square.webp",
         "image_transverse": "characters\/devil-dinosaur-transverse.webp",
@@ -14857,22 +11214,25 @@ export const heroData =[
         "logo": "characters\/devil-dinosaur-logo-small.webp",
         "skins": [
             "1062001",
+            "1062500",
             "1062100",
             "1062101",
-            "1062500"
+            "1062501",
+            "ps1062301",
+            "ps1062300"
         ],
         "abilities": [
             {
                 "id": 106201,
                 "icon": "abilities\/1062\/106201.webp",
                 "name": "Prehistoric Plating",
-                "type": "Normal",
+                "type": "Ultimate",
                 "isCollab": false,
                 "description": "Take reduced damage from critical hits. Immune to <Debuff>launch-up<\/>, <Debuff>knock-back<\/>, and other displacement effects. Enemies and allies generate less Ultimate Ability Energy when damaging or healing him.",
                 "additional_fields": {
                     "Key": "Passive",
-                    "Headshot Damage Taken Reduction": "50%",
-                    "Ultimate Energy Gain Reduction from Damage\/Healing Him": "35%"
+                    "Headshot Damage Taken Reduction": "60%",
+                    "Ultimate Energy Gain Reduction from Damage\/Healing Him": "40%"
                 },
                 "transformation_id": 0
             },
@@ -14889,26 +11249,17 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 106211,
-                "icon": "abilities\/1062\/106211.webp",
-                "name": "Tail Swipe",
-                "type": "Normal",
-                "isCollab": false,
-                "description": "Swing your tail to attack enemies behind you.",
-                "transformation_id": 0
-            },
-            {
                 "id": 106221,
                 "icon": "abilities\/1062\/106221.webp",
                 "name": "Primal Bite",
-                "type": "Weapon",
+                "type": "Normal",
                 "isCollab": false,
                 "description": "Bite forward. Applies a <Debuff>Bleed<\/> that deals continuous Percentage Damage.",
                 "additional_fields": {
                     "Key": "Left Click",
                     "Damage": "75",
                     "Casting": "Melee",
-                    "Bleed Damage": "1.5% Maximum Health",
+                    "Bleed Damage": "0.75% Maximum Health",
                     "Bleed Duration": "4s",
                     "Attack Interval": "1st and 3rd attacks: 1s; 2nd attack: 0.9s",
                     "Bleed Tick Rate": "2 times per second",
@@ -14927,7 +11278,7 @@ export const heroData =[
                     "Key": "F",
                     "Cooldown": "8s",
                     "Bite Damge": "First 4 hits: 15 each; 5th hit: 30",
-                    "Bonus Damage": "First 4 hits: 5% Maximum Health each; 5th hit: 10% Maximum Health"
+                    "Bonus Damage": "First 4 hits: 8% Maximum Health each; 5th hit: 12% Maximum Health"
                 },
                 "transformation_id": 0
             },
@@ -14956,7 +11307,7 @@ export const heroData =[
                 "description": "Activate the heart-shaped generator to expand a spherical shield that blocks incoming damage. Enemies caught within are <Debuff>Slowed<\/>.",
                 "additional_fields": {
                     "Key": "E",
-                    "Cooldown": "10s",
+                    "Cooldown": "12s",
                     "Slow Effect": "15% for 2s",
                     "Summons Max Health": "450",
                     "Maximum Duration for Summons": "6s"
@@ -14969,7 +11320,7 @@ export const heroData =[
                 "name": "Impact Beam",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Unleash a devastating beam of energy that inflicts a <Debuff>Bleed<\/> and <Debuff>Slow<\/>. <Debuff>Knocks Down<\/> airborne targets.",
+                "description": "Unleash a devastating beam of energy that inflicts a <Debuff>Bleed<\/> and <Debuff>Slow<\/>.",
                 "additional_fields": {
                     "Key": "Right Click",
                     "Slow Effect": "15% for 2s",
@@ -14999,17 +11350,264 @@ export const heroData =[
                     "Savage Predation Cooldown Reduction": "4s"
                 },
                 "transformation_id": 0
+            }
+        ]
+    },
+    {
+        "id": "1063",
+        "name": "Cyclops",
+        "real_name": "Scott Summers",
+        "transformations": [
+            {
+                "id": 0,
+                "icon": "characters\/cyclops-headbig-0.webp",
+                "name": "Cyclops",
+                "health": "275",
+                "movement_speed": "600"
+            }
+        ],
+        "en_name": "Cyclops",
+        "description": "Scott Summers leads the X-Men as Cyclops. Through his specialized ruby quartz visor, he precisely controls the devastating force channeled through his eyes, neutralizing any threat on the battlefield. But when that visor comes off, all restraint disappears, erupting into an unstoppable torrent of concussive energy!",
+        "slug": "cyclops",
+        "team": [
+            "X_men",
+            "Mutants"
+        ],
+        "difficulty": "2",
+        "attack_type": "Hitscan Heroes",
+        "role": "DUELIST",
+        "image_square": "characters\/cyclops-square.webp",
+        "image_transverse": "characters\/cyclops-transverse.webp",
+        "icon": "characters\/cyclops-headbig.webp",
+        "image": "characters\/cyclops-portrait.webp",
+        "logo_small": "characters\/cyclops-logo.webp",
+        "logo": "characters\/cyclops-logo-small.webp",
+        "skins": [
+            "1063001",
+            "1063500",
+            "1063100",
+            "1063101"
+        ],
+        "abilities": [
+            {
+                "id": 106311,
+                "icon": "abilities\/1063\/106311.webp",
+                "name": "Optic Blast",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Fire a quick burst of kinetic force forward. Hitting enemies accelerates <Orange>Ricochet Force<\/> charge rate.",
+                "additional_fields": {
+                    "Key": "Left Click",
+                    "Tick Rate": "0.03s per use",
+                    "Attack Interval": "0.6s",
+                    "Damage per Tick": "22",
+                    "Hit Checks per Attack": "3",
+                    "Ricochet Force CD Reduction per Hit": "0.25s"
+                },
+                "transformation_id": 0
             },
             {
-                "id": 106281,
-                "name": "Prehistoric Partner",
+                "id": 106322,
+                "icon": "abilities\/1063\/106322.webp",
+                "name": "Concussive Beam",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Continuously fire a powerful beam that can refract between enemies and the environment. Hitting enemies accelerates <Orange>Ricochet Force<\/> charge rate.",
+                "additional_fields": {
+                    "Key": "Right Click",
+                    "Tick Rate": "0.083s per use",
+                    "Maximum Energy": "100",
+                    "Damage per Tick": "11.5",
+                    "Energy Cost per Second": "25\/s",
+                    "Ricochet Damage Falloff": "50%, minimum 10%",
+                    "Energy Recovery per Second": "10\/s",
+                    "Environment Ricochet Damage Falloff": "30%",
+                    "Ricochet Force CD Reduction per Hit": "0.15s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106331,
+                "icon": "abilities\/1063\/106331.webp",
+                "name": "Propulsion Burst",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "The Punisher rides atop Devil Dinosaur, restricting him to only Adjudication\/Deliverance and Scourge Grenade while disabling other abilities. While mounted, The Punisher gains <Buff>Damage Reduction<\/>; Devil Dinosaur absorbs a portion of all damage inflicted on The Punisher and shares some of his healing received.",
+                "description": "Fire a propulsion beam to push yourself and the target backward, applying a <Debuff>Slow<\/> effect to the enemy.",
                 "additional_fields": {
-                    "Key": "Passive",
-                    "Team-Up Bonus": "Maximum Health +100"
+                    "Key": "SHIFT",
+                    "Damage": "5 per hit",
+                    "Cooldown": "15s",
+                    "Tick Rate": "0.083s per use",
+                    "Slow Effect": "35% for 2s",
+                    "Dash Duration": "Minimum 11m, maximum 22m",
+                    "Ability Duration": "Minimum 0.35s, maximum 1s"
                 },
+                "transformation_id": 0
+            },
+            {
+                "id": 106312,
+                "icon": "abilities\/1063\/106312.webp",
+                "name": "Ricochet Force",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Fire a beam that can diffract and track nearby enemies after hitting terrain. Upon use, Cyclops gains <Buff>Bonus Health<\/>.",
+                "additional_fields": {
+                    "Key": "E",
+                    "Cooldown": "2 charges, with each charge taking 15s to recharge. Base Cooldown 2s",
+                    "Beam Damage": "75",
+                    "Character Refraction Damage Falloff": "50%",
+                    "Environment Ricochet Damage Falloff": "65%",
+                    "Environment Refraction Damage Falloff": "20%",
+                    "Environment Refraction Damage Falloff Distance": "Falloff begins at 8m, decreasing to 40% at 12m",
+                    "Environment Refraction Character Tracking Range": "12m",
+                    "Environment Refraction Damage Scaling per Refraction": "After the first refraction, each additional refraction increases damage by 10%, up to 20%"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106301,
+                "icon": "abilities\/1063\/106301.webp",
+                "name": "Kinetic Hover",
+                "type": "Passive",
+                "isCollab": false,
+                "description": "Enter a slow-fall state while firing <Orange>Concussive Beam<\/> mid-air.",
+                "additional_fields": {
+                    "Key": "Passive"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106361,
+                "icon": "abilities\/1063\/106361.webp",
+                "name": "Ruby Rage",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Remove visor and fire a powerful sweeping beam forward, destroying all barriers in its path. The blast leaves behind volatile excess energy that erupts, dealing massive secondary explosive damage.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Energy Cost": "3700",
+                    "Maximum Range": "60m",
+                    "Spell Field Width": "First field 2m, second field 8m",
+                    "First Spell Field Damage": "75+20%Maximum Health",
+                    "Second Spell Field Damage": "75+40%Maximum Health",
+                    "Interval Between Two Fields": "1.1s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106332,
+                "icon": "abilities\/1063\/106332.webp",
+                "name": "Optic Ascent",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Fire a propulsion beam directly downward to push yourself up and knock back hit enemies, applying a <Debuff>Slow<\/> effect to them.",
+                "additional_fields": {
+                    "Key": "F",
+                    "Damage": "5 per hit",
+                    "Cooldown": "15s",
+                    "Tick Rate": "0.083s per use",
+                    "Dash Duration": "12m",
+                    "Movement Boost": "35% for 2s",
+                    "Ability Duration": "0.6s"
+                },
+                "transformation_id": 0
+            }
+        ]
+    },
+    {
+        "id": "1064",
+        "name": "Jubilee",
+        "real_name": "Jubilation Lee",
+        "transformations": [
+            {
+                "id": 0,
+                "icon": "characters\/jubilee-headbig-0.webp",
+                "name": "Jubilee"
+            }
+        ],
+        "en_name": "Jubilee",
+        "description": "Jubilation Lee has the Mutant ability to generate bursts of pyrotechnic plasma. She shapes radiant energy into vibrant projectiles that shimmer with brilliant, colorful light. Combined with her vampiric powers, every one of Jubilee's fireworks is an invigorating celebration on the battlefield!",
+        "slug": "jubilee",
+        "team": [
+            "X_men",
+            "Mutants"
+        ],
+        "difficulty": "4",
+        "attack_type": "Projectile Heroes",
+        "role": "STRATEGIST",
+        "image_square": "characters\/jubilee-square.webp",
+        "image_transverse": "characters\/jubilee-transverse.webp",
+        "icon": "characters\/jubilee-headbig.webp",
+        "image": "characters\/jubilee-portrait.webp",
+        "logo_small": "characters\/jubilee-logo.webp",
+        "logo": "characters\/jubilee-logo-small.webp",
+        "skins": [
+            "1064001",
+            "1064500",
+            "1064100",
+            "1064101"
+        ],
+        "abilities": [
+            {
+                "id": 106401,
+                "icon": "abilities\/1064\/106401.webp",
+                "name": "Sparkle Mark",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Hitting targets with <Orange>Dazzling Detonation<\/> and <Orange>Firework Finale<\/> applies a <Orange>Sparkle Mark<\/>. <Orange>Energy Plasmoids<\/> can detonate marks, granting allies a <Buff>Healing Boost<\/> and <Buff>Bonus Health<\/>, while dealing damage to enemies.",
+                "transformation_id": 0
+            },
+            {
+                "id": 106411,
+                "icon": "abilities\/1064\/106411.webp",
+                "name": "Energy Plasmoids",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Fire lumikinetic explosive light blasts forward to heal friends and damage foes. Triggering a <Orange>Sparkle Mark<\/> briefly boosts <Buff>Attack Speed<\/> and enables firing without consuming energy.",
+                "transformation_id": 0
+            },
+            {
+                "id": 106421,
+                "icon": "abilities\/1064\/106421.webp",
+                "name": "Blooming Ball",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Launch a tracking orb of vampiric energy that damages enemies and heals allies in its radius. Striking the orb or hitting targets near it charges it up, increasing both its size and healing power. Press {Interactive} to manually recall it.",
+                "transformation_id": 0
+            },
+            {
+                "id": 106431,
+                "icon": "abilities\/1064\/106431.webp",
+                "name": "Sparking Sprint",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Wrap yourself in vampiric energy to gain a <Buff>Speed Boost<\/>. While active, jump height and <Buff>Attack Speed<\/> are increased, and Energy Blasts can be fired at no cost. Upon completion, generate a fireworks energy field around you, dealing damage and <Debuff>knocking back<\/> enemies, whilst healing allies.",
+                "transformation_id": 0
+            },
+            {
+                "id": 106441,
+                "icon": "abilities\/1064\/106441.webp",
+                "name": "Dazzling Detonation",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Detonate a firework energy orb, dealing damage to enemies in the area and applying <Debuff>Blind<\/> and <Debuff>Vulnerability<\/> effects. The energy can also be transferred to an ally, granting them healing and a <Buff>Speed Boost<\/>.",
+                "transformation_id": 0
+            },
+            {
+                "id": 106451,
+                "icon": "abilities\/1064\/106451.webp",
+                "name": "Firework Finale",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Charge up and unleash a massive ring of outward-flying firework clusters, <Debuff>Launching Up<\/> nearby enemies. These clusters then orbit you, creating a field that damages enemies and heals allies. Expanding the cluster radius outward will <Debuff>Launch Up<\/> struck enemies.",
+                "transformation_id": 0
+            },
+            {
+                "id": 106422,
+                "name": "Blooming Ball - Recall",
+                "type": "Normal",
+                "isCollab": false,
+                "description": null,
                 "transformation_id": 0
             }
         ]
@@ -15023,7 +11621,7 @@ export const heroData =[
                 "id": 0,
                 "icon": "characters\/rogue-headbig-0.webp",
                 "name": "Rogue",
-                "health": "675",
+                "health": "350+250 Regenerative Shield",
                 "movement_speed": "600"
             }
         ],
@@ -15035,7 +11633,7 @@ export const heroData =[
             "Mutants"
         ],
         "difficulty": "5",
-        "attack_type": "0",
+        "attack_type": "Melee Heroes",
         "role": "VANGUARD",
         "image_square": "characters\/rogue-square.webp",
         "image_transverse": "characters\/rogue-transverse.webp",
@@ -15045,21 +11643,22 @@ export const heroData =[
         "logo": "characters\/rogue-logo-small.webp",
         "skins": [
             "1065001",
+            "1065300",
             "1065100",
             "1065101",
-            "1065102",
-            "1065300",
             "1065301",
             "1065500",
-            "1065502",
-            "1065503"
+            "1065501",
+            "1065102",
+            "ps1065502",
+            "ps1065503"
         ],
         "abilities": [
             {
                 "id": 106511,
                 "icon": "abilities\/1065\/106511.webp",
                 "name": "Power Surge Punch",
-                "type": "Weapon",
+                "type": "Ultimate",
                 "isCollab": false,
                 "description": "Punch forward with both fists.",
                 "additional_fields": {
@@ -15069,14 +11668,6 @@ export const heroData =[
                     "Attack Speed": "The first two strikes: 0.33s\/hit; the third strike: 0.73s\/hit",
                     "Maximum Distance": "4.5m"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 106512,
-                "name": "Power Surge Punch (v)",
-                "type": "Weapon",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -15091,12 +11682,12 @@ export const heroData =[
                     "Maximum Energy": "100",
                     "Special Effect": "The reduced damage transforms into backlash energy that powers up the next Southern Brawl.",
                     "Damage Reduction": "60%",
-                    "Energy Consumption": "60\/s",
+                    "Energy Consumption": "50\/s",
                     "Energy Recovery Speed": "15\/s",
                     "Maximum Backlash Energy": "100",
                     "Maximum Backlash Energy Falloff": "20\/s",
                     "Energy Required to Activate the Ability": "30",
-                    "Reduced Damage-Backlash Energy Conversion Ratio": "0.35"
+                    "Reduced Damage-Backlash Energy Conversion Ratio": "0.55"
                 },
                 "transformation_id": 0
             },
@@ -15114,16 +11705,8 @@ export const heroData =[
                     "Dash Distance": "8m",
                     "Special Effect": "Launch up the enemies hit",
                     "Maximum Distance": "8m",
-                    "Backlash Energy-Extra Damage Conversion Ratio": "0.9"
+                    "Backlash Energy-Extra Damage Conversion Ratio": "0.75"
                 },
-                "transformation_id": 0
-            },
-            {
-                "id": 106523,
-                "name": "Countercharge",
-                "type": "Passive",
-                "isCollab": false,
-                "description": null,
                 "transformation_id": 0
             },
             {
@@ -15149,43 +11732,6 @@ export const heroData =[
                 "transformation_id": 0
             },
             {
-                "id": 106532,
-                "icon": "abilities\/1065\/106532.webp",
-                "name": "Chrono Kick Combo: Follow-up",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 106533,
-                "icon": "abilities\/1065\/106533.webp",
-                "name": "Chrono Kick Combo: Ranged Attack",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "transformation_id": 0
-            },
-            {
-                "id": 106541,
-                "icon": "abilities\/1065\/106541.webp",
-                "name": "Fatal Attraction",
-                "type": "Normal",
-                "isCollab": false,
-                "description": null,
-                "additional_fields": {
-                    "Key": "SHIFT",
-                    "Cooldown": "14s",
-                    "Dash Damage": "30",
-                    "Dash Distance": "10m",
-                    "Special Effect": "Launch up enemies hit",
-                    "Retrieve Spell Field Damage": "30",
-                    "Spreading Spell Field Range": "Cylindrical Spell Field with a height of 3m, whose radius will expand to 8m after 0.8s",
-                    "Spreading Spell Field Damage": "40\/s"
-                },
-                "transformation_id": 0
-            },
-            {
                 "id": 106542,
                 "icon": "abilities\/1065\/106542.webp",
                 "name": "Fatal Attraction",
@@ -15194,7 +11740,7 @@ export const heroData =[
                 "description": "Dash forward. Press again to unleash a burst of <Orange>Chronovium Power<\/> from her ring, dealing continuous damage to nearby foes; after a delay, the energy retracts, pulling all enemies towards Rogue.",
                 "additional_fields": {
                     "Key": "SHIFT",
-                    "Cooldown": "14s",
+                    "Cooldown": "12s",
                     "Dash Damage": "30",
                     "Dash Distance": "10m",
                     "Special Effect": "Launch up enemies hit",
@@ -15248,20 +11794,173 @@ export const heroData =[
                     "Ultimate Ability Energy Absorption Speed": "Absorb 4% of ultimate ability energy per second"
                 },
                 "transformation_id": 0
+            }
+        ]
+    },
+    {
+        "id": "1066",
+        "name": "The Hood",
+        "real_name": "Parker Robbins",
+        "transformations": [
+            {
+                "id": 0,
+                "icon": "characters\/the-hood-headbig-0.webp",
+                "name": "The Hood",
+                "health": "600",
+                "movement_speed": "600"
             },
             {
-                "id": 106571,
-                "name": "Hearts As One",
+                "id": 1,
+                "icon": "characters\/the-hood-headbig-1.webp",
+                "name": "The Hood"
+            }
+        ],
+        "en_name": "TheHood",
+        "description": "As the Hood, Parker Robbins is treading the dangerous path toward the throne of the criminal underworld. Cloaked in a cursed mantle, he devours the firepower of his foes, feeding his own dark might. When he transforms into his full demonic state, a torrent of dark magic sweeps over all who stand in his way!",
+        "slug": "the-hood",
+        "team": [
+            "Villains"
+        ],
+        "difficulty": "2",
+        "attack_type": "Hitscan Heroes",
+        "role": "VANGUARD",
+        "image_square": "characters\/the-hood-square.webp",
+        "image_transverse": "characters\/the-hood-transverse.webp",
+        "icon": "characters\/the-hood-headbig.webp",
+        "image": "characters\/the-hood-portrait.webp",
+        "logo_small": "characters\/the-hood-logo.webp",
+        "logo": "characters\/the-hood-logo-small.webp",
+        "skins": [
+            "1066001",
+            "1066500",
+            "1066100",
+            "1066101"
+        ],
+        "abilities": [
+            {
+                "id": 106601,
+                "icon": "abilities\/1066\/106601.webp",
+                "name": "Ruinous Pact",
+                "type": "Passive",
+                "isCollab": false,
+                "description": "Accumulate <Orange>Demonic Energy<\/> by dealing damage via <Orange>Accursed Pistols<\/>, blocking attacks with <Orange>Mantle of Oblivion<\/>, or by using <Orange>Void Walk<\/>. Reaching full energy automatically triggers the <Orange>Half-Demon State<\/>.",
+                "additional_fields": {
+                    "Key": "Passive",
+                    "Max Energy": "100",
+                    "Energy Gain from Void Walk": "20",
+                    "Energy Gain Per Accursed Pistols Hit": "2",
+                    "Mantle of Oblivion Block Damage\/Energy Conversion": "3.75%"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106611,
+                "icon": "abilities\/1066\/106611.webp",
+                "name": "Accursed Pistols",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Shoot forward dual-wielded pistols. Gain increased <Buff>Attack Speed<\/> when <Orange>Demonic Energy<\/> exceeds 50%.",
+                "additional_fields": {
+                    "Key": "Left Click",
+                    "Ammo": "40",
+                    "Damage Falloff": "Falloff begins at 8m, decreasing to 55% at 20m",
+                    "Shooting Damage": "26 per round",
+                    "Shooting Interval": "0.2s",
+                    "Shooting Damage after Demonic Energy exceeds 50%": "21 per round",
+                    "Shooting Interval after Demonic Energy exceeds 50%": "0.15s"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106613,
+                "icon": "abilities\/1066\/106613.webp",
+                "name": "Leaded Transformation",
+                "type": "Weapon",
+                "isCollab": false,
+                "description": "Enter <Orange>Half-Demon State<\/>, transforming your arms into demonic rifles to unleash a rain of lead. These rifles have increased <Buff>Attack Speed<\/> and <Buff>Infinite Ammo<\/>. Every bullet that strikes an enemy triggers <Buff>Lifesteal<\/>.",
+                "additional_fields": {
+                    "Key": "Left Click",
+                    "Damage Falloff": "Falloff begins at 8m, decreasing to 80% at 20m",
+                    "Lifesteal Ratio": "10%",
+                    "Shooting Damage": "4 per round",
+                    "Shooting Interval": "0.05s",
+                    "Bullet Spread Radius": "Spread radius reaches 0.5m after 10 consecutive shots (calculated at 10m distance)",
+                    "Leaded Transformation Damage\/Bonus Health Conversion": "40%, Max100"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106641,
+                "icon": "abilities\/1066\/106641.webp",
+                "name": "Mantle Of Oblivion",
                 "type": "Normal",
                 "isCollab": false,
-                "description": "Gambit shares kinetic energy with Magneto and Rogue. When Magneto activates this ability, <Orange>Iron Volley<\/> is replaced with <Orange>Ace Greatsword<\/>, which detonates upon striking enemies. The explosion leaves residual kinetic energy within the target, inflicting secondary damage after a brief delay. When Rogue activates the ability, each of her attacks causes a kinetic explosion that damages nearby enemies and heals nearby allies.",
+                "description": "Spread your cloak to form a spherical barrier, blocking incoming enemy attacks. When <Orange>Demonic Energy<\/> exceeds 50%, the radius of the sphere expands further.",
                 "additional_fields": {
-                    "Key": "C",
-                    "Cooldown": "30s",
-                    "Spell Field Range": "8m radius spherical spell field",
-                    "Spell Field Damage": "5+targets' 3% Maximum Health",
-                    "Spell Field Healing": "55",
-                    "Spell Field Duration": "8s"
+                    "Key": "Right Click",
+                    "Cooldown": "10",
+                    "Max Duration": "1s",
+                    "Sphere Radius": "2m",
+                    "Sphere Radius after Demonic Energy exceeds 50%": "3m"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106651,
+                "icon": "abilities\/1066\/106651.webp",
+                "name": "Abyssal Veil",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Throw a dark magic sphere that generates a Veil upon landing. <Orange>Accursed Pistols<\/> shots passing through it generate more <Orange>Demonic Energy<\/> and bullets from <Orange>Leaded Transformation<\/> gain increased <Buff>Lifesteal<\/>. Enemy projectiles passing through suffer reduced damage and healing output. Enemies who pass through the Veil take damage and are <Debuff>Blinded<\/>.",
+                "additional_fields": {
+                    "Key": "E",
+                    "Damage": "60.00",
+                    "Cooldown": "10s",
+                    "Veil Size": "Width: 8m, Height: 3.5m.",
+                    "Blind Duration": "1s",
+                    "Summon Duration": "6s",
+                    "Damage Reduction": "35%",
+                    "Healing Reduction": "20%",
+                    "Leaded Transformation Lifesteal Ratio": "10%",
+                    "Energy Gain Increased Per Accursed Pistols Hit": "0.75"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106661,
+                "icon": "abilities\/1066\/106661.webp",
+                "name": "Void Walk",
+                "type": "Normal",
+                "isCollab": false,
+                "description": "Enter the <Buff>Void<\/> for free-flight. Upon reappearing, gain a decaying <Buff>Movement Boost<\/> and damage surrounding enemies.",
+                "additional_fields": {
+                    "Key": "Shift",
+                    "Damage": "40",
+                    "Cooldown": "15s",
+                    "Max Duration": "1.2s",
+                    "Movement Boost": "40% during the Ability, decaying to 0% over 2s after it ends",
+                    "Spell Field Range": "4.5m spherical radius"
+                },
+                "transformation_id": 0
+            },
+            {
+                "id": 106671,
+                "icon": "abilities\/1066\/106671.webp",
+                "name": "Demon Of The End",
+                "type": "Ultimate",
+                "isCollab": false,
+                "description": "Enter <Orange>Full Demon State<\/>. Fire up to 6 high-powered shots that pierce through enemies and barriers, while granting <Buff>Bonus Health<\/> to yourself and nearby allies; the final bullet is the most powerful. Hitting enemies grants <Buff>Bonus Health<\/> to yourself and nearby allies.",
+                "additional_fields": {
+                    "Key": "Q",
+                    "Energy Cost": "3400",
+                    "Max Duration": "12",
+                    "Max Bonus Health": "200",
+                    "Bonus Health Range": "8m radius",
+                    "Demon State Health": "1000",
+                    "Final Round Damage": "140 + 15% of Target's Max Health",
+                    "First 5 Rounds Damage": "90 + 10% of Target's Max Health",
+                    "Bonus Health Per Firing": "50",
+                    "Damage\/Bonus Health Conversion": "60%"
                 },
                 "transformation_id": 0
             }
