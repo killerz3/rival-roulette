@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { UrinalCard } from "@/components/UrinalCard";
 import { 
   Challenge, 
   challenges, 
@@ -166,6 +167,8 @@ export default function Challenges() {
               </div>
             </div>
           )}
+
+          <UrinalCard />
 
           <div className="mt-12 w-full">
             <h3 className="text-xl font-bold mb-4">Available Challenges ({displayedChallenges.length}):</h3>

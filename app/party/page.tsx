@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { processHeroData, groupCharactersByRole, type Character } from "@/lib/process-data";
 import { PartyWheel } from "@/components/PartyWheel";
 import { CustomCharacterFilter } from "@/components/CustomCharacterFilter";
+import { UrinalCard } from "@/components/UrinalCard";
 import Link from "next/link";
 
 export default function PartyPage() {
@@ -148,6 +149,8 @@ export default function PartyPage() {
               onSpinComplete={handleSpinComplete}
               customFilter={selectedCharactersFilter.size > 0 ? selectedCharactersFilter : undefined}
             />
+
+            <UrinalCard />
           </div>
         )}
       </div>

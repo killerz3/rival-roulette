@@ -6,6 +6,7 @@ import { CharacterWheel } from "@/components/CharacterWheel";
 import { CharacterCard } from "@/components/CharacterCard";
 import { RoleSelector } from "@/components/RoleSelector";
 import { CustomCharacterFilter } from "@/components/CustomCharacterFilter";
+import { UrinalCard } from "@/components/UrinalCard";
 import Link from "next/link";
 
 export default function Home() {
@@ -172,7 +173,8 @@ export default function Home() {
               />
             </div>
             
-            <CharacterCard character={selectedCharacter} />
+            {selectedCharacter && <CharacterCard character={selectedCharacter} />}
+            <UrinalCard className={selectedCharacter ? "mt-8" : ""} />
           </>
         )}
       </div>
