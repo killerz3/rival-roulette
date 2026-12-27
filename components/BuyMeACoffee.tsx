@@ -6,7 +6,8 @@ interface BuyMeACoffeeProps {
   className?: string;
 }
 
-export function BuyMeACoffee({ className = "fixed bottom-10 left-5 z-50" }: BuyMeACoffeeProps) {
+// On phones it sits at the end of the page. Floating there, it covered the Spin button.
+export function BuyMeACoffee({ className = "mx-auto my-8 block w-fit md:fixed md:bottom-10 md:left-5 md:z-50 md:m-0" }: BuyMeACoffeeProps) {
   const trackingUrl = createTrackingUrl({
     name: 'buy-me-a-coffee',
     destination: 'https://www.buymeacoffee.com/killerz3'
