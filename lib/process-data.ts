@@ -2,6 +2,7 @@ import { heroData } from '../app/data';
 import heroAdditions from '../app/data/hero-additions.json';
 import { plainText } from './text';
 
+// Win/pick/ban rates and tier lists come from app/data/meta.json, read in lib/meta-data.ts.
 // app/data.ts is the raw dotgg feed, overwritten weekly. Read it through a loose type so a new or
 // missing field in the feed never breaks the build, and normalise everything here.
 type RawAbility = {
@@ -13,7 +14,6 @@ type RawAbility = {
   transformation_id?: number;
   additional_fields?: unknown;
 };
-type RawMeta = Record<string, string | number | null | undefined>;
 type RawHero = {
   id: string;
   name: string;
@@ -29,7 +29,6 @@ type RawHero = {
   icon?: string;
   transformations?: { name?: string }[];
   abilities?: RawAbility[];
-  meta?: RawMeta[] | null;
 };
 
 const rawHeroes = heroData as unknown as RawHero[];
@@ -149,90 +148,6 @@ export function toWheelCharacter(c: Character): Character {
     description: plainText(c.description),
     abilities: c.abilities.slice(0, 4).map(a => ({ ...a, description: plainText(a.description), additional_fields: undefined })),
   };
-}
-
-// ---------- Meta (win / pick / ban rates) ----------
-
-export type HeroMeta = {
-  /** Unix seconds of the snapshot. */
-  date: number;
-  rank: number | null;
-  winrate: number | null;
-  pickrate: number | null;
-  banrate: number | null;
-  /** "Upward" | "Downward" | "" */
-  trend: string;
-  /** Change in percentage points vs the previous period; null when there is no previous value. */
-  winrateDelta: number | null;
-  pickrateDelta: number | null;
-  banrateDelta: number | null;
-};
-
-export type HeroWithMeta = {
-  id: string;
-  name: string;
-  slug: string;
-  role: string;
-  thumb: string;
-  meta: HeroMeta | null;
-};
-
-const num = (v: unknown): number | null => {
-  if (v === null || v === undefined || v === '') return null;
-  const n = Number(v);
-  return Number.isFinite(n) ? n : null;
-};
-
-function delta(cur: unknown, prev: unknown): number | null {
-  const c = num(cur), p = num(prev);
-  // The feed writes 0.00 as "previous" for heroes that had no previous period.
-  if (c === null || p === null || p === 0) return null;
-  return Math.round((c - p) * 100) / 100;
-}
-
-/** The snapshot with the largest date, or null when the hero has none. */
-export function currentMeta(meta: RawMeta[] | null | undefined): HeroMeta | null {
-  if (!Array.isArray(meta) || meta.length === 0) return null;
-  let best: RawMeta | null = null;
-  for (const m of meta) {
-    if (!m || num(m.date) === null) continue;
-    if (!best || (num(m.date) as number) > (num(best.date) as number)) best = m;
-  }
-  if (!best) return null;
-  return {
-    date: num(best.date) as number,
-    rank: num(best.rank),
-    winrate: num(best.winrate),
-    pickrate: num(best.pickrate),
-    banrate: num(best.banrate),
-    trend: String(best.usage_trend ?? ''),
-    winrateDelta: delta(best.winrate, best.winrate_prev),
-    pickrateDelta: delta(best.pickrate, best.pickrate_prev),
-    banrateDelta: delta(best.banrate, best.banrate_prev),
-  };
-}
-
-export function heroMetaList(): HeroWithMeta[] {
-  return rawHeroes.map(h => ({
-    id: h.id,
-    name: h.name,
-    slug: h.slug,
-    role: h.role,
-    thumb: img(h.image_square || `characters/${h.slug}-square.webp`),
-    meta: currentMeta(h.meta),
-  }));
-}
-
-export function metaForSlug(slug: string): HeroMeta | null {
-  const h = rawHeroes.find(x => x.slug === slug);
-  return h ? currentMeta(h.meta) : null;
-}
-
-/** Latest snapshot date across all heroes (unix seconds), or null. */
-export function latestMetaDate(list: HeroWithMeta[] = heroMetaList()): number | null {
-  let d: number | null = null;
-  for (const h of list) if (h.meta && (d === null || h.meta.date > d)) d = h.meta.date;
-  return d;
 }
 
 // ---------- New heroes ----------

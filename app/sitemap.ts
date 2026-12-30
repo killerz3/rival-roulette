@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
-import { processHeroData, latestMetaDate } from "@/lib/process-data";
+import { processHeroData } from "@/lib/process-data";
+import { metaSnapshot } from "@/lib/meta-data";
 import { siteConfig } from "./data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const meta = latestMetaDate();
+  const meta = metaSnapshot().generatedAt;
   const u = (p: string) => `${siteConfig.url}${p}`;
   const pages: MetadataRoute.Sitemap = [
     { url: u("/"), lastModified: now, changeFrequency: "weekly", priority: 1 },

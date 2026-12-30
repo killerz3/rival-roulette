@@ -1,8 +1,8 @@
-import { processHeroData, metaForSlug, heroAdditionsList, plainText, type Ability, type HeroMeta } from "@/lib/process-data";
+import { processHeroData, heroAdditionsList, plainText, type Ability } from "@/lib/process-data";
+import { heroMeta, fmtDay, MARVELRIVALS_GG } from "@/lib/meta-data";
 import { roleMeta } from "@/lib/roles";
 import { pageMetadata, jsonLd, absoluteUrl } from "@/lib/seo";
 import { NewBadge } from "@/components/NewBadge";
-import { MetaDelta } from "@/components/meta/MetaDelta";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -46,15 +46,16 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 
 const fmtPct = (v: number | null) => (v === null ? "—" : `${v.toFixed(2)}%`);
 
-function Stat({ label, value, delta, invert = false }: { label: string; value: number | null; delta: number | null; invert?: boolean }) {
+function Stat({ label, value }: { label: string; value: number | null }) {
   return (
     <div className="rounded-xl border border-white/[0.08] bg-ink-900/70 p-3">
       <span className="text-[11px] font-semibold uppercase tracking-wider text-white/45">{label}</span>
       <p className="font-display text-3xl font-bold italic leading-none mt-1">{fmtPct(value)}</p>
-      <MetaDelta value={delta} invert={invert} className="mt-1 text-xs" />
     </div>
   );
 }
+
+const TIER_BG: Record<string, string> = { S: "bg-crimson text-white", A: "bg-gold text-ink-950", B: "bg-vanguard text-ink-950", C: "bg-ink-500 text-white" };
 
 export default async function CharacterPage({ params }: { params: Params }) {
   const { slug } = await params;
@@ -63,7 +64,7 @@ export default async function CharacterPage({ params }: { params: Params }) {
   if (!character) notFound();
 
   const r = roleMeta(character.role);
-  const meta: HeroMeta | null = metaForSlug(slug);
+  const meta = heroMeta(slug);
   const added = heroAdditionsList().find(a => a.slug === slug)?.added;
   const sameRole = characters.filter(c => c.role === character.role && c.slug !== slug);
   const description = plainText(character.description);
@@ -154,29 +155,42 @@ export default async function CharacterPage({ params }: { params: Params }) {
             <div className="panel p-4">
               <div className="flex items-baseline justify-between gap-2">
                 <h2 className="font-display text-xl font-bold uppercase italic tracking-wide">Current meta</h2>
-                <Link href="/meta" className="text-xs font-semibold text-gold hover:underline">All heroes →</Link>
+                <Link href="/meta" className="text-xs font-semibold text-gold hover:underline">Full tier list →</Link>
               </div>
-              {meta ? (
+              {meta.tier && (
+                <div className="mt-3 flex items-center gap-3">
+                  <span className={`grid h-12 w-12 place-items-center rounded-xl font-display text-3xl font-extrabold italic ${TIER_BG[meta.tier] ?? "bg-ink-600 text-white"}`}>{meta.tier}</span>
+                  <p className="text-sm text-white/70">
+                    <strong className="text-white">{meta.tier} tier</strong>{meta.season ? ` in ${meta.season}` : ""}
+                    {meta.band ? <> ({meta.band})</> : null}
+                    {meta.prev && meta.prev !== meta.tier ? <span className="block text-xs text-white/50">was {meta.prev} tier</span> : null}
+                  </p>
+                </div>
+              )}
+              {meta.rate && (meta.rate.win !== null || meta.rate.pick !== null) ? (
                 <>
                   <div className="mt-3 grid grid-cols-3 gap-2">
-                    <Stat label="Win rate" value={meta.winrate} delta={meta.winrateDelta} />
-                    <Stat label="Pick rate" value={meta.pickrate} delta={meta.pickrateDelta} />
-                    <Stat label="Ban rate" value={meta.banrate} delta={meta.banrateDelta} />
+                    <Stat label="Win rate" value={meta.rate.win} />
+                    <Stat label="Pick rate" value={meta.rate.pick} />
+                    <Stat label="Ban rate" value={meta.rate.ban} />
                   </div>
                   <p className="mt-2 text-xs text-white/40">
-                    Snapshot {new Date(meta.date * 1000).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })} ·{" "}
-                    <a href="https://marvelrivals.gg" target="_blank" rel="noopener" className="hover:text-white/70 underline-offset-2 hover:underline">Stats: marvelrivals.gg</a>
+                    {meta.sliceLabel}. Win &amp; pick:{" "}
+                    <a href={MARVELRIVALS_GG} target="_blank" rel="noopener" className="underline-offset-2 hover:text-white/70 hover:underline">NetEase via marvelrivals.gg</a>
+                    {meta.sources.netease?.asOf ? ` (${fmtDay(meta.sources.netease.asOf)})` : ""} · Bans &amp; tiers:{" "}
+                    <a href={meta.sources.rivalsmeta?.url ?? "https://rivalsmeta.com/tier-list"} target="_blank" rel="noopener" className="underline-offset-2 hover:text-white/70 hover:underline">rivalsmeta.com</a>
+                    {meta.sources.rivalsmeta?.asOf ? ` (${fmtDay(meta.sources.rivalsmeta.asOf)})` : ""}
                   </p>
                 </>
               ) : (
-                <p className="mt-2 text-sm text-white/55">No ranked stats yet for {character.name}. New heroes usually get numbers after their first full week.</p>
+                !meta.tier && <p className="mt-2 text-sm text-white/55">No ranked stats yet for {character.name}. New heroes usually get numbers after their first full week.</p>
               )}
               <div className="mt-4 flex flex-wrap gap-2">
                 <Link href={`/?role=${character.role.toLowerCase()}`} className="btn-gold">
                   <Dices className="h-4 w-4" aria-hidden="true" /> Spin a random {r.label}
                 </Link>
                 <Link href="/meta" className="btn">
-                  <BarChart3 className="h-4 w-4" aria-hidden="true" /> Meta table
+                  <BarChart3 className="h-4 w-4" aria-hidden="true" /> Tier list &amp; meta
                 </Link>
               </div>
             </div>
