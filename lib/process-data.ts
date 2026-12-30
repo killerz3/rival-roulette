@@ -271,12 +271,15 @@ function giveaways(h: RawHero): string[] {
   return [...words];
 }
 
+const STOP = new Set(['the', 'and', 'for', 'out', 'off', 'all', 'one', 'with', 'from', 'into', 'over', 'this', 'that', 'your', 'mode', 'shot', 'blast', 'strike', 'attack']);
+
 export function quizPool(): { heroes: QuizHero[]; abilities: QuizAbility[] } {
   const heroes: QuizHero[] = [];
   const abilities: QuizAbility[] = [];
   for (const h of rawHeroes) {
     heroes.push({ id: h.id, name: h.name, slug: h.slug, role: h.role, thumb: img(h.image_square || `characters/${h.slug}-square.webp`) });
     const bad = giveaways(h);
+    const compact = [h.name, h.real_name || ''].map(n => n.toLowerCase().replace(/[^a-z0-9]/g, '')).filter(Boolean);
     const seenIcon = new Set<string>();
     const seenName = new Set<string>();
     for (const a of h.abilities || []) {
@@ -284,11 +287,18 @@ export function quizPool(): { heroes: QuizHero[]; abilities: QuizAbility[] } {
       const name = a.name.trim();
       const lower = name.toLowerCase();
       if (bad.some(w => lower.includes(w))) continue;
+      // ...and the other way round: "Let the Devil Out" gives away Daredevil
+      if (lower.split(/[^a-z0-9]+/).some(w => w.length >= 3 && !STOP.has(w) && compact.some(c => c.includes(w)))) continue;
       if (seenIcon.has(a.icon) || seenName.has(lower)) continue;
+      // Variants like "Headshot! - Duelist Upgraded" are noise (and name a role)
+      if (name.includes(' - ')) continue;
       seenIcon.add(a.icon);
       seenName.add(lower);
       abilities.push({ key: `${h.id}-${a.id ?? abilities.length}`, name, type: a.type || '', icon: img(a.icon), heroId: h.id });
     }
   }
-  return { heroes, abilities };
+  // An ability name two heroes share (e.g. "Wall Crawl") would have two right answers
+  const owners = new Map<string, Set<string>>();
+  for (const a of abilities) owners.set(a.name.toLowerCase(), (owners.get(a.name.toLowerCase()) || new Set()).add(a.heroId));
+  return { heroes, abilities: abilities.filter(a => owners.get(a.name.toLowerCase())!.size === 1) };
 }
