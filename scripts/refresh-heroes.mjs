@@ -5,6 +5,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const FEED = 'https://api.dotgg.gg/cgfw/getgacha?game=rivals&type=heroes';
+const META_FEED = 'https://api.dotgg.gg/cgfw/getmetasnapshot?game=rivals&window=30d&format=all';
 const DATA = new URL('../app/data.ts', import.meta.url);
 const ADDED = new URL('../app/data/hero-additions.json', import.meta.url);
 
@@ -21,8 +22,19 @@ if (!Array.isArray(heroes) || heroes.length < 40) throw new Error(`feed has ${he
 for (const h of heroes) if (!h.id || !h.name || !h.slug || !h.role) throw new Error(`hero without id/name/slug/role: ${JSON.stringify(h).slice(0, 120)}`);
 if (oldIds.size && heroes.length < oldIds.size - 2) throw new Error(`feed has ${heroes.length} heroes, site has ${oldIds.size}: refusing to drop that many`);
 
+// The meta snapshot (pick, win, ban rates and tier list) is saved exactly as the feed sends it.
+const META = new URL('../app/data/meta.json', import.meta.url);
+const metaRes = await fetch(META_FEED, { headers: { 'user-agent': 'Mozilla/5.0 (rival-roulette refresh)', accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
+if (metaRes.ok) {
+  const metaRaw = (await metaRes.text()).trim(); const m = JSON.parse(metaRaw);
+  if (Array.isArray(m.archetypes) && m.archetypes.length >= 40 && m.generated_at) {
+    const prev = existsSync(META) ? readFileSync(META, 'utf8') : '';
+    if (prev.trim() !== metaRaw) { writeFileSync(META, metaRaw + '\n'); console.log(`meta updated: ${new Date(m.generated_at * 1000).toISOString().slice(0, 10)}`); }
+  } else console.log('meta feed looks wrong, kept the old one');
+} else console.log(`meta feed answered ${metaRes.status}, kept the old one`);
+
 const next = `export const heroData = ${raw};\n`;
-if (next === old) { console.log('no change'); process.exit(0); }
+if (next === old) { console.log('heroes: no change'); process.exit(0); }
 writeFileSync(DATA, next);
 
 const added = existsSync(ADDED) ? JSON.parse(readFileSync(ADDED, 'utf8')) : [];

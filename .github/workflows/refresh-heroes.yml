@@ -1,8 +1,8 @@
-name: Refresh heroes
-# Every Monday: pull the latest hero list, make sure the site still builds, then commit to main (Vercel deploys it).
+name: Refresh heroes and meta
+# Every day: pull the latest hero list and meta snapshot, make sure the site still builds, then commit to main (Vercel deploys it).
 on:
   schedule:
-    - cron: "30 3 * * 1"
+    - cron: "30 3 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,6 +32,6 @@ jobs:
         run: |
           git config user.name "rival-roulette-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add app/data.ts app/data/hero-additions.json
-          git commit -m "Weekly hero refresh"
+          git add app/data.ts app/data/hero-additions.json app/data/meta.json
+          git commit -m "Daily hero and meta refresh"
           git push
