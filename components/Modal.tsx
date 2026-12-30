@@ -39,16 +39,16 @@ export function Modal({ isOpen, onClose, onRemindLater, dialogData }: ModalProps
     >
       {/* Backdrop */}
       <div 
-        className="absolute inset-0 bg-black bg-opacity-50 backdrop-blur-sm" 
+        className="absolute inset-0 bg-black/70 backdrop-blur-sm" 
         onClick={handleBackdropClick}
       />
       
       {/* Modal */}
-      <div className={`relative bg-white rounded-2xl shadow-2xl max-w-md w-full mx-4 transform transition-all duration-200 ${
+      <div className={`relative bg-ink-800 border border-white/10 text-white rounded-2xl shadow-2xl max-w-md w-full mx-4 overflow-hidden transform transition-all duration-200 ${
         isOpen ? "scale-100" : "scale-95"
       }`}>
         {/* Header */}
-        <div className="bg-gradient-to-r from-purple-600 to-blue-600 text-white p-6 rounded-t-2xl">
+        <div className="bg-gradient-to-r from-crimson-600 via-crimson to-gold-600 text-white p-6">
           <div className="flex items-center space-x-3">
             <div className="flex-shrink-0">
               <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 20 20">
@@ -56,7 +56,7 @@ export function Modal({ isOpen, onClose, onRemindLater, dialogData }: ModalProps
               </svg>
             </div>
             <div>
-              <h2 className="text-xl font-bold">{dialogData?.title || "Dialog"}</h2>
+              <h2 className="font-display text-2xl font-extrabold uppercase italic leading-tight">{dialogData?.title || "Dialog"}</h2>
               <p className="text-sm opacity-90">{dialogData?.message || ""}</p>
             </div>
           </div>
@@ -64,7 +64,7 @@ export function Modal({ isOpen, onClose, onRemindLater, dialogData }: ModalProps
 
         {/* Content */}
         <div className="p-6">
-          <p className="text-gray-700 mb-6 leading-relaxed">
+          <p className="text-white/80 mb-6 leading-relaxed whitespace-pre-line">
             {dialogData?.dialogConfig?.bodyMessage|| ""}
           </p>
 
@@ -85,7 +85,7 @@ export function Modal({ isOpen, onClose, onRemindLater, dialogData }: ModalProps
                   }
                 }}
                 className={`w-full font-medium py-3 px-4 rounded-lg transition-all duration-200 ${
-                  button.className || "bg-gray-100 hover:bg-gray-200 text-gray-700"
+                  button.className || "bg-ink-700 hover:bg-ink-600 text-white"
                 }`}
               >
                 {button.text}
@@ -101,7 +101,7 @@ export function Modal({ isOpen, onClose, onRemindLater, dialogData }: ModalProps
                       window.open("https://www.buymeacoffee.com/killerz3", "_blank");
                       onClose();
                     }}
-                    className="w-full bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-600 hover:to-orange-600 text-white font-semibold py-3 px-4 rounded-lg transition-all duration-200 transform hover:scale-105 shadow-lg"
+                    className="w-full bg-gold hover:bg-gold-400 text-ink-950 font-bold py-3 px-4 rounded-xl transition-all duration-200 shadow-lg"
                   >
                     ☕ Buy Me a Coffee
                   </button>
@@ -110,7 +110,7 @@ export function Modal({ isOpen, onClose, onRemindLater, dialogData }: ModalProps
                 {(dialogData?.dialogConfig?.showRemindLater !== false) && (
                   <button
                     onClick={onRemindLater}
-                    className="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-3 px-4 rounded-lg transition-colors duration-200"
+                    className="w-full bg-ink-700 hover:bg-ink-600 text-white font-medium py-3 px-4 rounded-xl transition-colors duration-200"
                   >
                     ⏰ Remind Me Later
                   </button>
@@ -119,7 +119,7 @@ export function Modal({ isOpen, onClose, onRemindLater, dialogData }: ModalProps
                 {(dialogData?.dialogConfig?.showCancel !== false) && (
                   <button
                     onClick={onClose}
-                    className="w-full bg-transparent hover:bg-gray-50 text-gray-500 font-medium py-2 px-4 rounded-lg transition-colors duration-200"
+                    className="w-full bg-transparent hover:bg-white/5 text-white/60 font-medium py-2 px-4 rounded-xl transition-colors duration-200"
                   >
                     Maybe Later
                   </button>
