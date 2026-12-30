@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1067",
+    "slug": "gorr-the-god-butcher",
+    "name": "Gorr The God Butcher",
+    "role": "DUELIST",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "1068",
+    "slug": "nightcrawler",
+    "name": "Nightcrawler",
+    "role": "STRATEGIST",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "1071",
+    "slug": "dracula",
+    "name": "Dracula",
+    "role": "VANGUARD",
+    "added": "2026-12-30"
+  }
+]
