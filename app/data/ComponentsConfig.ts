@@ -1,6 +1,47 @@
 import { BannerData } from "@/components/Banner";
+import { heroAdditionsList, NEW_HERO_DAYS, type HeroAddition } from "@/lib/process-data";
+
+const DAY = 86400000;
+
+function listNames(names: string[]): string {
+  if (names.length <= 1) return names.join("");
+  return `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
+}
+
+/**
+ * One "new heroes" banner per refresh date, built from hero-additions.json (written by the weekly
+ * refresh). Each shows for NEW_HERO_DAYS days after the date; the Banner component checks `showUntil`
+ * in the browser, so it expires on time even if the site is not rebuilt.
+ */
+export function newHeroBanners(additions: HeroAddition[] = heroAdditionsList()): BannerData[] {
+  const byDate = new Map<string, HeroAddition[]>();
+  for (const a of additions) {
+    if (Number.isNaN(Date.parse(a.added))) continue;
+    byDate.set(a.added, [...(byDate.get(a.added) || []), a]);
+  }
+  const now = Date.now();
+  return [...byDate.entries()]
+    .filter(([date]) => Date.parse(date) + NEW_HERO_DAYS * DAY > now) // long-expired ones are not even shipped
+    .sort(([a], [b]) => b.localeCompare(a)) // newest first
+    .map(([date, heroes], i) => {
+      const names = heroes.map(h => h.name);
+      const one = heroes.length === 1;
+      return {
+        id: `new-heroes-${date}`,
+        title: `🆕 ${listNames(names)} ${one ? "joins" : "join"} the Roulette!`,
+        message: `${one ? "The newest hero is" : "The newest heroes are"} on the wheel now. Spin for ${one ? "them" : "one of them"} or read up on their abilities:`,
+        type: "info" as const,
+        order: 2 + i / 100,
+        repeatAfterVisits: 3,
+        showUntil: new Date(Date.parse(date) + NEW_HERO_DAYS * DAY).toISOString(),
+        links: heroes.map(h => ({ href: `/character/${h.slug}`, label: h.name })),
+      };
+    });
+}
+
 
 export const components: BannerData[] = [
+  ...newHeroBanners(),
   {
     id: "welcome",
     title: "🎉 Welcome to Marvel Rivals Roulette!",
@@ -8,30 +49,6 @@ export const components: BannerData[] = [
     type: "info",
     order: 1,
     repeatAfterVisits: -1 // Never repeat
-  },
-  {
-    id: "cyclops",
-    title: "🥽 Cyclops added to Roulette!",
-    message: "The leader of the X-Men is now available! Check out Cyclops's ricocheting Concussive Beam and visor-off Ruby Rage ultimate in the Character Gallery or try your luck in the roulette!",
-    type: "info",
-    order: 2,
-    repeatAfterVisits: 3
-  },
-  {
-    id: "jubilee",
-    title: "🎆 Jubilee added to Roulette!",
-    message: "The firework-slinging Strategist is now available! Check out Jubilee's healing Energy Plasmoids, Blooming Ball, and explosive Firework Finale in the Character Gallery or try your luck in the roulette!",
-    type: "info",
-    order: 3,
-    repeatAfterVisits: 3
-  },
-  {
-    id: "the-hood",
-    title: "😈 The Hood added to Roulette!",
-    message: "The cursed crime lord is now available! Check out The Hood's Mantle of Oblivion barrier, Void Walk, and the demonic Demon of the End ultimate in the Character Gallery or try your luck in the roulette!",
-    type: "info",
-    order: 4,
-    repeatAfterVisits: 3
   },
   {
     id: "feedback",
@@ -88,12 +105,12 @@ export const components: BannerData[] = [
       showBuyMeACoffee: false,
       showRemindLater: false,
       showCancel: false,
-      bodyMessage: "🎉 We've added a powerful new Custom Character Filter! Now you can: ✨ Select specific characters you want to play\n✨ Deselect characters you don't want to see\n✨ Filter by entire character types (Assault, Support, Tank)\n✨ Search for characters by name\n✨ Use 'Select All' or 'Deselect All' for quick changes\n\nSwitch to 'Custom Filter' mode using the toggle above the character wheel to try it out!",
+      bodyMessage: "🎉 We've added a powerful new Custom Character Filter! Now you can: ✨ Select specific characters you want to play\n✨ Deselect characters you don't want to see\n✨ Filter by entire roles (Vanguard, Duelist, Strategist)\n✨ Search for characters by name\n✨ Use 'Select All' or 'Deselect All' for quick changes\n\nSwitch to 'Custom Filter' mode using the toggle above the character wheel to try it out!",
       customButtons: [
         {
           text: "🚀 Try Custom Filter",
           action: "close",
-          className: "w-full bg-gradient-to-r from-[#3e8fb0] to-[#9ccfd8] hover:from-[#3e8fb0]/80 hover:to-[#9ccfd8]/80 text-[#e0def4] font-semibold py-3 px-4 rounded-lg transition-all duration-200 transform hover:scale-105 shadow-lg"
+          className: "w-full bg-gold hover:bg-gold-400 text-ink-950 font-bold py-3 px-4 rounded-xl transition-all duration-200 shadow-lg"
         }
       ]
     }
