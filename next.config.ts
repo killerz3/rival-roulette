@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    domains: ['static.dotgg.gg'],
+    remotePatterns: [{ protocol: "https", hostname: "static.dotgg.gg" }],
   },
 };
 
